@@ -1,0 +1,90 @@
+{
+  "vsId": 42,
+  "algorithm": "ML-DSA",
+  "mode": "sigVer",
+  "revision": "FIPS204",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 9,
+          "testPassed": false
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "tests": [
+        {
+          "tcId": 19,
+          "testPassed": false
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "tests": [
+        {
+          "tcId": 38,
+          "testPassed": false
+        }
+      ]
+    },
+    {
+      "tgId": 4,
+      "tests": [
+        {
+          "tcId": 56,
+          "testPassed": false
+        }
+      ]
+    },
+    {
+      "tgId": 5,
+      "tests": [
+        {
+          "tcId": 66,
+          "testPassed": false
+        }
+      ]
+    },
+    {
+      "tgId": 6,
+      "tests": [
+        {
+          "tcId": 86,
+          "testPassed": false
+        }
+      ]
+    },
+    {
+      "tgId": 7,
+      "tests": [
+        {
+          "tcId": 91,
+          "testPassed": true
+        }
+      ]
+    },
+    {
+      "tgId": 9,
+      "tests": [
+        {
+          "tcId": 121,
+          "testPassed": true
+        }
+      ]
+    },
+    {
+      "tgId": 11,
+      "tests": [
+        {
+          "tcId": 157,
+          "testPassed": true
+        }
+      ]
+    }
+  ]
+}

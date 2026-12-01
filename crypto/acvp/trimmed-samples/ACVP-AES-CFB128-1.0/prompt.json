@@ -1,0 +1,456 @@
+{
+  "vsId": 0,
+  "algorithm": "ACVP-AES-CFB128",
+  "revision": "1.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1,
+          "iv": "F34481EC3CC627BACD5DC3FB08F273E6",
+          "pt": "00000000000000000000000000000000",
+          "key": "00000000000000000000000000000000"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 2,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 8,
+          "iv": "00000000000000000000000000000000",
+          "pt": "00000000000000000000000000000000",
+          "key": "47D6742EEFCC0465DC96355E851B64D9"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 3,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 29,
+          "iv": "80000000000000000000000000000000",
+          "pt": "00000000000000000000000000000000",
+          "key": "00000000000000000000000000000000"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 4,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 157,
+          "iv": "00000000000000000000000000000000",
+          "pt": "00000000000000000000000000000000",
+          "key": "FFC00000000000000000000000000000"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 5,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 285,
+          "iv": "51719783D3185A535BD75ADC65071CE1",
+          "pt": "00000000000000000000000000000000",
+          "key": "000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 6,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 291,
+          "iv": "00000000000000000000000000000000",
+          "pt": "00000000000000000000000000000000",
+          "key": "E9F065D7C13573587F7875357DFBB16C53489F6A4BD0F7CD"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 7,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 315,
+          "iv": "80000000000000000000000000000000",
+          "pt": "00000000000000000000000000000000",
+          "key": "000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 8,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 443,
+          "iv": "00000000000000000000000000000000",
+          "pt": "00000000000000000000000000000000",
+          "key": "800000000000000000000000000000000000000000000000"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 9,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 635,
+          "iv": "761C1FE41A18ACF20D241650611D90F1",
+          "pt": "00000000000000000000000000000000",
+          "key": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 10,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 640,
+          "iv": "00000000000000000000000000000000",
+          "pt": "00000000000000000000000000000000",
+          "key": "28D46CFFA158533194214A91E712FC2B45B518076675AFFD910EDECA5F41AC64"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 11,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 656,
+          "iv": "80000000000000000000000000000000",
+          "pt": "00000000000000000000000000000000",
+          "key": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 12,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 784,
+          "iv": "00000000000000000000000000000000",
+          "pt": "00000000000000000000000000000000",
+          "key": "8000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 13,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1040,
+          "iv": "96AB5C2FF612D9DFAAE8C31F30C42168",
+          "key": "00000000000000000000000000000000",
+          "ct": "FF4F8391A6A40CA5B25D23BEDD44A597"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 14,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1047,
+          "iv": "00000000000000000000000000000000",
+          "key": "10A58869D74BE5A374CF867CFB473859",
+          "ct": "6D251E6944B051E04EAA6FB4DBF78465"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 15,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1068,
+          "iv": "80000000000000000000000000000000",
+          "key": "00000000000000000000000000000000",
+          "ct": "3AD78E726C1EC02B7EBFE92B23D9EC34"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 16,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1196,
+          "iv": "00000000000000000000000000000000",
+          "key": "E0000000000000000000000000000000",
+          "ct": "72A1DA770F5D7AC4C9EF94D822AFFD97"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 17,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1324,
+          "iv": "1B077A6AF4B7F98229DE786D7516B639",
+          "key": "000000000000000000000000000000000000000000000000",
+          "ct": "275CFC0413D8CCB70513C3859B1D0F72"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 18,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1330,
+          "iv": "00000000000000000000000000000000",
+          "key": "E9F065D7C13573587F7875357DFBB16C53489F6A4BD0F7CD",
+          "ct": "0956259C9CD5CFD0181CCA53380CDE06"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 19,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1354,
+          "iv": "80000000000000000000000000000000",
+          "key": "000000000000000000000000000000000000000000000000",
+          "ct": "6CD02513E8D4DC986B4AFE087A60BD0C"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 20,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1482,
+          "iv": "00000000000000000000000000000000",
+          "key": "E00000000000000000000000000000000000000000000000",
+          "ct": "6ECCEDF8DE592C22FB81347B79F2DB1F"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 21,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1674,
+          "iv": "761C1FE41A18ACF20D241650611D90F1",
+          "key": "0000000000000000000000000000000000000000000000000000000000000000",
+          "ct": "623A52FCEA5D443E48D9181AB32C7421"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 22,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1679,
+          "iv": "00000000000000000000000000000000",
+          "key": "C1CC358B449909A19436CFBB3F852EF8BCB5ED12AC7058325F56E6099AAB1A1C",
+          "ct": "352065272169ABF9856843927D0674FD"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 23,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1695,
+          "iv": "80000000000000000000000000000000",
+          "key": "0000000000000000000000000000000000000000000000000000000000000000",
+          "ct": "DDC6BF790C15760D8D9AEB6F9A75FD4E"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 24,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1823,
+          "iv": "00000000000000000000000000000000",
+          "key": "8000000000000000000000000000000000000000000000000000000000000000",
+          "ct": "E35A6DCB19B201A01EBCFA8AA22B5759"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 25,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 2079,
+          "iv": "D1D93327F6167C606E459047B7C5EED8",
+          "pt": "6064607645132FD53C62B774C5A49C0AE6986EE0CCCF893250793A26ECB8C225B956EB53D0D57010749D213317375C037ACAC9C091F38C4CB8304BB623A3725D95CEAB21A716D4B05800D3581B42629C2F5EC95E1558F36577936AA585C91047",
+          "key": "A293D151AAE4E6E3C854DE11FD6C3936"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 26,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 2089,
+          "iv": "909A6EFFBC8338900D41D8A7D559D1B3",
+          "pt": "F84E9144C38C206D7E2D856C4EA4AE3B",
+          "key": "4D3989AE541AA06E2C89954A9E1644F9BE40AA2F9C513DED"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 27,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 2099,
+          "iv": "F53C7579D38B614428DF19855903DF23",
+          "pt": "9CC5A2163B96745237DAB2413AF3F9EF",
+          "key": "D5D17F33EB689A0B487FAD095AFD9072852C5CFA65386DAF92B5C6AF643CE525"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 28,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 2109,
+          "iv": "14EE1DA7715B0D8602F80CBEF581C4AD",
+          "key": "9197C864B573281BE6A3582027992E24",
+          "ct": "1401BB62C7DFE6B4F1AC2D284993E656"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 29,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 2119,
+          "iv": "E4FC342D54CEAE04BCBE074F26F1502F",
+          "key": "99315793B998CBBD41BF43B26FA6B04169865FF4E34AE18C",
+          "ct": "E43C5DACCAC1B58D6EDC0B1424398143"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 192
+    },
+    {
+      "tgId": 30,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 2129,
+          "iv": "93EA3ABE34682BBE5D56BF64812CE51A",
+          "key": "3189D0701F83A9E128A461C601EE5B19E2480D785554300770DCFE7E8D59DFC4",
+          "ct": "F50033D71FD647A1628F13646F9B9B5C"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 256
+    },
+    {
+      "tgId": 31,
+      "testType": "MCT",
+      "tests": [
+        {
+          "tcId": 2139,
+          "iv": "96730C44F40BC60FAA91DD1526094DC8",
+          "pt": "D40DFFEEF7D89A09C25A46F7542EBC26",
+          "key": "7916645E78FB7A3F5237F507F1AD65BF"
+        }
+      ],
+      "direction": "encrypt",
+      "keyLen": 128
+    },
+    {
+      "tgId": 35,
+      "testType": "MCT",
+      "tests": [
+        {
+          "tcId": 2143,
+          "iv": "145D955AC10CA8EF74EAF463CE4DEEF7",
+          "key": "DC0796B0240A15C368C9AF6C4D8E730E3D79FDC313ED5047",
+          "ct": "8AAD341095077BF4083236366F7FEB12"
+        }
+      ],
+      "direction": "decrypt",
+      "keyLen": 192
+    }
+  ]
+}

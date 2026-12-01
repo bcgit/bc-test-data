@@ -1,0 +1,70 @@
+{
+  "vsId": 0,
+  "algorithm": "SHAKE-128",
+  "revision": "1.0",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1,
+          "msg": "80",
+          "len": 1,
+          "outLen": 128
+        },
+        {
+          "tcId": 465,
+          "msg": "26EC309CFA094579C096614D46D614FBD4195AE6BA1AB04EB8B33630F7BB46A61215B6791B92D13849211194C0CD091C4F3E22E53DC69FDCE54C80",
+          "len": 465,
+          "outLen": 128
+        },
+        {
+          "tcId": 929,
+          "msg": "077D1E88C8DDA25CBCEF6882921ECC7C6DFE79D96E9B9C37A8EF86FB3374281B583C80AD18C81621ABC159D5FA935950CA8D2888E7CA0D082AB7515EFFCD9D96C4E315EB6F16899686E1237BA446EF7A4E8649510AECFE6DA87044225E9C834EBD7E1C698D27D713DE33F5E5B835786F59307B8280",
+          "len": 929,
+          "outLen": 128
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "testType": "MCT",
+      "mctVersion": "standard",
+      "maxOutLen": 4096,
+      "minOutLen": 128,
+      "tests": [
+        {
+          "tcId": 1393,
+          "msg": "56EFBFEFAEBC5446995835D2657A4AC6",
+          "len": 128
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "testType": "VOT",
+      "tests": [
+        {
+          "tcId": 1394,
+          "msg": "7A739F9DAFF69353826A51DD383AC4FF",
+          "len": 128,
+          "outLen": 826
+        },
+        {
+          "tcId": 1564,
+          "msg": "2E9FAEB43A83E9D827889134F5F3E630",
+          "len": 128,
+          "outLen": 483
+        },
+        {
+          "tcId": 1735,
+          "msg": "F09E8C200C5561D8157CE1D2FDE29BA9",
+          "len": 128,
+          "outLen": 1684
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "vsId": 0,
+  "algorithm": "cSHAKE-256",
+  "revision": "1.0",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "hexCustomization": false,
+      "tests": [
+        {
+          "tcId": 1,
+          "msg": "FB3B30",
+          "len": 22,
+          "functionName": "",
+          "customization": "7)L-&P:r;/iT5N^I_L1)|ql8c=W'xSbjEHx<NNsQ~=/<f~L`m<]-l}eD<4Ihw3xfK}0lTBz0X^*`cOPcpw9]vU|FbS~:&,XkDGogn_+JALR/s&akbev y<ou h+!B`+M&",
+          "outLen": 274
+        },
+        {
+          "tcId": 34,
+          "msg": "59941A7065989D37B5E3EC100D150B7BF1233F51BA80CACE0ABA84DAC78F2B0F22CFB398733C81450CD4BE1F16977865ED7096CC62CD1D0D2C6D8CE6FDAA0C5402E2A7857B00",
+          "len": 555,
+          "functionName": "",
+          "customization": ",'8O4;o_WH[qw9_We'~L@X:_Zn'pI7A%vs?,Z",
+          "outLen": 268
+        },
+        {
+          "tcId": 67,
+          "msg": "1610",
+          "len": 15,
+          "functionName": "ParallelHash",
+          "customization": "gs#y[FOt~IS'C'UCw~Co0WA50.cPH?WB*Ppu:KJ]O=1H]mWjT3OLtZq/RliNc~L`p1{q5`*KTe@qFwWAUx{5n,LN^bCLa{yPpPVKqeUs)$w/: gY5Gxi#7p",
+          "outLen": 307
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "testType": "MCT",
+      "hexCustomization": false,
+      "minOutLen": 256,
+      "maxOutLen": 4096,
+      "outLenIncrement": 1,
+      "tests": [
+        {
+          "tcId": 101,
+          "msg": "397CE7424EFCA9B03D37C630856F2BDF573CF7AC593A0EF5177582492FD97AC4",
+          "len": 256,
+          "functionName": "",
+          "customization": ""
+        }
+      ]
+    }
+  ]
+}

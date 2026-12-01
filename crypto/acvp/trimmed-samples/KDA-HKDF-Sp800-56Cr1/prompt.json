@@ -1,0 +1,658 @@
+{
+  "vsId": 0,
+  "algorithm": "KDA",
+  "mode": "HKDF",
+  "revision": "Sp800-56Cr1",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 2,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 512,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-224"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 6,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "AB559531CF15AF070921CF9DDBC59631F2B539A835710FB9E736BAE6",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "E91631AC88380B87AC44BC4EE86C3E73",
+            "ephemeralData": "969253185274A3CDCC69C1C6B924B667A436D22B957F1B223AD0D023"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "E92352ED22507184C40E362C98D55C99",
+            "ephemeralData": "7055345FA831789EFCCEFCE889CF217E5B7FCC1CAD6FE6CE14542007"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 19,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 512,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-256"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 91,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "8E5357BCFF62C31B875DA0CD78A038227BC3AD7D23A9E4E5663A5732D9D5A9BDC7472C0688A467E7DEA0D97EA3F966003DDA1C399D9CF1BA59DF606749A2BB61",
+            "z": "6EBE4E4C1CF9CE8BCE6628A439607C2F9ABD922BA80A01468FE0D5A9",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "3A4CF72D203434CDA8791B908EA93AF4",
+            "ephemeralData": "F3706CB80313092FE8F0B49B43F843C4DBDB0285F1935B28629E57C3"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "190B9D15DFCC0C1FF68839BF8194A145"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 24,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-384"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 116,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "425FDDF0EA92B87091AD1245C7BC77BC5E90ED9E0A215CF0BCFCBF0B",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "8E91FD0B1F001C878E28FA99B059CB55"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "FC12CC112C525954D8FBC106B9A42437",
+            "ephemeralData": "D5A045D75D094F88BBB9B857042772858E1228402D4FC2C4DF94D3B5"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 36,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 176,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "6C43A7F14E0906AC22DFF9FE9B8A184588087C3AE3E597D4670C2ECA2F34E27123F1D91121878D7AB1D784C659412F79CE4351E4927DA34555C978DC84B883A7A65340CA03E689D9EC0FB7872BEC9DE0E9B282B2DB88C463BBDCF8AA607A89695EB0B3F721182B51F62C6C57E05F224E73D8570D21E257594A61E32E387F0558",
+            "z": "C48211027824554FF9DBFE85FD77F39E2F85D9224A03141C022059B2",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "25783F14316B065BE03179532D76BD24"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "910AFFA8355D1D4ACBF2C90C8FB983AF",
+            "ephemeralData": "D45B096183F41834C98D5304FFDC0FE4AA937EA297C225DC57636425"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 42,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512/224"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 206,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "3CD55D9DF5C3A3273C307BC81C4519D49C9800F45D65348D01E81507",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "6AA6837DD8ADF9B3001E845992175FB3",
+            "ephemeralData": "CDCF6844FB4F4206E994AA295E2F64F35263F127A104C65CFE594F5C"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "9332F01298563D7C0E408358FDA3BE58"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 58,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512/256"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 286,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "4B5974C6559445782EB337E2AF17E8A7ACA6E96A3CB427F5634AE2F12CE1BCF273B5947D4DB809AA0DF94234C3619287B21472ADC2F593DFD6C17E5F3E537270E7FB43419F9BBC1F53AC60D094FEB6E2AA21449E52A4EDB7F6331809D75D566EC9D6327A433CA8F7B3C551B0AD8A13EFCB56BD95C13C471975877D48926FE4A5",
+            "z": "ACB3B309BA91067C94A50C63C0A3BD8D0CCEFE47A4C1E890F0D082DE",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "E4677327BF1BB618E85E69CE809CF44E",
+            "ephemeralData": "F0ADA8BA5F243E4D6152551534DDE716F0D7CEC4CEBAF2D3A2BBA0A7"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "9B0AB1E2027B09F8136250AC9E096DE6"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 64,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1152,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-224"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 316,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "C437B7C4A44F3D6837BBAFE8901985FC1E2940B99BD011BAEC6EC17C",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "8A94386CDBAD8BC8AEF24C5BE12F0AF1",
+            "ephemeralData": "025CC86A92B0C34710AEAA0CD90227CA713FC8005A5E5130D2B9D43A"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "845A86D1B8C0F27DE38959C5A830CADF",
+            "ephemeralData": "E91A5B1F9D70AC9698367B5CF568672723760379E58E6002AB64FE3D"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 78,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1088,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-256"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 386,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "50D0C61E85DF583524583250FA5364E8FBDCE18A10EB8D0B869F3ED242A967ADE30FDF61C4170B3CCF648A2D1B0360BE0D525A33EE84EE2F328A35901C2799AE854D535A11723B5610CF0EFE1ABF95BC305BF9DC58ECFA3769F0D3FF6D1B0CDE63A4ECB0C09019072FB220E8BB581F0589A3AC2905FD5372FD14EB2B796A0830B8C9573AC41E60DC",
+            "z": "790D840E7A92148BFCDB1B2E5B44549EA0107DC07F3B0FB1CC41A1DF",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "D339D328D84A10A0E9309BBC44681A5E"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "022CBDC60ECAC4D4EA02568413E085B8",
+            "ephemeralData": "66D6E75A66C4D9662DFF5658BFDAB7D302D01EBA5B2303E4CB14A520"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 81,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 832,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-384"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 401,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "56D7F31B6F59F2E34DE9415E9896D3EBC5064AB1F10A2986B377DEC0",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "832BFD2AD98A6AB8FE448F3838255BEF"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "5292970784CDEEBC711436ED8D4966E7",
+            "ephemeralData": "77A17CC6112402C98D8D3327D5C7E62210B7F3E0978E5C8DCE255602"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 100,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 576,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-512"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 496,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "204C7541BE16A1B04F12839F12C23DA641902A95C3E924C9293B053A576E9E93748843075FB99A20143CFBE22AD2128125122ECD7672606354D4FB5936B6EC4BF5AE72254462B970",
+            "z": "98A71E8C10D47580CAB8770AF67E7811BE61A9D77CEABBBF2EE2FDD8",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "F63B4652EB82614798EBC9D754E77CEF",
+            "ephemeralData": "F5A9AEE68C48E70DC15A8C5214A1A2D228639F82BCCAB42022383E53"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "2954971DC8CF756EE038EEDE393A77CC"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 102,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 512,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-224"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 506,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "E07BA78E92581376DD53B3E246F4D2BC97C3CD2B800BC64A4E5BEB13",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "C42D927A5E33EE875F6F623AC523B8DB"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "4AA2BFC993003FB888926BF98C56632F"
+          },
+          "dkm": "04B5D3BE558BACC0FD3D1882CB09B7E2E811BDA42066290C9BE14DC53934AA15C48B4072C1E6423B7652726976DCD7416102DF962357920E91BD722639126158ACCA6FA30C8234321E4E0C8F0AF12D3F364387361E07FF211C7A30B679A54BEE3A961494F820E2831917DF2BAD76C92AA19C7AE9CDF88FFB7865BFA6F2F9C05C"
+        }
+      ]
+    },
+    {
+      "tgId": 117,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 512,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-256"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 581,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "8AB7943C2D4B618298F969E1D498DA90E557A8D35686576D8A343F4983129D81C363FC847FD36FA7359B2961256CE9EABFE787F45F2061863C13109CF3961DC2",
+            "z": "E80179A417E18E63AAEFEE17FF6145A309B8E2B4AA75637557DE5DFE",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "FF1FEE642C6F00C97658FC9FD84D07F3",
+            "ephemeralData": "7E1635EBEDA66ADF94ADB78C62FCB2C77B6F270DA54E154CFF3CF5EF"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "D59233FEF1A6E9C483B566E26E7445C2"
+          },
+          "dkm": "0EB6C2420484208CDEFD71E1F979DADFFB3E80492A9E877F98DC6AEF54EE1E7B8720F78497D70F90AE0E9B7401C26D15AD22B3CEE3178695BBD69284FBE0737DCDBCE4AB7DBAA10EE7B0C1BE120FD8E06E04D1F106CCC5CB8B98068E3429873BCAD7449C651E544CA0696CC7C7754D2AB71FAE23AC371985F294073D7552533B"
+        }
+      ]
+    },
+    {
+      "tgId": 124,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-384"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 616,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "63351115491358B1A1C87602AF63C5B7DA5DB28B432E6C8CB2DBAEE6",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "B113D1AC07EF2BBCE78039499D8B1EB3"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "5A8620A8D61D043888420A5BF65E9D85"
+          },
+          "dkm": "CD1DE235C8B8F9CC05D7F6FAE6D9FA7628CF344CC163F1D6603F00F13992474AAA67E35CFD3D9F78BD8F85B5E2787DC41A0612D7DAC5D9559A17F54E9C295D17EEBE25EA99A280063495209727B3294984F7662E4F1796C12E4A4636B5504175BF67E187F3DCBB83C52BBF92F505900DF5AEAE5172BF8ED8A3B7972EB4339D68"
+        }
+      ]
+    },
+    {
+      "tgId": 137,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 681,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "084F6508BCA56389D8D23D34A2EA0E73ABB0F118717080CF5499C8312A04368A61C37EB33BCE67F4F3FA2F4C2DA40F34CCE15D4897D5598603A0D723995783071F6BD8B11FDA5409F889EDCBF7836F2BBD6288AE0C55F53A749D8D90D7607DE1C526CF9DCFCC97548F699D8D0FCE249030AF841738492DEE08A87EB62FE47296",
+            "z": "CDA12C644C2D2093A5C723B702DB89BECC5D4F756C9BB658110C7496",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "E42D7E72BD539FE4A3DA67306A4CDD23",
+            "ephemeralData": "CF171D37AE579CF3039749CD152BADC0467675AA9DE505A288001906"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "F285CC66D88045A0135D6C48F3153209"
+          },
+          "dkm": "00522C4FEC7A58E78F5BDD270C470C98B2C8E183434E408BEC53F4D27C59FC07D954E68AC39D4F1CFCF0CED0DA374A3ECA58C62CD5A1E43C48E460169CF323559133167382C0C9AEE3476279C4A2DD77B12025141F7218836BD9B9D696B5630981FBC52B9D794E8581AD3A5A1B4AB636721CF0AF892E870291C4E94281E30463"
+        }
+      ]
+    },
+    {
+      "tgId": 141,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512/224"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 701,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "905A94899AF2EDB4DA9AFDCF5881804D2365458F5D47C5010F17376E",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "D99D176B3D429E8264DA4847B4CF205C",
+            "ephemeralData": "BA30D51CA604DCB0766F00B76B6C867D44806FC9CF84CA3A3AB77352"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "D87DE54A552255A321364819509D6E5C",
+            "ephemeralData": "DE61C84B50342A30D25A72C99A641E106E76A1632D17B3D2D5170520"
+          },
+          "dkm": "0FAFB8BFBF8CA217727FA0CECA6E4C9D71BCE3AA0C3B1147DC880CAFF8C4C6F0FAF759D204DDBC6E00043ABBB74AEE976EA1B5F35BBCBBDABF954AED90C76CA2B33BBCF61DE4589C50D42884C07AC86D6D01CB2E51574D375D23A727EF914777FA634E24FD4162B9FEA6D4CE74354205833985D5F96614175397C05564069111"
+        }
+      ]
+    },
+    {
+      "tgId": 159,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512/256"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 791,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "E5A9B404C5FE54EDE8A2FA75A9D52ADC4A428CFA13F615D8F94719C2B07A4060F87C856C6262C8781D31327EAE14B64DAE1B4F0DE3C3B96B1617678E77721E1B20A9896022D8F899506FBECC622BEF60D69034CF95600A81DCA8455BFC18E8DCFE95A99E748CDDE2EAE56EED4595145C7263A75F4E1CB0CA48FEED00BBE37EBE",
+            "z": "6BDB04F50843083CF4E5644129970F0313A212E1F3472BFCB225EC19",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "5A3AA03E7275740A2FD6106B24F4821A"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "A7432F1C476A35672EEC3E1231CFAC39"
+          },
+          "dkm": "CE38E0C9E059999BFDB4DC6A2723B8C7917CEF58DB52811F522EEB74C57D1E2C63FD14A395C11CF29F6E99FFE8A57FEEF92F7344B27889480A53AE043109F52FDBA0F89C5A6E4967DA52B5C5FA47013F114535C7BCD342BD364A06236EF8B5924C22AFD2F20C624BC15703C5A4D4ACDEC9C882F5BB7FE77D935BF234282DCBA9"
+        }
+      ]
+    },
+    {
+      "tgId": 165,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1152,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-224"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 821,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "C920FE378126C31DF81150559B7157C4B9B0640F7DED3BFB15D3FDA2",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "31FFDFA61EA7B0D81CE1B017C2DF1A78",
+            "ephemeralData": "7F1DDE6D87CFD67A2182F16B2392DCDA79CEBC1EC6D4B950C44C8986"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "F4F9FC0B61274B245A5AB4B6B1C30C75"
+          },
+          "dkm": "922B578D022B62C2EED9B091C0FC4DC2BC68D8570D3C2DAD2636718F2E903A21D99E0A26345844A964CE686DF1E71FFBDE53C20D92B7D6FCBD6B6B3B28699BDB1EFF1DA7AFCECB0269698D79EE17A7C881DDB3701C78496EA4D051092D96612B5ECBF50A19E2C7E805656F1650C02E97795F0B0F1FA7286BB15741A7CA9942B4"
+        }
+      ]
+    },
+    {
+      "tgId": 176,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 1088,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-256"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 876,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0C1CA49A67D7BEF7017889EBD11470734E6514E91F714C1DF4DECCEC47B9BCCD0E50E015A117631BF8C47B76DF2B73930D9BF10A90693EEC3245B2CAF2B7BB7DEE681645A77E0F4070A5525D5E7F63A6A9BFA30336AB3525958793B058D4C04B22D9F542D11C52B09E27B6C68ED474C6F60A9EB302DD56E4AAE861FA2EAD68266BE031D24559B147",
+            "z": "AC7404C01603C82DC121691F831C2DDF53557ED7207D5B1D960BD157",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "B43D4D4F201617518E316530795977F5",
+            "ephemeralData": "B2E6B58172A4F948DD1CD0F302800B7F376F3F7776D169D1AE52F74E"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "25B802870D247FFEBFF47C6E417E550D"
+          },
+          "dkm": "3B0106DBC03584D611419C6ADF38BE3D6C49DBDBB4834FCBD409A45BFF5EA2FA8D9C45F218A15005D420A708DDD4629BCCC00BE67D245067149E1B2B71D95E8EA3E4A47E332806799DB53C61E14529030BB4C68535013778438572FF87A74E09B69946CE586258ADB426EBC93252A6B1C9ABFFE65169E58DE1094C1A1F0319C2"
+        }
+      ]
+    },
+    {
+      "tgId": 182,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 832,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-384"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 906,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "5CE18B0FBC7C5EEBD73850EAB803428ABF93B1D1D369BF99FFE2C896",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "46E3EDF3E729840C0CA34F4450083BC0"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "DD0EF0264B379984195FAA03E119F3CC"
+          },
+          "dkm": "086DDDCE6EA18FDBD90BD3BF7014394E708D7800B79B8942B82D440876F4A393E3D5B5EF628DC5AD3F4F9E0DC5A62BD752CE0416FC97371B1D7E321353E2FAAEA828FDC79C20D46AA8356E22FA9CC7D101A3C9E6DB0C726CE1821AB1B0DDE756B314DFD9A0A10F8B1E666F7878F3AA868725E83D541B3F4F2425649DE4B4B6C6"
+        }
+      ]
+    },
+    {
+      "tgId": 196,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 1024,
+        "saltLen": 576,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-512"
+      },
+      "zLength": 224,
+      "tests": [
+        {
+          "tcId": 976,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "704080A1995D29E365D9C143A8793DB51EDECDE1175D94800730CE290073AF87B679DE7C8AD8A0349D56F1824F3C35F90542392E3DCB7A4FBC0A7A3992C63A575B1080DD7243F757",
+            "z": "001D0DD5C672D0653ED5BAC167BC3F94EDCE35052ADC41C67EB61500",
+            "l": 1024
+          },
+          "fixedInfoPartyU": {
+            "partyId": "0EA34E6173586017CC16EC5300669670"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "24B8A8EFA2300B01ABE6D7F66CA4D1EB",
+            "ephemeralData": "E6E152547FBE7A93783CEAD3632D16DD6162614FF028A79ACECE6EB9"
+          },
+          "dkm": "2BEDED1A573EA4680A4C8C96C0B7E25E5F82571ADD02D569C2D41354D0B88AEC007242F9AEEAEFC01CAB425B30F549F60878DB12E284AF7013234645BFC8F8B60CB7CB8278DF23A94840461B51B736BA788A54ED8CFAF9640F050E21E7678B80F643723BD6C33043220725F3B96537DF4E1FB55153B578D678E5F72994678DBD"
+        }
+      ]
+    }
+  ]
+}

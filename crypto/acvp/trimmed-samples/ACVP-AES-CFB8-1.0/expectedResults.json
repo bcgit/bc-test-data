@@ -1,0 +1,1498 @@
+{
+  "vsId": 0,
+  "algorithm": "ACVP-AES-CFB8",
+  "revision": "1.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "ct": "45"
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "tests": [
+        {
+          "tcId": 8,
+          "ct": "35"
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "tests": [
+        {
+          "tcId": 29,
+          "ct": "3A"
+        }
+      ]
+    },
+    {
+      "tgId": 4,
+      "tests": [
+        {
+          "tcId": 157,
+          "ct": "0E"
+        }
+      ]
+    },
+    {
+      "tgId": 5,
+      "tests": [
+        {
+          "tcId": 285,
+          "ct": "D5"
+        }
+      ]
+    },
+    {
+      "tgId": 6,
+      "tests": [
+        {
+          "tcId": 291,
+          "ct": "8E"
+        }
+      ]
+    },
+    {
+      "tgId": 7,
+      "tests": [
+        {
+          "tcId": 315,
+          "ct": "6C"
+        }
+      ]
+    },
+    {
+      "tgId": 8,
+      "tests": [
+        {
+          "tcId": 443,
+          "ct": "DE"
+        }
+      ]
+    },
+    {
+      "tgId": 9,
+      "tests": [
+        {
+          "tcId": 635,
+          "ct": "5C"
+        }
+      ]
+    },
+    {
+      "tgId": 10,
+      "tests": [
+        {
+          "tcId": 640,
+          "ct": "46"
+        }
+      ]
+    },
+    {
+      "tgId": 11,
+      "tests": [
+        {
+          "tcId": 656,
+          "ct": "DD"
+        }
+      ]
+    },
+    {
+      "tgId": 12,
+      "tests": [
+        {
+          "tcId": 784,
+          "ct": "E3"
+        }
+      ]
+    },
+    {
+      "tgId": 13,
+      "tests": [
+        {
+          "tcId": 1040,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 14,
+      "tests": [
+        {
+          "tcId": 1047,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 15,
+      "tests": [
+        {
+          "tcId": 1068,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 16,
+      "tests": [
+        {
+          "tcId": 1196,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 17,
+      "tests": [
+        {
+          "tcId": 1324,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 18,
+      "tests": [
+        {
+          "tcId": 1330,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 19,
+      "tests": [
+        {
+          "tcId": 1354,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 20,
+      "tests": [
+        {
+          "tcId": 1482,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 21,
+      "tests": [
+        {
+          "tcId": 1674,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 22,
+      "tests": [
+        {
+          "tcId": 1679,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 23,
+      "tests": [
+        {
+          "tcId": 1695,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 24,
+      "tests": [
+        {
+          "tcId": 1823,
+          "pt": "00"
+        }
+      ]
+    },
+    {
+      "tgId": 25,
+      "tests": [
+        {
+          "tcId": 2079,
+          "ct": "4EE17694BBFC7EF4CE603CD14D5E8EBDF1AB7BD84F2A7C4E4E1577B81205DEDB"
+        }
+      ]
+    },
+    {
+      "tgId": 26,
+      "tests": [
+        {
+          "tcId": 2089,
+          "ct": "873BA13C88A924748AC81640AE0FFB15"
+        }
+      ]
+    },
+    {
+      "tgId": 27,
+      "tests": [
+        {
+          "tcId": 2099,
+          "ct": "0FB85B73D56D4EBC46BD9AD73784B1F0"
+        }
+      ]
+    },
+    {
+      "tgId": 28,
+      "tests": [
+        {
+          "tcId": 2109,
+          "pt": "7C34CF17145CFF5D2522BBF61FC919BF"
+        }
+      ]
+    },
+    {
+      "tgId": 29,
+      "tests": [
+        {
+          "tcId": 2119,
+          "pt": "A4B49995FC9530E7AC582BDEF32CFCF6"
+        }
+      ]
+    },
+    {
+      "tgId": 30,
+      "tests": [
+        {
+          "tcId": 2129,
+          "pt": "72918C0470065FD8E9EE5C899F7A29E2"
+        }
+      ]
+    },
+    {
+      "tgId": 31,
+      "tests": [
+        {
+          "tcId": 2139,
+          "resultsArray": [
+            {
+              "key": "2D4BA15381AAA6EA0F6F98BF3A98C59A",
+              "iv": "7385CF1FA84916CAF549C1CC45565113",
+              "pt": "94",
+              "ct": "1B"
+            },
+            {
+              "key": "18C38C3A9CC9695988C3679D078E0481",
+              "iv": "35882D691D63CFB387ACFF223D16C11B",
+              "pt": "32",
+              "ct": "15"
+            },
+            {
+              "key": "A31685ECAF9EAABF8B60E3B776939094",
+              "iv": "BBD509D63357C3E603A3842A711D9415",
+              "pt": "53",
+              "ct": "C4"
+            },
+            {
+              "key": "36DA7373D8001163C2A89406E2D06650",
+              "iv": "95CCF69F779EBBDC49C877B19443F6C4",
+              "pt": "48",
+              "ct": "D4"
+            },
+            {
+              "key": "F3510777382B53F1758F05F88D540F84",
+              "iv": "C58B7404E02B4292B72791FE6F8469D4",
+              "pt": "BE",
+              "ct": "65"
+            },
+            {
+              "key": "274D16CFA92CA4B9BEDBBB1998B147E1",
+              "iv": "D41C11B89107F748CB54BEE115E54865",
+              "pt": "F6",
+              "ct": "15"
+            },
+            {
+              "key": "D333EC415575E166CB7F0ED444CD6AF4",
+              "iv": "F47EFA8EFC5945DF75A4B5CDDC7C2D15",
+              "pt": "4D",
+              "ct": "99"
+            },
+            {
+              "key": "62B7BDB0E616D97BB6F223EA2F99306D",
+              "iv": "B18451F1B363381D7D8D2D3E6B545A99",
+              "pt": "16",
+              "ct": "6C"
+            },
+            {
+              "key": "CD2823E64DD2AF8BBF9B80D07EF71201",
+              "iv": "AF9F9E56ABC476F00969A33A516E226C",
+              "pt": "61",
+              "ct": "C8"
+            },
+            {
+              "key": "B1CE58A55D68082A50005256FB6CF9C9",
+              "iv": "7CE67B4310BAA7A1EF9BD286859BEBC8",
+              "pt": "B8",
+              "ct": "57"
+            },
+            {
+              "key": "69E428BA1EFB9CBCC82550C5719E369E",
+              "iv": "D82A701F43939496982502938AF2CF57",
+              "pt": "64",
+              "ct": "67"
+            },
+            {
+              "key": "6CDE27079B2021072D2F6725DC22E0F9",
+              "iv": "053A0FBD85DBBDBBE50A37E0ADBCD667",
+              "pt": "CB",
+              "ct": "1A"
+            },
+            {
+              "key": "0D09D051ECEB39F172ACDAEAF22055E3",
+              "iv": "61D7F75677CB18F65F83BDCF2E02B51A",
+              "pt": "33",
+              "ct": "D5"
+            },
+            {
+              "key": "DCBE013E55899D6EB2C6E84BFBD12636",
+              "iv": "D1B7D16FB962A49FC06A32A109F173D5",
+              "pt": "C4",
+              "ct": "09"
+            },
+            {
+              "key": "77B9C9F937B7C468B3EF94CBABB9F33F",
+              "iv": "AB07C8C7623E590601297C805068D509",
+              "pt": "88",
+              "ct": "B8"
+            },
+            {
+              "key": "63C7BC377A9A2051052CD97F62967687",
+              "iv": "147E75CE4D2DE439B6C34DB4C92F85B8",
+              "pt": "3A",
+              "ct": "E4"
+            },
+            {
+              "key": "273005E200DA74A0F6391E698F87CF63",
+              "iv": "44F7B9D57A4054F1F315C716ED11B9E4",
+              "pt": "D9",
+              "ct": "B0"
+            },
+            {
+              "key": "964B831F148BC2EEDCA039EE5E428FD3",
+              "iv": "B17B86FD1451B64E2A992787D1C540B0",
+              "pt": "EC",
+              "ct": "B9"
+            },
+            {
+              "key": "D4B5D962905F1F289476E9F5AA10E36A",
+              "iv": "42FE5A7D84D4DDC648D6D01BF4526CB9",
+              "pt": "E5",
+              "ct": "DF"
+            },
+            {
+              "key": "5111518A6021C1E012252544191FECB5",
+              "iv": "85A488E8F07EDEC88653CCB1B30F0FDF",
+              "pt": "A6",
+              "ct": "C1"
+            },
+            {
+              "key": "E80724C0D23DDB757BA579D20D8F9174",
+              "iv": "B916754AB21C1A9569805C9614907DC1",
+              "pt": "1C",
+              "ct": "3C"
+            },
+            {
+              "key": "744D1933342FF21100833D9A84892948",
+              "iv": "9C4A3DF3E61229647B2644488906B83C",
+              "pt": "53",
+              "ct": "08"
+            },
+            {
+              "key": "CF40E73E501C5ABBDF990450749EB340",
+              "iv": "BB0DFE0D6433A8AADF1A39CAF0179A08",
+              "pt": "5D",
+              "ct": "E7"
+            },
+            {
+              "key": "1A2C6D8A7887F4A112463FC0E3DF0EA7",
+              "iv": "D56C8AB4289BAE1ACDDF3B909741BDE7",
+              "pt": "D4",
+              "ct": "58"
+            },
+            {
+              "key": "5480D9B8FA06610321B81D4EEE11A4FF",
+              "iv": "4EACB432828195A233FE228E0DCEAA58",
+              "pt": "C2",
+              "ct": "42"
+            },
+            {
+              "key": "33AB9C46BAC5981C30FE64329C3861BD",
+              "iv": "672B45FE40C3F91F1146797C7229C542",
+              "pt": "BF",
+              "ct": "CB"
+            },
+            {
+              "key": "963340B7C9CF84C4633067BC76CD8976",
+              "iv": "A598DCF1730A1CD853CE038EEAF5E8CB",
+              "pt": "72",
+              "ct": "74"
+            },
+            {
+              "key": "ED4158C67A48259F8CA8D8EA9A60E202",
+              "iv": "7B721871B387A15BEF98BF56ECAD6B74",
+              "pt": "0C",
+              "ct": "77"
+            },
+            {
+              "key": "A9A38F4C4B1E83D9B1E63CEAA19E3775",
+              "iv": "44E2D78A3156A6463D4EE4003BFED577",
+              "pt": "5F",
+              "ct": "F3"
+            },
+            {
+              "key": "5267F71D31AAE7ABEF37F7CC5BA08186",
+              "iv": "FBC478517AB464725ED1CB26FA3EB6F3",
+              "pt": "C2",
+              "ct": "23"
+            },
+            {
+              "key": "CA732972899C2AF6BCDB16B9F00388A5",
+              "iv": "9814DE6FB836CD5D53ECE175ABA30923",
+              "pt": "60",
+              "ct": "3A"
+            },
+            {
+              "key": "B97609A4CC80354EC5E23EFCE9A2789F",
+              "iv": "730520D6451C1FB87939284519A1F03A",
+              "pt": "56",
+              "ct": "5E"
+            },
+            {
+              "key": "4A252BBA269A5321B8E3902CAE92BAC1",
+              "iv": "F353221EEA1A666F7D01AED04730C25E",
+              "pt": "A6",
+              "ct": "96"
+            },
+            {
+              "key": "E4DEA437794F45B70965F62113B05C57",
+              "iv": "AEFB8F8D5FD51696B186660DBD22E696",
+              "pt": "2D",
+              "ct": "E3"
+            },
+            {
+              "key": "53FA7D121CC1D68206ADF0CA81D001B4",
+              "iv": "B724D925658E93350FC806EB92605DE3",
+              "pt": "A8",
+              "ct": "F6"
+            },
+            {
+              "key": "778BAD370CF22D360623634DBBEDB442",
+              "iv": "2471D0251033FBB4008E93873A3DB5F6",
+              "pt": "07",
+              "ct": "19"
+            },
+            {
+              "key": "5F5546B1270C17F90DB8F16572BE095B",
+              "iv": "28DEEB862BFE3ACF0B9B9228C953BD19",
+              "pt": "04",
+              "ct": "05"
+            },
+            {
+              "key": "8B638224A179E4CEA5C4FDDB40F7C35E",
+              "iv": "D436C4958675F337A87C0CBE3249CA05",
+              "pt": "8A",
+              "ct": "01"
+            },
+            {
+              "key": "845E9ACCD1B3C18D4AFA731FF764E55F",
+              "iv": "0F3D18E870CA2543EF3E8EC4B7932601",
+              "pt": "BA",
+              "ct": "BD"
+            },
+            {
+              "key": "BE66E85E5FA0AFB98A37EFD2698FB0E2",
+              "iv": "3A3872928E136E34C0CD9CCD9EEB55BD",
+              "pt": "6B",
+              "ct": "B7"
+            },
+            {
+              "key": "69782278341303F26AA8548950FDD355",
+              "iv": "D71ECA266BB3AC4BE09FBB5B397263B7",
+              "pt": "9E",
+              "ct": "AF"
+            },
+            {
+              "key": "2D9FFF78B287F9A0ACA08C35C8DA46FA",
+              "iv": "44E7DD008694FA52C608D8BC982795AF",
+              "pt": "E8",
+              "ct": "3E"
+            },
+            {
+              "key": "417AFB0189095ED856AFB16E07D395C4",
+              "iv": "6CE504793B8EA778FA0F3D5BCF09D33E",
+              "pt": "7B",
+              "ct": "C5"
+            },
+            {
+              "key": "37AB4519633BB6CD877DA23F623B8D01",
+              "iv": "76D1BE18EA32E815D1D2135165E818C5",
+              "pt": "D4",
+              "ct": "11"
+            },
+            {
+              "key": "255DFEA0109D9C5B2FFD51D6438F4810",
+              "iv": "12F6BBB973A62A96A880F3E921B4C511",
+              "pt": "41",
+              "ct": "54"
+            },
+            {
+              "key": "BCF3EC5823AC43FC5C0494EB299F9944",
+              "iv": "99AE12F83331DFA773F9C53D6A10D154",
+              "pt": "74",
+              "ct": "FE"
+            },
+            {
+              "key": "ADA85AD4EBC79304B0659A37C65270BA",
+              "iv": "115BB68CC86BD0F8EC610EDCEFCDE9FE",
+              "pt": "24",
+              "ct": "77"
+            },
+            {
+              "key": "C63996683615D5082975C189050E16CD",
+              "iv": "6B91CCBCDDD2460C99105BBEC35C6677",
+              "pt": "CC",
+              "ct": "16"
+            },
+            {
+              "key": "81A802303E17A0EF5867CB1BE64014DB",
+              "iv": "47919458080275E771120A92E34E0216",
+              "pt": "3D",
+              "ct": "A2"
+            },
+            {
+              "key": "12374948001247608583E97B96789879",
+              "iv": "939F4B783E05E78FDDE4226070388CA2",
+              "pt": "9F",
+              "ct": "2C"
+            },
+            {
+              "key": "3984A02843056546E77FE7CE22081055",
+              "iv": "2BB3E9604317222662FC0EB5B470882C",
+              "pt": "FB",
+              "ct": "D9"
+            },
+            {
+              "key": "855EA7E1E2F76D866B30C7B91A7A928C",
+              "iv": "BCDA07C9A1F208C08C4F2077387282D9",
+              "pt": "79",
+              "ct": "AB"
+            },
+            {
+              "key": "AF6E89BE94E6D3E8C0E04B75ADDEFB27",
+              "iv": "2A302E5F7611BE6EABD08CCCB7A469AB",
+              "pt": "E6",
+              "ct": "69"
+            },
+            {
+              "key": "AB7D70BCAEF143AFCF8DB4354C16DD4E",
+              "iv": "0413F9023A1790470F6DFF40E1C82669",
+              "pt": "51",
+              "ct": "88"
+            },
+            {
+              "key": "F9487915CAACDB07D7349647364770C6",
+              "iv": "523509A9645D98A818B922727A51AD88",
+              "pt": "BD",
+              "ct": "2A"
+            },
+            {
+              "key": "BB57E80CB3D0A1310294C1C951113BEC",
+              "iv": "421F9119797C7A36D5A0578E67564B2A",
+              "pt": "52",
+              "ct": "4A"
+            },
+            {
+              "key": "CEC115B373D21DB23236C0A697E788A6",
+              "iv": "7596FDBFC002BC8330A2016FC6F6B34A",
+              "pt": "AD",
+              "ct": "82"
+            },
+            {
+              "key": "7EC8A495FE1C517378D3DF6BB1FD8E24",
+              "iv": "B009B1268DCE4CC14AE51FCD261A0682",
+              "pt": "6D",
+              "ct": "25"
+            },
+            {
+              "key": "9C6CC2F8BAD130FB32C3CCBD6B484D01",
+              "iv": "E2A4666D44CD61884A1013D6DAB5C325",
+              "pt": "39",
+              "ct": "5E"
+            },
+            {
+              "key": "08B39A02EBAC77E5D0D772F0C0CB6B5F",
+              "iv": "94DF58FA517D471EE214BE4DAB83265E",
+              "pt": "21",
+              "ct": "63"
+            },
+            {
+              "key": "4D8C524BA8B2D93C56640A4C8321EF3C",
+              "iv": "453FC849431EAED986B378BC43EA8463",
+              "pt": "1E",
+              "ct": "D0"
+            },
+            {
+              "key": "907471ED1F4FE134987EBC427139E6EC",
+              "iv": "DDF823A6B7FD3808CE1AB60EF21809D0",
+              "pt": "53",
+              "ct": "B1"
+            },
+            {
+              "key": "16281E017971ABEDCC466ED88F89495D",
+              "iv": "865C6FEC663E4AD95438D29AFEB0AFB1",
+              "pt": "63",
+              "ct": "E8"
+            },
+            {
+              "key": "235E28252CB558C224285505C66D8DB5",
+              "iv": "3576362455C4F32FE86E3BDD49E4C4E8",
+              "pt": "20",
+              "ct": "AD"
+            },
+            {
+              "key": "1A94B3EB88539BA56A7458B006523018",
+              "iv": "39CA9BCEA4E6C3674E5C0DB5C03FBDAD",
+              "pt": "18",
+              "ct": "20"
+            },
+            {
+              "key": "175FB5B723996FA20BC94C0922D7FF38",
+              "iv": "0DCB065CABCAF40761BD14B92485CF20",
+              "pt": "AC",
+              "ct": "60"
+            },
+            {
+              "key": "0A2935E45D2C18369285550808007258",
+              "iv": "1D7680537EB57794994C19012AD78D60",
+              "pt": "35",
+              "ct": "8A"
+            },
+            {
+              "key": "8E0FF05C08663134257931ED3B7073D2",
+              "iv": "8426C5B8554A2902B7FC64E53370018A",
+              "pt": "FF",
+              "ct": "D7"
+            },
+            {
+              "key": "9D00AE2A69B3E14875D2C75E861F6A05",
+              "iv": "130F5E7661D5D07C50ABF6B3BD6F19D7",
+              "pt": "3D",
+              "ct": "76"
+            },
+            {
+              "key": "0AF1A0896EC7B2B7D76084DA5B6F3773",
+              "iv": "97F10EA3077453FFA2B24384DD705D76",
+              "pt": "26",
+              "ct": "5F"
+            },
+            {
+              "key": "A82D9FD739DA7B2CBEF1EE29E12CC92C",
+              "iv": "A2DC3F5E571DC99B69916AF3BA43FE5F",
+              "pt": "87",
+              "ct": "CD"
+            },
+            {
+              "key": "05976AAD95EE9A7DD1A4CD14A1C97CE1",
+              "iv": "ADBAF57AAC34E1516F55233D40E5B5CD",
+              "pt": "67",
+              "ct": "81"
+            },
+            {
+              "key": "253278414BEC2C26B008BEA17E11AC60",
+              "iv": "20A512ECDE02B65B61AC73B5DFD8D081",
+              "pt": "5C",
+              "ct": "FE"
+            },
+            {
+              "key": "74C607CDFCD1A9D2C04E3150BB47919E",
+              "iv": "51F47F8CB73D85F470468FF1C5563DFE",
+              "pt": "CD",
+              "ct": "1B"
+            },
+            {
+              "key": "B7D6FE12BDCFA46AF15E5A133F463085",
+              "iv": "C310F9DF411E0DB831106B438401A11B",
+              "pt": "8C",
+              "ct": "C2"
+            },
+            {
+              "key": "01B903D8B02DD301B080BCFD1C259A47",
+              "iv": "B66FFDCA0DE2776B41DEE6EE2363AAC2",
+              "pt": "BF",
+              "ct": "0B"
+            },
+            {
+              "key": "7F6D9A04A04E6F088C381BAA03CA0F4C",
+              "iv": "7ED499DC1063BC093CB8A7571FEF950B",
+              "pt": "A2",
+              "ct": "89"
+            },
+            {
+              "key": "913AFFE6C603FD2DDFDD4D51312982C5",
+              "iv": "EE5765E2664D922553E556FB32E38D89",
+              "pt": "EC",
+              "ct": "16"
+            },
+            {
+              "key": "319C23F27EB940F4C996D6EFF52441D3",
+              "iv": "A0A6DC14B8BABDD9164B9BBEC40DC316",
+              "pt": "EA",
+              "ct": "EE"
+            },
+            {
+              "key": "2A4774D3FC906576C2A259A2B10CE03D",
+              "iv": "1BDB5721822925820B348F4D4428A1EE",
+              "pt": "C0",
+              "ct": "C2"
+            },
+            {
+              "key": "B70B6EAFF5C38FA3B436EB1F460916FF",
+              "iv": "9D4C1A7C0953EAD57694B2BDF705F6C2",
+              "pt": "38",
+              "ct": "17"
+            },
+            {
+              "key": "E598A50641310F1CC7C1A3E9B2DA09E8",
+              "iv": "5293CBA9B4F280BF73F748F6F4D31F17",
+              "pt": "7D",
+              "ct": "29"
+            },
+            {
+              "key": "B5433F2BC63BA937728A858FEE1CB7C1",
+              "iv": "50DB9A2D870AA62BB54B26665CC6BE29",
+              "pt": "FA",
+              "ct": "C4"
+            },
+            {
+              "key": "576EFC5B675782AE64DEB3BA93CBC405",
+              "iv": "E22DC370A16C2B99165436357DD773C4",
+              "pt": "0D",
+              "ct": "7F"
+            },
+            {
+              "key": "D2F3DE44D20BE452352698C20970037A",
+              "iv": "859D221FB55C66FC51F82B789ABBC77F",
+              "pt": "0D",
+              "ct": "DC"
+            },
+            {
+              "key": "935C8268C20E9740BE36FC0124D558A6",
+              "iv": "41AF5C2C100573128B1064C32DA55BDC",
+              "pt": "FB",
+              "ct": "55"
+            },
+            {
+              "key": "0A180C690AB8FA4E25929ABCB259ECF3",
+              "iv": "99448E01C8B66D0E9BA466BD968CB455",
+              "pt": "C9",
+              "ct": "B7"
+            },
+            {
+              "key": "25133892BBC04E1175ED1BD952E9F344",
+              "iv": "2F0B34FBB178B45F507F8165E0B01FB7",
+              "pt": "82",
+              "ct": "AB"
+            },
+            {
+              "key": "A4ED0C105D651FA162AF114B039E7CEF",
+              "iv": "81FE3482E6A551B017420A9251778FAB",
+              "pt": "8F",
+              "ct": "DD"
+            },
+            {
+              "key": "2CC19A3EEE96C1313CA5ED66036F3432",
+              "iv": "882C962EB3F3DE905E0AFC2D00F148DD",
+              "pt": "F9",
+              "ct": "DE"
+            },
+            {
+              "key": "D5C0086AFC1A7CAE7E5D378C7FDC99EC",
+              "iv": "F9019254128CBD9F42F8DAEA7CB3ADDE",
+              "pt": "61",
+              "ct": "80"
+            },
+            {
+              "key": "5F0CA489FD63B77B32AE1D872E05CD6C",
+              "iv": "8ACCACE30179CBD54CF32A0B51D95480",
+              "pt": "FD",
+              "ct": "B1"
+            },
+            {
+              "key": "D9F6DB455A2B3A05D7446D0428F5AFDD",
+              "iv": "86FA7FCCA7488D7EE5EA708306F062B1",
+              "pt": "2C",
+              "ct": "51"
+            },
+            {
+              "key": "AABA8011FFDDD0BDD946D29899B8788C",
+              "iv": "734C5B54A5F6EAB80E02BF9CB14DD751",
+              "pt": "79",
+              "ct": "E2"
+            },
+            {
+              "key": "9D9DA93B9D1C3FA4814A0D0CE70AF36E",
+              "iv": "3727292A62C1EF19580CDF947EB28BE2",
+              "pt": "EE",
+              "ct": "DB"
+            },
+            {
+              "key": "01B7B21E63B1626553C8C246CA2682B5",
+              "iv": "9C2A1B25FEAD5DC1D282CF4A2D2C71DB",
+              "pt": "AF",
+              "ct": "6A"
+            },
+            {
+              "key": "EB65BA668B5D9A2F73EFB60621C30BDF",
+              "iv": "EAD20878E8ECF84A20277440EBE5896A",
+              "pt": "29",
+              "ct": "7A"
+            },
+            {
+              "key": "44520BA2CE3098859182C615BBDB86A5",
+              "iv": "AF37B1C4456D02AAE26D70139A188D7A",
+              "pt": "6F",
+              "ct": "65"
+            },
+            {
+              "key": "413FE849D2F5CA6F77B1A4B08B1BB1C0",
+              "iv": "056DE3EB1CC552EAE63362A530C03765",
+              "pt": "4C",
+              "ct": "95"
+            },
+            {
+              "key": "6424A3F7086593AAFABA666588ACE255",
+              "iv": "251B4BBEDA9059C58D0BC2D503B75395",
+              "pt": "25",
+              "ct": "57"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 35,
+      "tests": [
+        {
+          "tcId": 2143,
+          "resultsArray": [
+            {
+              "key": "599BE04DAB4F52E4D9E2942E50766067570969800883DAE6",
+              "iv": "7C72E452CC2337451209257A2C788CCA",
+              "pt": "C9",
+              "ct": "A7"
+            },
+            {
+              "key": "08856A496A63903168A3A9246DFD5BA88AF7ED020FE5CC2F",
+              "iv": "B1413D0A3D8B3BCFDDFE8482076616C9",
+              "pt": "C8",
+              "ct": "D5"
+            },
+            {
+              "key": "924295C3D489B05BC27164F3301E6641785B852F648E75E7",
+              "iv": "AAD2CDD75DE33DE9F2AC682D6B6BB9C8",
+              "pt": "60",
+              "ct": "6A"
+            },
+            {
+              "key": "22F7791581732BC766F98B5C7DF749F527C0A731B73E1487",
+              "iv": "A488EFAF4DE92FB45F9B221ED3B06160",
+              "pt": "E9",
+              "ct": "9C"
+            },
+            {
+              "key": "679B8079EA6E103220123A8351B7B1BED71ABCBCD284CA6E",
+              "iv": "46EBB1DF2C40F84BF0DA1B8D65BADEE9",
+              "pt": "1B",
+              "ct": "F5"
+            },
+            {
+              "key": "FF00379F0F91AA14716702E3B48AC645B44AD7A2BEA37375",
+              "iv": "51753860E53D77FB63506B1E6C27B91B",
+              "pt": "F0",
+              "ct": "26"
+            },
+            {
+              "key": "693DCCFEEB3579B7A16BE1A2A0BBF813E17C033CACC75A85",
+              "iv": "D00CE34114313E565536D49E126429F0",
+              "pt": "20",
+              "ct": "A3"
+            },
+            {
+              "key": "388313F5BCEDDBDD2D2DC42F8FBFC09FFEC420650C95F1A5",
+              "iv": "8C46258D2F04388C1FB82359A052AB20",
+              "pt": "11",
+              "ct": "6A"
+            },
+            {
+              "key": "2232EC1CA22B496F4317713A03C75DF356B98A5F858799B4",
+              "iv": "6E3AB5158C789D6CA87DAA3A89126811",
+              "pt": "BF",
+              "ct": "B2"
+            },
+            {
+              "key": "7E0DBB6AB625110DA759B8BB2C157EEAEAA9F73F31F5280B",
+              "iv": "E44EC9812FD22319BC107D60B472B1BF",
+              "pt": "7F",
+              "ct": "62"
+            },
+            {
+              "key": "F327505F00094869A5C27D6C1870F2A15ABA1930BE467274",
+              "iv": "029BC5D734658C4BB013EE0F8FB35A7F",
+              "pt": "3E",
+              "ct": "64"
+            },
+            {
+              "key": "D1BE2F9D676D91A411BAA6B33789879D6E50319E3BFC8E4A",
+              "iv": "B478DBDF2FF9753C34EA28AE85BAFC3E",
+              "pt": "CA",
+              "ct": "CD"
+            },
+            {
+              "key": "E9D63EE74576841199DBC2737428FE7794A941B607BB8B80",
+              "iv": "886164C043A179EAFAF970283C4705CA",
+              "pt": "5D",
+              "ct": "B5"
+            },
+            {
+              "key": "4440866C605EA5ED91CDA9F66D8271F3125FFF7C8CD2F1DD",
+              "iv": "08166B8519AA8F8486F6BECA8B697A5D",
+              "pt": "49",
+              "ct": "FC"
+            },
+            {
+              "key": "A723E70A6503DE05EA431E5CB40FED1ACBD57B850C575C94",
+              "iv": "7B8EB7AAD98D9CE9D98A84F98085AD49",
+              "pt": "3A",
+              "ct": "E8"
+            },
+            {
+              "key": "247EF4C767CBEAAF0D18FB38E972BEB558C9EA07751ABFAE",
+              "iv": "E75BE5645D7D53AF931C9182794DE33A",
+              "pt": "AB",
+              "ct": "AA"
+            },
+            {
+              "key": "E984F07500A9A31A5CE279F9AADCC1061800168C2781A505",
+              "iv": "51FA82C143AE7FB340C9FC8B529B1AAB",
+              "pt": "14",
+              "ct": "B5"
+            },
+            {
+              "key": "AC90D682E4BBBAD863061A1173EDFFB63948C74045252E11",
+              "iv": "3FE463E8D9313EB02148D1CC62A48B14",
+              "pt": "4E",
+              "ct": "C2"
+            },
+            {
+              "key": "4E1F19D4522B5F5347C4C977A734B832058F95E92AA2505F",
+              "iv": "24C2D366D4D947843CC752A96F877E4E",
+              "pt": "5A",
+              "ct": "8B"
+            },
+            {
+              "key": "DE074D9E1AC317EECCE2B36F6C9C839C587195B8893F2905",
+              "iv": "8B267A18CBA83BAE5DFE0051A39D795A",
+              "pt": "8A",
+              "ct": "BD"
+            },
+            {
+              "key": "B67BC4DC6B8366BE952E457279F5D79B6A27443B35569A8F",
+              "iv": "59CCF61D156954073256D183BC69B38A",
+              "pt": "1E",
+              "ct": "50"
+            },
+            {
+              "key": "16841D546AA402B9DD2F0974BC607D4CF51ECB8DA4379B91",
+              "iv": "48014C06C595AAD79F398FB69161011E",
+              "pt": "11",
+              "ct": "07"
+            },
+            {
+              "key": "BDB5046B2D51D7096337B1B356DA08F577A4FCCFDA9D1E80",
+              "iv": "BE18B8C7EABA75B982BA37427EAA8511",
+              "pt": "EA",
+              "ct": "B0"
+            },
+            {
+              "key": "BBC01F8CF6C49A4C91B5FBC6E652D9D65DCEEA456B28CD6A",
+              "iv": "F2824A75B088D1232A6A168AB1B5D3EA",
+              "pt": "22",
+              "ct": "45"
+            },
+            {
+              "key": "13192C3AE28B6A7587C026B116767A1659E64F7DD45CD648",
+              "iv": "1675DD77F024A3C00428A538BF741B22",
+              "pt": "11",
+              "ct": "39"
+            },
+            {
+              "key": "8DCA9FE4CDE54858680FBCC399AAAEB4B1705EA869E7CD59",
+              "iv": "EFCF9A728FDCD4A2E89611D5BDBB1B11",
+              "pt": "E3",
+              "ct": "2D"
+            },
+            {
+              "key": "AF116D47E58066AC55D420F4A70359736F2FB2645D5027BA",
+              "iv": "3DDB9C373EA9F7C7DE5FECCC34B7EAE3",
+              "pt": "0F",
+              "ct": "F4"
+            },
+            {
+              "key": "48F320F8BD3D36167F2E1B2FC01BD5A5CC6A1903F85228B5",
+              "iv": "2AFA3BDB67188CD6A345AB67A5020F0F",
+              "pt": "45",
+              "ct": "BA"
+            },
+            {
+              "key": "5F00234B14C095675599039FB2A9BAF7409F7110B771B6F0",
+              "iv": "2AB718B072B26F528CF568134F239E45",
+              "pt": "39",
+              "ct": "71"
+            },
+            {
+              "key": "103319649DCD847BB29F2CDDBEC14C62D325DA7DDF2336C9",
+              "iv": "E7062F420C68F69593BAAB6D68528039",
+              "pt": "05",
+              "ct": "1C"
+            },
+            {
+              "key": "3EC7DD4ECB2A2648881AB32036BA2215961FCBA095D229CC",
+              "iv": "3A859FFD887B6E77453A11DD4AF11F05",
+              "pt": "67",
+              "ct": "33"
+            },
+            {
+              "key": "0153FB0ABD3EF63C3AD239A1BE8D3F15FF764096490FF8AB",
+              "iv": "B2C88A8188371D0069698B36DCDDD167",
+              "pt": "4C",
+              "ct": "74"
+            },
+            {
+              "key": "4A1144DDEBB7BD81E966C4A29CED4EE8A3BACF869FE022E7",
+              "iv": "D3B4FD03226071FD5CCC8F10D6EFDA4C",
+              "pt": "98",
+              "ct": "BD"
+            },
+            {
+              "key": "89C58125F7665452811D19B222F2DE962B05B15798BFB77F",
+              "iv": "687BDD10BE1F907E88BF7ED1075F9598",
+              "pt": "42",
+              "ct": "D3"
+            },
+            {
+              "key": "E067DE03FC772446FDA21231CEF0B7205DA25D73DF91373D",
+              "iv": "7CBF0B83EC0269B676A7EC24472E8042",
+              "pt": "A5",
+              "ct": "14"
+            },
+            {
+              "key": "EF316BD143D45F1CEE2947F74AE4DEC191E73751FD0E3198",
+              "iv": "138B55C6841469E1CC456A22229F06A5",
+              "pt": "E0",
+              "ct": "5A"
+            },
+            {
+              "key": "FD13A07A02FBF4A317274231F5BB3440152C7E095A595C78",
+              "iv": "F90E05C6BF5FEA8184CB4958A7576DE0",
+              "pt": "44",
+              "ct": "BF"
+            },
+            {
+              "key": "8672A76DC4EA9B5AC4B96266D722345BFFDB470688A7DA3C",
+              "iv": "D39E20572299001BEAF7390FD2FE8644",
+              "pt": "1E",
+              "ct": "F9"
+            },
+            {
+              "key": "74DB29345DA6C0F88841C14D577DFC9A6A17CFADAC73EE22",
+              "iv": "4CF8A32B805FC8C195CC88AB24D4341E",
+              "pt": "1C",
+              "ct": "A2"
+            },
+            {
+              "key": "DB026491E18E63CF39DAEFD4C07779B2C44AAA99EC01813E",
+              "iv": "B19B2E99970A8528AE5D653440726F1C",
+              "pt": "BB",
+              "ct": "37"
+            },
+            {
+              "key": "928FF7A0A2040CFE2B93AF95DBC631BFFBA8E8051C7E0D85",
+              "iv": "124940411BB1480D3FE2429CF07F8CBB",
+              "pt": "EE",
+              "ct": "31"
+            },
+            {
+              "key": "4D3CE44ED2901CC5F2E90B1FDB1D4E7A191BD592BB98636B",
+              "iv": "D97AA48A00DB7FC5E2B33D97A7E66EEE",
+              "pt": "B8",
+              "ct": "3B"
+            },
+            {
+              "key": "68DCDD7212C141116CEC79B2B5324C54414F45DEDF1E0AD3",
+              "iv": "9E0572AD6E2F022E5854904C648669B8",
+              "pt": "87",
+              "ct": "D4"
+            },
+            {
+              "key": "7BE3033799C787C325AFFE1D11736A217AA7C516C63F1754",
+              "iv": "494387AFA44126753BE880C819211D87",
+              "pt": "2B",
+              "ct": "D2"
+            },
+            {
+              "key": "9AD498C8299985B7B8ECBD9D9580978C82DAEB59234C8F7F",
+              "iv": "9D43438084F3FDADF87D2E4FE573982B",
+              "pt": "13",
+              "ct": "74"
+            },
+            {
+              "key": "B17DD6E85C6CB0AF3B9C0F5D68B8FC94CD7E0E84DBE38C6C",
+              "iv": "8370B2C0FD386B184FA4E5DDF8AF0313",
+              "pt": "AB",
+              "ct": "18"
+            },
+            {
+              "key": "5CBAAD08DB36F3B055A8322E1796DE86626980F8FC5B0BC7",
+              "iv": "6E343D737F2E2212AF178E7C27B887AB",
+              "pt": "B0",
+              "ct": "1F"
+            },
+            {
+              "key": "E25EEAA505CDD733F255E2C8C6F6625B63052A19AC16E277",
+              "iv": "A7FDD0E6D160BCDD016CAAE1504DE9B0",
+              "pt": "30",
+              "ct": "83"
+            },
+            {
+              "key": "4BBE88E0E595B803AF2C353EAE37D50D860B45515344A047",
+              "iv": "5D79D7F668C1B756E50E6F48FF524230",
+              "pt": "6E",
+              "ct": "30"
+            },
+            {
+              "key": "F1AC52B138E7210CBE9EF9DED15319B5A897F22448693629",
+              "iv": "11B2CCE07F64CCB82E9CB7751B2D966E",
+              "pt": "75",
+              "ct": "0F"
+            },
+            {
+              "key": "94926D569CAAFE75F0A26ADDA4309943BC53215AD29D915C",
+              "iv": "4E3C9303756380F614C4D37E9AF4A775",
+              "pt": "D4",
+              "ct": "79"
+            },
+            {
+              "key": "7EA949508FFA2DF157F8011E52F89F66A1AC05CD63EDBD88",
+              "iv": "A75A6BC3F6C806251DFF2497B1702CD4",
+              "pt": "42",
+              "ct": "84"
+            },
+            {
+              "key": "83B181D3FB0E3E653117416BE1D73D70B6ADE918F97883CA",
+              "iv": "66EF4075B32FA2161701ECD59A953E42",
+              "pt": "20",
+              "ct": "94"
+            },
+            {
+              "key": "D5F629F5F9B9BD905BEEA9BEFD9E9289CB2104A8E60800EA",
+              "iv": "6AF9E8D51C49AFF97D8CEDB01F708320",
+              "pt": "16",
+              "ct": "F5"
+            },
+            {
+              "key": "6355B45F9405EF300245543517782C22227202E3A9CB4FFC",
+              "iv": "59ABFD8BEAE6BEABE953064B4FC34F16",
+              "pt": "93",
+              "ct": "A0"
+            },
+            {
+              "key": "1925FD2E667F43298595C3703BF8B1E2897232B6D334A66F",
+              "iv": "87D097452C809DC0AB0030557AFFE993",
+              "pt": "47",
+              "ct": "19"
+            },
+            {
+              "key": "E26AA4D9E369215D8CC256DDDE0796AF86CDDE6C0DF02428",
+              "iv": "095795ADE5FF274D0FBFECDADEC48247",
+              "pt": "E9",
+              "ct": "74"
+            },
+            {
+              "key": "2A9BB48825CA55908954E9FD8268ED8254F8B327D6B525C1",
+              "iv": "0596BF205C6F7B2DD2356D4BDB4501E9",
+              "pt": "1D",
+              "ct": "CD"
+            },
+            {
+              "key": "E2F208A2FF453DADB2BC1919C467FFDCF17403CE48F7CADC",
+              "iv": "3BE8F0E4460F125EA58CB0E99E42EF1D",
+              "pt": "FA",
+              "ct": "3D"
+            },
+            {
+              "key": "52B4A005981D1FB2B9E96BB16D67D2A909443FE780016726",
+              "iv": "0B5572A8A9002D75F8303C29C8F6ADFA",
+              "pt": "8D",
+              "ct": "1F"
+            },
+            {
+              "key": "31292F529A7B8E7E4BC3B0E8DC52F29F447624CBD648E6AB",
+              "iv": "F22ADB59B13520364D321B2C5649818D",
+              "pt": "F3",
+              "ct": "CC"
+            },
+            {
+              "key": "CB38C98ADE09E2810C223AA7452170F7A03AED8157928B58",
+              "iv": "47E18A4F99738268E44CC94A81DA6DF3",
+              "pt": "BA",
+              "ct": "FF"
+            },
+            {
+              "key": "62614976C72EE72BD3D6B11DA0CDA6AE6002F67FB2EF43E2",
+              "iv": "DFF48BBAE5ECD659C0381BFEE57DC8BA",
+              "pt": "BF",
+              "ct": "AA"
+            },
+            {
+              "key": "0B984680F46BF16165B2FD6713F03F2073ADDDA6BB41D65D",
+              "iv": "B6644C7AB33D998E13AF2BD909AE95BF",
+              "pt": "0C",
+              "ct": "4A"
+            },
+            {
+              "key": "A8EE49B79450FCA439B023EFC24C5BB85C2AAE5767B7FB51",
+              "iv": "5C02DE88D1BC64982F8773F1DCF62D0C",
+              "pt": "76",
+              "ct": "C5"
+            },
+            {
+              "key": "A3AD1EC011E89DB24F23FF9B45CE5A6650B1EA6E6CC30C27",
+              "iv": "7693DC74878201DE0C9B44390B74F776",
+              "pt": "7B",
+              "ct": "16"
+            },
+            {
+              "key": "A0797857C2C91DB01C8B7D74BFAEB5B901BDAEB4BEAF865C",
+              "iv": "53A882EFFA60EFDF510C44DAD26C8A7B",
+              "pt": "37",
+              "ct": "02"
+            },
+            {
+              "key": "96CD6FF5C0032B7E4D40E49617875D0DA12E082DD4F5B56B",
+              "iv": "51CB99E2A829E8B4A093A6996A5A3337",
+              "pt": "F5",
+              "ct": "CE"
+            },
+            {
+              "key": "B4188ABB95CE4B4C18683BEA1BE0BC2FC8F8E6EC78DBA89E",
+              "iv": "5528DF7C0C67E12269D6EEC1AC2E1DF5",
+              "pt": "88",
+              "ct": "32"
+            },
+            {
+              "key": "043320EDAA881D0A162A5981EDC6BE55B79AFCFBACDFC816",
+              "iv": "0E42626BF626027A7F621A17D4046088",
+              "pt": "36",
+              "ct": "46"
+            },
+            {
+              "key": "2BCD0273EBCF3FBCFCE12B59FA73A9201D8E9C05D4D3FC20",
+              "iv": "EACB72D817B51775AA1460FE780C3436",
+              "pt": "AE",
+              "ct": "B6"
+            },
+            {
+              "key": "19E48A37CB01F7705B7DA669CAB41934F4B9A2552D5EC58E",
+              "iv": "A79C8D3030C7B014E9373E50F98D39AE",
+              "pt": "19",
+              "ct": "CC"
+            },
+            {
+              "key": "C59AFD2E5356044B04692788D429BC17554147D4B2917697",
+              "iv": "5F1481E11E9DA523A1F8E5819FCFB319",
+              "pt": "91",
+              "ct": "3B"
+            },
+            {
+              "key": "9A3FE712A77375EC27DA43D0BE2A525EC6DCC5702FA4AA06",
+              "iv": "23B364586A03EE49939D82A49D35DC91",
+              "pt": "CD",
+              "ct": "A7"
+            },
+            {
+              "key": "CDE4A5315A9A1D1128415F76D9075167F5DB44DACE82DBCB",
+              "iv": "0F9B1CA6672D0339330781AAE12671CD",
+              "pt": "C3",
+              "ct": "FD"
+            },
+            {
+              "key": "DDC9CE0ADE177A234EB599E8DC08B8ED6F0C9082DABA4708",
+              "iv": "66F4C69E050FE98A9AD7D45814389CC3",
+              "pt": "9D",
+              "ct": "32"
+            },
+            {
+              "key": "16DF3CBE364A41A939EA3A7961328E1D1AB1227CAABFC195",
+              "iv": "775FA391BD3A36F075BDB2FE7005869D",
+              "pt": "F5",
+              "ct": "8A"
+            },
+            {
+              "key": "C0616E808A3CD9C716C2D846621225FC8C705FF1376FB160",
+              "iv": "2F28E23F0320ABE196C17D8D9DD070F5",
+              "pt": "1C",
+              "ct": "6E"
+            },
+            {
+              "key": "D3A45AD5B84A351A60D1E05AD08FD18EDC93530B3CAA707C",
+              "iv": "7613381CB29DF47250E30CFA0BC5C11C",
+              "pt": "A0",
+              "ct": "DD"
+            },
+            {
+              "key": "CDF5BFE477E4B64A47E782504317A66291A7B63F3B98A7DC",
+              "iv": "2736620A939877EC4D34E5340732D7A0",
+              "pt": "EB",
+              "ct": "50"
+            },
+            {
+              "key": "437B3660FF8D738CB8D01534E2DE7794C6E414993BA79A37",
+              "iv": "FF379764A1C9D1F65743A2A6003F3DEB",
+              "pt": "51",
+              "ct": "C6"
+            },
+            {
+              "key": "07E27C5BCDDDC3C11298EC03FE97A673930A1FA3AB828B66",
+              "iv": "AA48F9371C49D1E755EE0B3A90251151",
+              "pt": "13",
+              "ct": "4D"
+            },
+            {
+              "key": "14BE3C8A9583FC754452E8BAF5A43824F9C7C5E7A91B1F75",
+              "iv": "56CA04B90B339E576ACDDA4402999413",
+              "pt": "7E",
+              "ct": "B4"
+            },
+            {
+              "key": "782809D8D9E44917E984F6FF0EBF717A02B6C62BB6B6FB0B",
+              "iv": "ADD61E45FB1B495EFB7103CC1FADE47E",
+              "pt": "0B",
+              "ct": "62"
+            },
+            {
+              "key": "1A36F67694A7D97408EC801BBE8DD58D9D19284717DD2700",
+              "iv": "E16876E4B032A4F79FAFEE6CA16BDC0B",
+              "pt": "DD",
+              "ct": "63"
+            },
+            {
+              "key": "403C482A3F2E67D4FB6B979A3C420AB3ABBCDA586A54CFDD",
+              "iv": "F387178182CFDF3E36A5F21F7D89E8DD",
+              "pt": "47",
+              "ct": "A0"
+            },
+            {
+              "key": "93A8F6A782712A5B91F0F59EA87B84F9542C3B77D0F6849A",
+              "iv": "6A9B620494398E4AFF90E12FBAA24B47",
+              "pt": "00",
+              "ct": "8F"
+            },
+            {
+              "key": "32A77B3231BE3366FECD10676C6AFC0310C1D80F39DD149A",
+              "iv": "6F3DE5F9C41178FA44EDE378E92B9000",
+              "pt": "A2",
+              "ct": "3D"
+            },
+            {
+              "key": "95F6F05861F9146EECE454F1F4BF79A4983E523803E0E938",
+              "iv": "1229449698D585A788FF8A373A3DFDA2",
+              "pt": "D7",
+              "ct": "08"
+            },
+            {
+              "key": "D906B2E42E08328814363FEA821A68EE2169C84BA6C860EF",
+              "iv": "F8D26B1B76A5114AB9579A73A52889D7",
+              "pt": "83",
+              "ct": "E6"
+            },
+            {
+              "key": "DBD84AAB27DD65433E5E4A4C048338CEE525FB57359B866C",
+              "iv": "2A6875A686995020C44C331C9353E683",
+              "pt": "1A",
+              "ct": "CB"
+            },
+            {
+              "key": "A425FDD7684951323C7905EEA69D553ABDC5185584C0B776",
+              "iv": "02274FA2A21E6DF458E0E302B15B311A",
+              "pt": "D6",
+              "ct": "71"
+            },
+            {
+              "key": "77C07ED4D6C172286195C53907880DBF10D9EAAAE35F0CA0",
+              "iv": "5DECC0D7A1155885AD1CF2FF679FBBD6",
+              "pt": "23",
+              "ct": "1A"
+            },
+            {
+              "key": "AAAED0F59FC9CC729B39E6523DD332E5DEED84A94EB50B83",
+              "iv": "FAAC236B3A5B3F5ACE346E03ADEA0723",
+              "pt": "BD",
+              "ct": "5A"
+            },
+            {
+              "key": "5A8EED13BF91B41BDFF2C6001E78E8A544CB51DEDB71A23E",
+              "iv": "44CB205223ABDA409A26D57795C4A9BD",
+              "pt": "BC",
+              "ct": "69"
+            },
+            {
+              "key": "F5E05606DFB4107E5B14531AB96B99BA803B7DA8C76A3682",
+              "iv": "84E6951AA713711FC4F02C761C1B94BC",
+              "pt": "5F",
+              "ct": "65"
+            },
+            {
+              "key": "13AAE46E63EDA31B0E8AD97763EDDD8D66E400171B2236DD",
+              "iv": "559E8A6DDA864437E6DF7DBFDC48005F",
+              "pt": "0F",
+              "ct": "65"
+            },
+            {
+              "key": "BA1B2C7C1521019F76F65FFB5B0CB3FF07E2A466E83A37D2",
+              "iv": "787C868C38E16E726106A471F318010F",
+              "pt": "6E",
+              "ct": "84"
+            },
+            {
+              "key": "12AA8EB4C2583DB25C943BA95A0D1109AEDEBEDA97540FBC",
+              "iv": "2A6264520101A2F6A93C1ABC7F6E386E",
+              "pt": "6F",
+              "ct": "2D"
+            },
+            {
+              "key": "989EF41DC9FAE0511F19D7238426A9D005834772445171D3",
+              "iv": "438DEC8ADE2BB8D9AB5DF9A8D3057E6F",
+              "pt": "70",
+              "ct": "E3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

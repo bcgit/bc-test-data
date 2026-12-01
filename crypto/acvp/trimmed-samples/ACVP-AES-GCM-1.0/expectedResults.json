@@ -1,0 +1,54 @@
+{
+  "vsId": 0,
+  "algorithm": "ACVP-AES-GCM",
+  "revision": "1.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "ct": "",
+          "tag": "9E557D92647C1510D4101EBEED0C52DD"
+        },
+        {
+          "tcId": 4,
+          "ct": "",
+          "tag": "4F8508CB9C385C72935DEFD397BEB317"
+        },
+        {
+          "tcId": 8,
+          "ct": "",
+          "tag": "7F6917FC8C4437E897DED97F56BAF97E"
+        },
+        {
+          "tcId": 12,
+          "ct": "",
+          "tag": "142EC77E700EA07AFEDCA19968237921"
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "tests": [
+        {
+          "tcId": 33,
+          "testPassed": false
+        },
+        {
+          "tcId": 34,
+          "testPassed": false
+        },
+        {
+          "tcId": 38,
+          "pt": ""
+        },
+        {
+          "tcId": 42,
+          "pt": ""
+        }
+      ]
+    }
+  ]
+}

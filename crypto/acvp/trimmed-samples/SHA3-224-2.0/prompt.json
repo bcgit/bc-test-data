@@ -1,0 +1,41 @@
+{
+  "vsId": 0,
+  "algorithm": "SHA3-224",
+  "revision": "2.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1,
+          "msg": "08FF1739BC139096A044C0",
+          "len": 82
+        },
+        {
+          "tcId": 420,
+          "msg": "A7D82AFB983D5D6645E316AFC6C0F6022CB15F4E658BEA7FC0A1C7E8931912CA2E3A79577EA94D875C1B6A1563FA252E3D9FEC32DDF4BC213FA994E5C4A971A0088AA9EBFF339208F42D3311AD2A1955978C9214C92B54C826689B10A241A49F3D074F8D5FBCBADFA4A55E22BCD0",
+          "len": 876
+        },
+        {
+          "tcId": 839,
+          "msg": "63B8554DE2B900",
+          "len": 49
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "testType": "MCT",
+      "mctVersion": "standard",
+      "tests": [
+        {
+          "tcId": 1259,
+          "msg": "E5A94C34B82AFD1760EBC5CD0A5B22BA5CE716304D4F2C18628DCEFE",
+          "len": 224
+        }
+      ]
+    }
+  ]
+}
