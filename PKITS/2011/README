@@ -1,0 +1,7 @@
+The certificates and CRLs of NIST's Public Key Interoperability Test Suite (PKITS),
+Certification Path Validation, version 1.0.1 of April 14, 2011: the certs and crls
+directories of PKITS_data.zip, from
+https://csrc.nist.gov/projects/pki-testing/x509-path-validation-test-suite
+
+RSA 2048 with SHA-256, valid from 2010 to 2030. The directories beside this one hold
+the earlier edition of the suite.
