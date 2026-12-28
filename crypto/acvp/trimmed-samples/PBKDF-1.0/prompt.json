@@ -1,0 +1,57 @@
+{
+  "vsId": 0,
+  "algorithm": "PBKDF",
+  "revision": "1.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "hmacAlg": "SHA2-224",
+      "tests": [
+        {
+          "tcId": 4,
+          "keyLen": 2048,
+          "salt": "F586759DF41366E246AED2FD69B564F7BDA2F2",
+          "password": "psAyfaSqYLnaGcTDIHBSVcfZUVYWw",
+          "iterationCount": 1612
+        },
+        {
+          "tcId": 19,
+          "keyLen": 2040,
+          "salt": "5C4A86D51F6BCA85ED4199BFA99F9416AB6D379B78DE36CC0E4EABCC29361C5DB7298AE1987F60B515CA919F4EB403",
+          "password": "qJEYEPLgszHEbzrjJfOYfrQeKbGeUckXbQKoOOLLzROduBJowAYZFKjYTzoC",
+          "iterationCount": 1915
+        },
+        {
+          "tcId": 20,
+          "keyLen": 1432,
+          "salt": "B9E382CB4D5486C2A8210EF70C120FA6898C11D007E0E39BA529C9DCE4BB78B4159CC6F6819FAD0D2F66DA51BE8CE9544763C1845FE19A80DA046BFB62B528",
+          "password": "ggfktIvCVnTOrMgWJABpxykBlfxddOhIZHsUsbHgZlnA",
+          "iterationCount": 1
+        },
+        {
+          "tcId": 37,
+          "keyLen": 112,
+          "salt": "6B7E773ED89844835128BE617895AE1ED8619E311D8D5954F7E3C14BA1F0380DC64CCF82AFB57B",
+          "password": "azxMuoaGPkoDSEPzcfuGTMCLgqNUTrVqN",
+          "iterationCount": 8444
+        },
+        {
+          "tcId": 40,
+          "keyLen": 320,
+          "salt": "ADDD2C18003760003E3F42D65681C80BE4191F04C4244ED409B3B39508",
+          "password": "DiTKdbrY",
+          "iterationCount": 6463
+        },
+        {
+          "tcId": 41,
+          "keyLen": 424,
+          "salt": "C22D7E08C568FDE3B7DE9ABDE056D611B2D61366986DED2833541B64872EA42A10F38DA80111C73D940C3D4C27FEC6DA",
+          "password": "ZpLZqZiZxSSysnoyXhclLNiIFx",
+          "iterationCount": 8604
+        }
+      ]
+    }
+  ]
+}
