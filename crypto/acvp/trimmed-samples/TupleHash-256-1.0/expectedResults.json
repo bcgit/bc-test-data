@@ -1,0 +1,92 @@
+{
+  "vsId": 0,
+  "algorithm": "TupleHash-256",
+  "revision": "1.0",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "md": "E3B2AB0DD3B26DB3EC646D61A8466823A5765D6E4C024A5AAB03592E9827944265355C441DAFC056",
+          "outLen": 320
+        },
+        {
+          "tcId": 34,
+          "md": "D4312A7B385B9AEFB17128E0BE61DBD9A50076DFFB5A5FDDAFBD7F97AF2F1778",
+          "outLen": 256
+        },
+        {
+          "tcId": 67,
+          "md": "194DEFD9260CD90249FC83FDBB1293A51E1A4F3011406B0D7AEE67B33816D5EB5D57FBD2F5F41C15C046F624E8464CCCA6A9B2A3C62D0A809FB3060B1B910A7F",
+          "outLen": 512
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "tests": [
+        {
+          "tcId": 101,
+          "md": "587399AD4630F49C644C5FAE24C81B8A5791FC681FEEF49F150046C43CC43F640FCFDDE68C13A4198C0CA8101B9E83767567C886",
+          "outLen": 416
+        },
+        {
+          "tcId": 134,
+          "md": "14F99B24EF0942D556321BE329B24BDF681EA8D547C54AB9ECDFBCA0E6C58A9A5DFFC51B387B015A",
+          "outLen": 320
+        },
+        {
+          "tcId": 167,
+          "md": "F64404CF09C80040B0371E77D6551BD25248D1CC419DC9D0883F52610836898566682248F7ED",
+          "outLen": 304
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "tests": [
+        {
+          "tcId": 201,
+          "resultsArray": [
+            {
+              "md": "0B7913BA23FC7A3C9596157499391069D0A1BD4FC395B63AFEED6144C8D005259836E8",
+              "outLen": 280
+            },
+            {
+              "md": "84D0CD70A224401414FFC28D879DE70995118310F39EA767A26D85147459F31C99D8A83AD35385B48164F722FCEC2A2359961FB844",
+              "outLen": 424
+            },
+            {
+              "md": "598084392C843102950465D25FEE52ED2F772F8B919E6FE0E8FE758AF873D4520AC6",
+              "outLen": 272
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 4,
+      "tests": [
+        {
+          "tcId": 202,
+          "resultsArray": [
+            {
+              "md": "A1993DA0C17D50258BDE172E81FF5783E8663052511F0F7BB774866EC384AF0D649D2D",
+              "outLen": 280
+            },
+            {
+              "md": "21CD8BDC50E75525B07D384447193403AC9843C5C3434352D02BC02B21934534ADBA39",
+              "outLen": 280
+            },
+            {
+              "md": "58443573416F743280A5559128475FEBA6E3C3626882A62F0752D0DABEFBECE9415F5982CFA7B2C58D5CB32DD2E6AF130422",
+              "outLen": 400
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

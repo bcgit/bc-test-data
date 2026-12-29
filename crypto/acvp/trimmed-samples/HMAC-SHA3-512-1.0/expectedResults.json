@@ -1,0 +1,125 @@
+{
+  "vsId": 0,
+  "algorithm": "HMAC-SHA3-512",
+  "revision": "1.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "mac": "389341D1BC478C43302487"
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "tests": [
+        {
+          "tcId": 76,
+          "mac": "5555B5ABDA92443956B379FB"
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "tests": [
+        {
+          "tcId": 151,
+          "mac": "63C5040F16570CBF41D2F297EB14F1CF65189A0D"
+        }
+      ]
+    },
+    {
+      "tgId": 4,
+      "tests": [
+        {
+          "tcId": 226,
+          "mac": "B21A6E7965B351966340"
+        }
+      ]
+    },
+    {
+      "tgId": 5,
+      "tests": [
+        {
+          "tcId": 301,
+          "mac": "4AC779581F66066265E2"
+        }
+      ]
+    },
+    {
+      "tgId": 6,
+      "tests": [
+        {
+          "tcId": 376,
+          "mac": "0210F48ECBBB78A4804017"
+        }
+      ]
+    },
+    {
+      "tgId": 7,
+      "tests": [
+        {
+          "tcId": 451,
+          "mac": "99FE3E1277CB6251B16281E1D70A1F4DCDA1FC81"
+        }
+      ]
+    },
+    {
+      "tgId": 8,
+      "tests": [
+        {
+          "tcId": 526,
+          "mac": "09BA8B26A2D567ACE41758F6"
+        }
+      ]
+    },
+    {
+      "tgId": 9,
+      "tests": [
+        {
+          "tcId": 601,
+          "mac": "0E7171CB77C1B6D36E1F1307"
+        }
+      ]
+    },
+    {
+      "tgId": 10,
+      "tests": [
+        {
+          "tcId": 676,
+          "mac": "40CFAA430D46C4BD84E540F38670DC81A0995D90"
+        }
+      ]
+    },
+    {
+      "tgId": 11,
+      "tests": [
+        {
+          "tcId": 751,
+          "mac": "E141D79A6EC2A953E54F"
+        }
+      ]
+    },
+    {
+      "tgId": 12,
+      "tests": [
+        {
+          "tcId": 826,
+          "mac": "0D80E4D945F949EA7B65C5"
+        }
+      ]
+    },
+    {
+      "tgId": 13,
+      "tests": [
+        {
+          "tcId": 901,
+          "mac": "949B0569B7C048E35A89C25206A0C5708EB88004"
+        }
+      ]
+    }
+  ]
+}

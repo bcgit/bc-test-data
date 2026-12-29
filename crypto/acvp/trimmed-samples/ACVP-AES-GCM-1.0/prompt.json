@@ -1,0 +1,96 @@
+{
+  "vsId": 0,
+  "algorithm": "ACVP-AES-GCM",
+  "revision": "1.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "direction": "encrypt",
+      "keyLen": 128,
+      "ivLen": 96,
+      "ivGen": "external",
+      "ivGenMode": "8.2.2",
+      "payloadLen": 0,
+      "aadLen": 120,
+      "tagLen": 128,
+      "tests": [
+        {
+          "tcId": 1,
+          "pt": "",
+          "key": "4B2CBE2158F5D6A28CC798DF4F99F777",
+          "aad": "4607F76F4FDA85DAFDC8CE085E0CE5",
+          "iv": "3851BAF79831605B75086E79"
+        },
+        {
+          "tcId": 4,
+          "pt": "",
+          "key": "A1BAF46B4B1E8C169EA89892697C1CB4",
+          "aad": "6A4687585852AE3438D97CC703EE17",
+          "iv": "B857C80F75CC7336114DEF84"
+        },
+        {
+          "tcId": 8,
+          "pt": "",
+          "key": "3AD410F60CF85C923F2D9CE336E6A185",
+          "aad": "900865D0DB20458368F9A191775A58",
+          "iv": "FE37880DC4531AD581C4E24D"
+        },
+        {
+          "tcId": 12,
+          "pt": "",
+          "key": "AC8B6AF21571F41B413DD940CC0CE10E",
+          "aad": "CAB5E1F3A6E9F334A1E3A0A480E430",
+          "iv": "F0EABB2B51EDA331A8F69401"
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "testType": "AFT",
+      "direction": "decrypt",
+      "keyLen": 128,
+      "ivLen": 96,
+      "ivGen": "external",
+      "ivGenMode": "8.2.2",
+      "payloadLen": 0,
+      "aadLen": 0,
+      "tagLen": 128,
+      "tests": [
+        {
+          "tcId": 33,
+          "key": "886293D80F8E625971AE9436F8F4D50E",
+          "aad": "",
+          "iv": "22CD533018836F78FC884872",
+          "ct": "",
+          "tag": "D4B42FAEDDB5E9523921C1C29144A449"
+        },
+        {
+          "tcId": 34,
+          "key": "B707DFAA3D1D1431A1A465FAFD84499E",
+          "aad": "",
+          "iv": "572B25ED8D3DA6256B7D0DD9",
+          "ct": "",
+          "tag": "949B14AD10240EA12FFA1A572348926D"
+        },
+        {
+          "tcId": 38,
+          "key": "29750F1D972DDF770532E4E9A94F0D15",
+          "aad": "",
+          "iv": "4CB12EF15D60EE6A515FAEAE",
+          "ct": "",
+          "tag": "263031F6EAC135A07E9109A41B5F22C7"
+        },
+        {
+          "tcId": 42,
+          "key": "72E11886377574C794EF66333902697C",
+          "aad": "",
+          "iv": "2DCD93A36C5C2C6F8090B86D",
+          "ct": "",
+          "tag": "CF0AA3934E6CCDD96A4FE6337ADD591F"
+        }
+      ]
+    }
+  ]
+}

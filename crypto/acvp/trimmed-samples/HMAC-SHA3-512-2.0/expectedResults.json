@@ -1,0 +1,45 @@
+{
+  "vsId": 0,
+  "algorithm": "HMAC-SHA3-512",
+  "revision": "2.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "mac": "85EDE1AC9B27F73571FC"
+        },
+        {
+          "tcId": 19,
+          "mac": "463040ACF1B5A21EC0F5C3B5F58866C9A03796"
+        },
+        {
+          "tcId": 38,
+          "mac": "ACF2BF9325120206D5B2"
+        },
+        {
+          "tcId": 57,
+          "mac": "4E6BE139060ABB878854F2D5AFD5870501B3A6"
+        },
+        {
+          "tcId": 76,
+          "mac": "FD8E5095FD8390FBF44785208AFE5D"
+        },
+        {
+          "tcId": 94,
+          "mac": "E9C9F558F9E7F4D8090B64C728D21858"
+        },
+        {
+          "tcId": 113,
+          "mac": "19F7A098148E591DBD3B52E5380F3F"
+        },
+        {
+          "tcId": 132,
+          "mac": "3142B2966BB454E988653B3B0A566916D2"
+        }
+      ]
+    }
+  ]
+}

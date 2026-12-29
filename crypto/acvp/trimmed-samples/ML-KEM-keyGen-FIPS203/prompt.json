@@ -1,0 +1,60 @@
+{
+  "vsId": 42,
+  "algorithm": "ML-KEM",
+  "mode": "keyGen",
+  "revision": "FIPS203",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "parameterSet": "ML-KEM-512",
+      "tests": [
+        {
+          "tcId": 1,
+          "z": "1F8CB39E9E30BC458A0DC5408884B1187FB217018DF760FA57317703B844A0A9",
+          "d": "47B893474672BA92E4B12EE44FB32953AF8E8503B5FB471D1614FB8A021A660A"
+        },
+        {
+          "tcId": 2,
+          "z": "B9958575128F97022525266064F9422E83F75FBDCD0F2BC2648655F0E31A17E5",
+          "d": "3DEF73C558E1F5F2BFB4F6EAA36EE200CDF54580958CC2176282628FF508A016"
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "testType": "AFT",
+      "parameterSet": "ML-KEM-768",
+      "tests": [
+        {
+          "tcId": 26,
+          "z": "1CDACB8740C0B87C4A379575F187B367CBFA3B300BF591B109F79816E9CBE8F0",
+          "d": "E582B7D75E6C80B05AE392A1FC9F7153B12390FD99930368CC67A768BAEBC8A0"
+        },
+        {
+          "tcId": 27,
+          "z": "012DD6C2F0918B9EB6182474EB86D848F65974759D59CE151A396DEEE4CA10D1",
+          "d": "3E5848DB624613F7AC144457CC1375F006FA8CB953E767DC9E7428D00F5DAD8B"
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "testType": "AFT",
+      "parameterSet": "ML-KEM-1024",
+      "tests": [
+        {
+          "tcId": 51,
+          "z": "35D2BC43DD1CC879F765BF2A0C5E297889DDE910E57E2BB0EAE417B90AB7A275",
+          "d": "F3A706FAF090C03DB506863AB0B20BD8A1627956318E88C67EB875E8E7266009"
+        },
+        {
+          "tcId": 52,
+          "z": "CC96DE9E1F0506BF490A154A6DB46BD2BD1413C3D1DC163190FF171EF0D11E22",
+          "d": "52F2DF12173088140CA73333D1DB4341949BE452049028EF0DD904BC7E0DDEF7"
+        }
+      ]
+    }
+  ]
+}

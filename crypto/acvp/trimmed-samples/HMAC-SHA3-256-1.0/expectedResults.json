@@ -1,0 +1,125 @@
+{
+  "vsId": 0,
+  "algorithm": "HMAC-SHA3-256",
+  "revision": "1.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "mac": "47CCD850EA746EDC278406"
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "tests": [
+        {
+          "tcId": 76,
+          "mac": "D5875934627E40F3C2DD"
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "tests": [
+        {
+          "tcId": 151,
+          "mac": "FAA3D78C94BB9427C5CDD4E86AAC20E50E50CD51"
+        }
+      ]
+    },
+    {
+      "tgId": 4,
+      "tests": [
+        {
+          "tcId": 226,
+          "mac": "5AC085381F201A34C1A32EEA"
+        }
+      ]
+    },
+    {
+      "tgId": 5,
+      "tests": [
+        {
+          "tcId": 301,
+          "mac": "CC6255FF187CBA205403E5"
+        }
+      ]
+    },
+    {
+      "tgId": 6,
+      "tests": [
+        {
+          "tcId": 376,
+          "mac": "76128C1F4C38C703DF3CC023"
+        }
+      ]
+    },
+    {
+      "tgId": 7,
+      "tests": [
+        {
+          "tcId": 451,
+          "mac": "EF4C9E6B3DD25120DA92EA344C113C981758C56E"
+        }
+      ]
+    },
+    {
+      "tgId": 8,
+      "tests": [
+        {
+          "tcId": 526,
+          "mac": "245F8F8ACAF3EF5A5AEC"
+        }
+      ]
+    },
+    {
+      "tgId": 9,
+      "tests": [
+        {
+          "tcId": 601,
+          "mac": "FEC050C73F8CDAF142AF"
+        }
+      ]
+    },
+    {
+      "tgId": 10,
+      "tests": [
+        {
+          "tcId": 676,
+          "mac": "5EE1D29B8E6902D05280CCA2"
+        }
+      ]
+    },
+    {
+      "tgId": 11,
+      "tests": [
+        {
+          "tcId": 751,
+          "mac": "50A671AB3BC7DB02F6BB77"
+        }
+      ]
+    },
+    {
+      "tgId": 12,
+      "tests": [
+        {
+          "tcId": 826,
+          "mac": "ACB3E6A2151C9F2631778BCBAC888BEFE79EBC87"
+        }
+      ]
+    },
+    {
+      "tgId": 13,
+      "tests": [
+        {
+          "tcId": 901,
+          "mac": "280C84846BD2C25865AD"
+        }
+      ]
+    }
+  ]
+}

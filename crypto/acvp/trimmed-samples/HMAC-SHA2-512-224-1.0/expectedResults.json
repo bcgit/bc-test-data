@@ -1,0 +1,125 @@
+{
+  "vsId": 0,
+  "algorithm": "HMAC-SHA2-512/224",
+  "revision": "1.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "mac": "F6754CA8FDBF8BB00034A4190259DC8C73840D65"
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "tests": [
+        {
+          "tcId": 76,
+          "mac": "85CD6704C9298A4A08AB"
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "tests": [
+        {
+          "tcId": 151,
+          "mac": "E88C67E1869E33F22163C3A7"
+        }
+      ]
+    },
+    {
+      "tgId": 4,
+      "tests": [
+        {
+          "tcId": 226,
+          "mac": "1ADA6B5966DBB62FC95ADB"
+        }
+      ]
+    },
+    {
+      "tgId": 5,
+      "tests": [
+        {
+          "tcId": 301,
+          "mac": "06DE23C9B43F64F9558067"
+        }
+      ]
+    },
+    {
+      "tgId": 6,
+      "tests": [
+        {
+          "tcId": 376,
+          "mac": "F9B3D816F73D9F579426"
+        }
+      ]
+    },
+    {
+      "tgId": 7,
+      "tests": [
+        {
+          "tcId": 451,
+          "mac": "33D371EE61AAE62278293E27"
+        }
+      ]
+    },
+    {
+      "tgId": 8,
+      "tests": [
+        {
+          "tcId": 526,
+          "mac": "E472148EFECEBB0AC1CC6CAE4492C80C12CE8BF8"
+        }
+      ]
+    },
+    {
+      "tgId": 9,
+      "tests": [
+        {
+          "tcId": 601,
+          "mac": "7C7FA709BA13FF56A3243FF2868FB08B9CA15E1D"
+        }
+      ]
+    },
+    {
+      "tgId": 10,
+      "tests": [
+        {
+          "tcId": 676,
+          "mac": "949941AE1E2506527DFD53"
+        }
+      ]
+    },
+    {
+      "tgId": 11,
+      "tests": [
+        {
+          "tcId": 751,
+          "mac": "7F0EDAB0DE2BE99B8D03"
+        }
+      ]
+    },
+    {
+      "tgId": 12,
+      "tests": [
+        {
+          "tcId": 826,
+          "mac": "419F858D23D75E3F5381F8D7"
+        }
+      ]
+    },
+    {
+      "tgId": 13,
+      "tests": [
+        {
+          "tcId": 901,
+          "mac": "ACA67C9ED09395DA0AD4"
+        }
+      ]
+    }
+  ]
+}

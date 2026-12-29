@@ -1,0 +1,47 @@
+{
+  "vsId": 0,
+  "algorithm": "cSHAKE-128",
+  "revision": "1.0",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 2,
+      "testType": "AFT",
+      "hexCustomization": true,
+      "tests": [
+        {
+          "tcId": 128,
+          "msg": "171C57D7B0820413A140060F5CC00A3A94775F1C20",
+          "len": 165,
+          "functionName": "KMAC",
+          "customizationHex": "",
+          "outLen": 15235
+        },
+        {
+          "tcId": 140,
+          "msg": "86B6D77E4DF666381FC535703FC84D393741B2BB9F64C2",
+          "len": 183,
+          "functionName": "",
+          "customizationHex": "F11B4D0BC67201914B12E2AC6E4FD4F700D7A3163B7FC9DC7B1F6B9A086E06C619FB74417113BAFBC135F8488812B7AB5F250E0AF6A2E4655DBF1F806EC2C7",
+          "outLen": 10037
+        },
+        {
+          "tcId": 167,
+          "msg": "2CD498F54AEB036D3C12F9F47A019F9278",
+          "len": 136,
+          "functionName": "TupleHash",
+          "customizationHex": "A3A15D42957647560461A1A8ABC9EBCCD76211A44E4059195151CA6C19E94DB03A73FCF01A536A3209",
+          "outLen": 5000
+        },
+        {
+          "tcId": 196,
+          "msg": "C6EB91CF96FBDF33A344258CF7881745017BCB",
+          "len": 152,
+          "functionName": "TupleHash",
+          "customizationHex": "E55C51DBE0901D9B6E19CC49C969608E88D464ED8440746D0B74CC8BE2B87A947B98D8B6BAA4F6DB443D6C1252DDDDF9D64A0B14964AE5BD120B80D76C61D9DB2C1F27A66337D894E8FA3769FD87788C4B38EDBB93A6B3A33E3BED9339DFD67CA66A9ACB6A2832C3069EBA4AEE23F9009EB9B642DE7F45",
+          "outLen": 2436
+        }
+      ]
+    }
+  ]
+}

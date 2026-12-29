@@ -1,0 +1,56 @@
+{
+  "vsId": 0,
+  "algorithm": "cSHAKE-128",
+  "revision": "1.0",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "hexCustomization": false,
+      "tests": [
+        {
+          "tcId": 1,
+          "msg": "00",
+          "len": 6,
+          "functionName": "",
+          "customization": "CbN]8%#{A!?v:]kjg9GVP.3AA/*+oa8u[$:0]B}@l=mpxN>[T:]@L 35O-;*zw,`hH:7CZ-D:(j4?BHqoLTU$vH[o&`O'tEs1.(O4(9x-8'E5~u-dI:MBT[q ^G=z[>Eav#2;x^h3[Ikp$Fp0Rk]YvP[P5OT_z}Oy",
+          "outLen": 282
+        },
+        {
+          "tcId": 34,
+          "msg": "B191C70E654528B0425662A6AF9A9833A424F81C0C2170F71252E4853F09649F34E6440C",
+          "len": 286,
+          "functionName": "ParallelHash",
+          "customization": "HVN2m@v@RY^Ph}Jfq}#?~,Ay0`HGd(wdh)r6iY]wU>S(7A4E=lG1~BA<5S#-vOZJaxh_,5|7A*iaW:bnK#*w`gdEfU 5WO!&",
+          "outLen": 306
+        },
+        {
+          "tcId": 67,
+          "msg": "8DCD6609522872EB3A1B79D5DD878932D09819838AE2674C18BCC31DAF8B7A320C",
+          "len": 262,
+          "functionName": "TupleHash",
+          "customization": "r7Q]}JwA`$4YS?,h&WaO$RL?9)8U(.dB{=l9VK5LF]NCv,&M",
+          "outLen": 326
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "testType": "MCT",
+      "hexCustomization": false,
+      "minOutLen": 256,
+      "maxOutLen": 4096,
+      "outLenIncrement": 1,
+      "tests": [
+        {
+          "tcId": 101,
+          "msg": "64160E6663A5C8E916060FF6358957C6",
+          "len": 128,
+          "functionName": "",
+          "customization": ""
+        }
+      ]
+    }
+  ]
+}

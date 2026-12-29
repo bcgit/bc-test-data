@@ -1,0 +1,25 @@
+{
+  "vsId": 0,
+  "algorithm": "SHAKE-128",
+  "revision": "FIPS202",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "md": "1991649A5A7766AC93F2C665186C538F533455BD8FAE73D7B485C5AC36F275AC1F951D"
+        },
+        {
+          "tcId": 90,
+          "md": "7B8E20ED608654AE37FADD2761433DB2071B077BDF7EAC49EEE34E80B34462F686777F28799E9A82421AEF9C1C3CE341596FF700F9DBE3"
+        },
+        {
+          "tcId": 180,
+          "md": "8BCB142C49C9E80F0B63E0FD4B4D6AC014CE57AA62C3D74DCAD1179F28944308D16B9C08AA"
+        }
+      ]
+    }
+  ]
+}

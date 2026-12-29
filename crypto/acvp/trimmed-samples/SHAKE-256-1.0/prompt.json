@@ -1,0 +1,70 @@
+{
+  "vsId": 0,
+  "algorithm": "SHAKE-256",
+  "revision": "1.0",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "tests": [
+        {
+          "tcId": 1,
+          "msg": "80",
+          "len": 1,
+          "outLen": 256
+        },
+        {
+          "tcId": 383,
+          "msg": "F120850D3196987730974C359C3359E600285172284D818C6CE34E1E71024A59F389EC71F57C5A8545FA1FC23CA7200C",
+          "len": 383,
+          "outLen": 256
+        },
+        {
+          "tcId": 766,
+          "msg": "0958CA7E0ADB44919CA3DEF6E804571541E0956D0852C64CC03B7E10AE2055E631F57A46743B7E082A3B8545F19D95A13D1D6B5AD528AB879F3EB984E76ECD25E5CC9081A99032AD3F6E99B3D6658F79BC61837F463FB2C67723DAAAE8B97AC0",
+          "len": 766,
+          "outLen": 256
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "testType": "MCT",
+      "mctVersion": "standard",
+      "maxOutLen": 4096,
+      "minOutLen": 128,
+      "tests": [
+        {
+          "tcId": 1149,
+          "msg": "7A94E7369D730ACA53031A932C302679",
+          "len": 128
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "testType": "VOT",
+      "tests": [
+        {
+          "tcId": 1150,
+          "msg": "A23B861F3F5777160E65A2B1360676F370630B6EC9ED7C1433D843C4BD181C15",
+          "len": 256,
+          "outLen": 1369
+        },
+        {
+          "tcId": 1320,
+          "msg": "63FC26D79A9F92A8A55416724F3347CE4030A3F43E7282156504CD2139EFFA27",
+          "len": 256,
+          "outLen": 1624
+        },
+        {
+          "tcId": 1491,
+          "msg": "FD87FDAA55C511F8724747E609180D721923C9B4C1EB309DBC4D3141BEBFC35F",
+          "len": 256,
+          "outLen": 1214
+        }
+      ]
+    }
+  ]
+}

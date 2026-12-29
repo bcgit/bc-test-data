@@ -1,0 +1,92 @@
+{
+  "vsId": 0,
+  "algorithm": "TupleHash-128",
+  "revision": "1.0",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "md": "2A1734392EA30B0E48FC1358DAD70DAA234FF87477525B80E1BE33EC32074EEDA4E23870881B",
+          "outLen": 304
+        },
+        {
+          "tcId": 34,
+          "md": "218F4FAAE6E19FD8C56FB7F0C9653B030EA3E8060604AAC4F130370AB5767AE496F26E9146CD8BE67A0E",
+          "outLen": 336
+        },
+        {
+          "tcId": 67,
+          "md": "9D822F899AC4D2811660E047BDC9D42BBFF0AF0B2CCFEE946A9E7645B0597A9E4AB21235DCB13FBAA9C70416287CAE",
+          "outLen": 376
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "tests": [
+        {
+          "tcId": 101,
+          "md": "26BAE9C50275D9EFDEAD085893F1DEF8D1C674AD4BE636AFC1BB8CEF9ACB124DA6C2C361E75C8CA76DD6BF0A9B547ACE7BEB56C5508653E57E58C1674537",
+          "outLen": 496
+        },
+        {
+          "tcId": 134,
+          "md": "A29AFFEF17899DAE989A4879E971252E48133829084E32947549B77842ADD3DFD33E3193A4ED25A532E195DA37AD15B6D40D8F8D9C41659878A5B5003ACC35",
+          "outLen": 504
+        },
+        {
+          "tcId": 167,
+          "md": "30FD9391EA874BEDB2C490F751602DE5A9A549A0592E56AC788CFBFD9FD58E7B1E2BC20F",
+          "outLen": 288
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "tests": [
+        {
+          "tcId": 201,
+          "resultsArray": [
+            {
+              "md": "BCC9577B75AD63651F6F5C50335A8EA80072A0D96B57689C09B9178B430BFBA132B584409CCBEE72F6638CEC65474C9A12702304",
+              "outLen": 416
+            },
+            {
+              "md": "F65442248C6900979FD80ED7879FB87E352334604F03050CAE5DED7BF255D3503EC91B7A779987FE34129C",
+              "outLen": 344
+            },
+            {
+              "md": "368FEDBDC84A2EB420C8B88D84FA781B16BD03A26421925B71E58B34A38468E981E742",
+              "outLen": 280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 4,
+      "tests": [
+        {
+          "tcId": 202,
+          "resultsArray": [
+            {
+              "md": "9DB8D05765C57EBBD86A13AACA805049F573FF8A7A94B9B42C1D385EEF047A2E51E6D578F1939E",
+              "outLen": 312
+            },
+            {
+              "md": "9A5994DF4E617DE479FE1E435CCF35C102479BF1435A2F6F53A9F88B9FEC42306BFBC77EB426F74AF62607",
+              "outLen": 344
+            },
+            {
+              "md": "77D27627B1DDC9A3D76EF2006273EFF9F833534FFFC1CDF53F81A02CEF553BBBC52BB7C4FFD0749B42BE",
+              "outLen": 336
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

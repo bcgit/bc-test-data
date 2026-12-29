@@ -1,0 +1,33 @@
+{
+  "vsId": 0,
+  "algorithm": "KAS-IFC-SSC",
+  "revision": "Sp800-56Br2",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "tests": [
+        {
+          "tcId": 1,
+          "testPassed": true
+        },
+        {
+          "tcId": 2,
+          "testPassed": true
+        },
+        {
+          "tcId": 3,
+          "testPassed": true
+        },
+        {
+          "tcId": 4,
+          "testPassed": true
+        },
+        {
+          "tcId": 5,
+          "testPassed": false
+        }
+      ]
+    }
+  ]
+}
