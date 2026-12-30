@@ -1,0 +1,1403 @@
+{
+  "vsId": 0,
+  "algorithm": "ctrDRBG",
+  "revision": "SP800-90Ar1",
+  "isSample": false,
+  "testGroups": [
+    {
+      "tgId": 1,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": true,
+      "entropyInputLen": 256,
+      "nonceLen": 256,
+      "persoStringLen": 256,
+      "additionalInputLen": 256,
+      "returnedBitsLen": 256,
+      "mode": "AES-128",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 1,
+          "entropyInput": "0EE0BDA270F057AEE72F8BC2D5DE6FE7B7AEEF110D57D989D9C7C4704B34366D",
+          "nonce": "CC3756D4199D4D07E23D8CC781FBF4FEA68E6A65A35890B2DFC3C66192EC6171",
+          "persoString": "5C0BAA29148B0A24E5475EC1AE7249C844818B323123FFAB20551C02B09B49F9",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "59C9270B915EEF9C856FAB358B85DC647B4641660A806ED378BDAD723F7FBC23",
+              "entropyInput": "7FFE67E90EA46D26B272F247B653E95E9AD35BB4475F10C0B336AFFE84A10E77"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "FF62A5F0E2ABAC96A077BD7DE26A79A3331296C85A60D4B4D09F4D1D86F726A4",
+              "entropyInput": "AC6D2C4F82A3F94D774972E10CAA2827E44B6872D8E2DB2BB12894DCF824DF12"
+            }
+          ]
+        },
+        {
+          "tcId": 2,
+          "entropyInput": "2480FE2FE1BF40575A3534F99D04DD15B53842A2A1FCADFE9A4BE08FDEEF0F67",
+          "nonce": "FF6B69204E8795DA324D809AEB4AEAB94A7F4193D0F85140B3E9EB2537706FF1",
+          "persoString": "D7929A63905C3E21708A94B4442775C115C7643CA85D51F42A9001D133B0D72C",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "934F755355ABC16BE2EE086AE455FB699D3B46F3DECD39287E3BD459C1C1B988",
+              "entropyInput": "843D06BA60FAA56620D1E612EA11681A91E10024FA2BB99A0AD64EFB11E23CC8"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "471D9FC95FA0F28C22E28F7DF6EB8B9378C91446D7B60FC3495ECFD44C6339E9",
+              "entropyInput": "B32BE5289856DFCA7F1959B0BFF75C6A1F2DF218D9C2922D46371F3F6B71A67B"
+            }
+          ]
+        },
+        {
+          "tcId": 3,
+          "entropyInput": "59DCA998889C178CD4433B7F1DD2CD6A44001A782D34E932D2A1047E40AAE17D",
+          "nonce": "8839186867B3D69D4230AE3EEC89CA291BD8B73B3D79257E2253A3F74CE1E747",
+          "persoString": "65BAEBEF21AF9FB7991AEF1FCD5F813FD49806C1599FB07AC64DB33890E5DB0D",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "270EA77A7274FDB8959179C3BF1E76F0DE9E0980C898531260EAB3F757E378A7",
+              "entropyInput": "3CCF601570AD195D57AF4A425EC412BE02B1246FFEEB30872417278CD25467E0"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "AFCC11BAF30F293550E56F27ABF82027D1E3A22D5F97146A969CA8B2D1677144",
+              "entropyInput": "6AE6783EF99F4DE72D7910419F80CE7A54D6E6B2EF4C63270A0B5941F657AF60"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 2,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": true,
+      "entropyInputLen": 256,
+      "nonceLen": 256,
+      "persoStringLen": 256,
+      "additionalInputLen": 256,
+      "returnedBitsLen": 128,
+      "mode": "AES-128",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 16,
+          "entropyInput": "CD04092919C1A9D5F41BEC61606DF3AAEA368D041B051A40D54BB736BB9E27EB",
+          "nonce": "37AB32F68CE6A90CFF3F7C7AE78F4BAA864F3F8120850B5D611B043A873DB433",
+          "persoString": "2A6A8E1D907B3D74B7531C7ADE6F3B5A9573FA6655030CD7A6B0AE5050E83715",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "8741354916EFA686ADF12DC638F523FFE659C09FACB8BB8CFC58F82CCB17B413",
+              "entropyInput": "7C9221DEFA698E062CE1A5D40B9A3BDE9AEABBADDA4641A81F2FB3A5F6D26752"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "A0DCE7DB3936E013545B863BC6E0A81851C0D8AF28550FB5DF425FFAD5FE317A",
+              "entropyInput": "56B2410986446AC3E5B65A2BBAFA8335468D34ED187E9EE2E66D1FA3F9C6C9AE"
+            }
+          ]
+        },
+        {
+          "tcId": 17,
+          "entropyInput": "FE454A14C0D9870D26BD61142D69E7AB9F2B0DCB000620801BCCF43F67BB71C5",
+          "nonce": "36060B1BB85995B3647171063FA125227551D9DE1830481E8B868E0EB432BAF7",
+          "persoString": "1270CE357900CD4986F805A8EE9E63353447A531CC0FDD611C9077DB110907DB",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "6F59C6C958C6D1A844918CD03F4BC83F8609AEE5CE5664BCDBD0DEBA55E6FBDD",
+              "entropyInput": "D54CE13DCC9FFE8A36B1A52B23B3CE941428D42B7C5F76509792685650075AE9"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "869E6F264DC54E831DD9E439B063EA80C5F5CA25F840956E6C97D90F5CA4E70A",
+              "entropyInput": "F6127817E9ACA16A50050C95748C18F4DB50E34EC667D8FEB659D3EE2F9F8929"
+            }
+          ]
+        },
+        {
+          "tcId": 18,
+          "entropyInput": "6BC813DB4503E4905E4F043592F888D13A605E4926DCC10809C45CC55D1A167F",
+          "nonce": "F42E7E59E0CDBCC67A6ACD068926949B71267CFD47178F0586893178B6F72952",
+          "persoString": "872DA963BCEF7CBF84653FED46AA92BE136107EDA58C71FFA0C1AA671FD471F9",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "7B20A6354DD114691FE63B1A386F44C466486C79D8AE59FF5A1C2EF04181B469",
+              "entropyInput": "EF4C478B627BFC73A9F23EAC6FFE8BEBCB2ADA529394CFC3AC08B04A45BE5B5E"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "9F5FFE12F8CFFCD070A2D9092099CAE34F8F93CC76C9B26ADB0CAA42D3543238",
+              "entropyInput": "5924CE5DDCD761CE2DD513D8469D15B407301A90536FA36EBDDAE9599D2AA583"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 3,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": true,
+      "entropyInputLen": 320,
+      "nonceLen": 320,
+      "persoStringLen": 320,
+      "additionalInputLen": 320,
+      "returnedBitsLen": 256,
+      "mode": "AES-192",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 31,
+          "entropyInput": "DD9172404B58AC5AD330DB9BF2390F3050EFA6B7D0B1D562ACF13FC2BD08225C8E1C9DB7A4F0A3E1",
+          "nonce": "FBB83052447BD444F06CA5E6156334F281F22963A773A0B33A423D4036C15FD970B83498BE547255",
+          "persoString": "F867B70F9A4F77E883E8FEC26CF2D1F33389A2D163CCD37F2B79EAFE9F971D691C93FA193B19C957",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "9E9267146B3C611166EE8C2EA958F143EFBFDDB4C6FCC8419CAD044486A0A0DC4CD4F6DCEE1AA1F6",
+              "entropyInput": "24070AFE8B9E37E358E915F894313C956E562F0D32861970ED18CCE13B4A2D04B871E603913797CB"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "F90DF20C240CCAB07AF2A1E1B100717A491631EF3AA667C63C00A7BDEA8923F1D158B7412C1F79DE",
+              "entropyInput": "E07A6825CF5F5D35D98741C8E27439B14F1E2B9EEAAA2AE21870400E364A028ADE13637457B7E567"
+            }
+          ]
+        },
+        {
+          "tcId": 32,
+          "entropyInput": "307F5E32776C246E5F8CC2758FA797AF35DD1B623D50180F9C4035C98B1AF94793ABE89F233021D5",
+          "nonce": "0716D43E872D1F99B06AC9C9A41CBA6D851E1C410773FB44B99528D94A3B2D91ACEBA81E08DDDB0F",
+          "persoString": "2BFFD71D465A6BE46F7B0DFAB9B18BC3C8E3468B639B58BDF3EE77EB3733B28F4686418647FEFAAC",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "E9080FE3E57548CCBB15C2F44018FF74D0CC92BE733EDB1D56D07BE6CED2E02087DAF4C8202A6625",
+              "entropyInput": "9A60B91DE7E1DA02E6682AC753A363DDD02F0E4B9AE22D7533A9D51A1BE6DCFA94E561D71CAB4D64"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "F86529634BCAD2E2B4333802256FBB181E816298411CD488EF0D3F62894CE26DE041D2F8693690FE",
+              "entropyInput": "D977E55FA2E955D30E72EB059D0116CA5E9299DCC8AC5A9992DBEC7A42C98B0987009A58E7321B89"
+            }
+          ]
+        },
+        {
+          "tcId": 33,
+          "entropyInput": "0C44F9B8C5A7263EFEC16DE0EA0234451B38488DDAF1D16AA5C9E45B654F9E53487092EE2D615809",
+          "nonce": "6A4F4B6D1D15E48D71EC033D352650DCE5678690BAE8451FC03EC71FC904F79749A2DBCBEDDA6FC5",
+          "persoString": "E37C7E34D7287DF6D45320B13A3B920A930C6DB47A10F4073E7C891172A6E6E777DFF869E952B891",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "DDD894F47E0DAE4AD5C303F4596D7022C44FD90FF80D9E51B7A0C1466754D4B696F96ECC6B889A60",
+              "entropyInput": "877E6C1C431AF59DF7A184D64947F64CA4007C196D36C941E0460E4E0A67C449252356EE5A435133"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "CBA2109B6E9C612EFE401A8B2EB8359F3327191EB0F1E00F5CDC7D4B30328636C4764510910492BF",
+              "entropyInput": "E7944D455EFB30C5BCC321B4971C7F10B3A19F015B49C34B8678865E7EF26354DBB13A300293B0FC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 4,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": true,
+      "entropyInputLen": 320,
+      "nonceLen": 320,
+      "persoStringLen": 320,
+      "additionalInputLen": 320,
+      "returnedBitsLen": 128,
+      "mode": "AES-192",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 46,
+          "entropyInput": "E5062A3F306A6CC4EEF34A9F17CEBDD698EAE6793D33F132F293147DBB9D7721F6C9B868F07E1ED6",
+          "nonce": "E2910A6AB64B4DEA07B263A911F6AF83D757B1E9AA19E633EF26B1B6560FDEF65887F407DF7BC2F1",
+          "persoString": "E69D968F7275375528846F66686B072B92AE76FD585CA46B40FB5B1059FC7B4513379D3AC0217635",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "1AF10DFD51A5564BCF511E62F9DE2B8FF266080896C85878F17C1B11AB2A22051CA06CACFBB4F527",
+              "entropyInput": "219F13779F8216AC8C58C7009EAF84879E09B147CC78EBE2C8BDE50F8AB7E8B967A7B71A4FF682A3"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "9FEEE94741D0896C05AFA4579DB8BB9D6E1ABE4E410BB3D83B8B70A13BC2863C418431F8D05F4DB0",
+              "entropyInput": "E155896E75B2AD666BF32A76BB5F5BD1E6BAA78E816BC28E1E19094B1F269199917AAD9CDD9992E3"
+            }
+          ]
+        },
+        {
+          "tcId": 47,
+          "entropyInput": "902313086ABEE0FAA741E2CD6DEA01BA18FC0375D68750DE820666188C430F7F651D86619860685E",
+          "nonce": "DD9A8B63A60EF62CCB7A9BA737919CCE9D98AF9C60DE486B5B3DC46F3A772C7D8E42DD7E71A0CEC7",
+          "persoString": "C632F7BF40A101AEE0F896B5780DACB2E1E60A4BE1A3033618F4C335BFFF63A23637076AA1F05BBE",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "19174D5862AF7CDAFAC1AE1B17F39092229C0D1306D1FA5BBE1F6CB8BF7C1F04B076D42BEF9BA298",
+              "entropyInput": "B662A8114E3B62D55C791B10EFE2A1ED433CF30548333CA3D3FD5679C9ED0B3EACFDF6A7BE3D98B2"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "B39AF68A56AF83F55A69C1811F34E51684AC69D31D93959DCB387CF0DF5C24DA7D23AABB9ED48AEC",
+              "entropyInput": "D983AB21E1DBB7E20D66BDBC3BE5815D55945FE09B5C78068BA25CD717F37D4268A4B99FF0EB322A"
+            }
+          ]
+        },
+        {
+          "tcId": 48,
+          "entropyInput": "E5AAADD86E8C7B613FB14B67708EA30487AD723724F82195806AAEE003B68645CD5DA202663047F3",
+          "nonce": "EFC79F6FF9FF1276E8A8FB2164A176D5FA65ED145E61A999810F4152D34716CC468615BF0D033D24",
+          "persoString": "F7F7144ACC4172E1F91215413F5C5F6DD1242273493808D737D14B4B2FD40B6C20EDDD0351A3471C",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "AF20FEA71400B40172182E2F8742C25E5EED9E97931DEB03CD2184E38A21A13BFA49C9E4B582F781",
+              "entropyInput": "4E53D5C28A7CDB1D1BC850EB0F50B17904B32A0C82025547DAB8AB6360DE27AFD9AEE74597EFB7F8"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "46654AF4DD9637F567187693480A8288AC1409B580C2C78AA528FEA7830A1DFD41BB41A680CDA98A",
+              "entropyInput": "1F2FA2CA402B6ECB04260D842E88AE880CCBC28721572409E3B7BFB7D687AEB998383E2F4AD45667"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 5,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": true,
+      "entropyInputLen": 384,
+      "nonceLen": 384,
+      "persoStringLen": 384,
+      "additionalInputLen": 384,
+      "returnedBitsLen": 256,
+      "mode": "AES-256",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 61,
+          "entropyInput": "3CB41F08DBF666F61729A654130F073AA4D4A0F7E637030469436A9035906B75F80EDEDAB85C324213544A6CBF57410E",
+          "nonce": "8905C0EB65146C3D2CE48AD24A09FB4FE4606773293F7842CEA4FACED27DB85DA21B6D1268BAEEFEA3CA0EC04ACEADDD",
+          "persoString": "9C5D9C82D240278D6E4210E91FDEB57382E23EE5629551D4D3D0D1631719D68D972FA0CF4707FF09E26DE1A2507E544B",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "CC017B8C012A9A47075985ACB2B699B7354DFBC19CE3CB8A44CE8AC5B906ED867F9B875FFB6F91FFA9BD4E2775CAEC8F",
+              "entropyInput": "FBABF88362F5E8536177FB922944055580FA779E4695632ED15EB785372C014060B309BF5C6E81F73ACDF55F9D635D60"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "5A4451B643A6EB1B8ED7650E39794A629565AC551D617FF58BE49ED25291DBCE51A40A80F201DBA463FC3B3752BD26B1",
+              "entropyInput": "269DFE9A2693B264C543B81F4A4F17C90EB8CC602B71FF9400D2E9D0C544394303E8216A5BEA861E0435F2F195DC764D"
+            }
+          ]
+        },
+        {
+          "tcId": 62,
+          "entropyInput": "C67422259D6D76FD27BCBDFC964F6C3CF15DD44EB4C30E6BFA7690C7CEF399A216BD90552D5FAA2A76638920879CA94E",
+          "nonce": "4F61AAA15A6291DC96A9A647DD75FD9949D4D92251D0CCDDE5192741E8F06D4D5628AEC5111BA233BD90A548B68D703F",
+          "persoString": "9DC12CCD9E865D770D171C880A03806A3243BFC4AF0C59C4A60F4A38C878D2CD5A9B3ED57CD9A85617858C31B750174E",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "43EA329ECC4B56BF46B42EAEC868F947DE12869AA0C9CD60B16C138E349D8AB664717DCA9AEE86A2A54B6A894B43CC05",
+              "entropyInput": "7BD899D525C817C0B4CC8C52EDFB0BB13D79F2946D751F77E7AB63B889812D3DBF018A404FC8305606EB3FBA666E4E09"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "57733C503086FC57CA50854898EC60B1DC4499409DC4B02EAD04D4B11BD8BC7FBF28B42EA576E7AFFD2E19DE8D582F4B",
+              "entropyInput": "14A5F8431C68770CA2E1C61736FA85E32E13A0C8387556D588B5A814D05310741B0AABA1BBEA925FF1EDA4FC4B6F64A6"
+            }
+          ]
+        },
+        {
+          "tcId": 63,
+          "entropyInput": "1783F2C9331870FD4A08A515727A364A6CF064C7780D42000565C76FC1F8513C532C89EA2C264F49FEED34271813F94C",
+          "nonce": "8824238C07DEF5A489081FCD0D45F6BF0D3B31AFFFC4AD48973EB90EB4E2B95FE5367426E4180D938492C064D097BA33",
+          "persoString": "108D5297CD91CCEDF0FD2B5D7CC53B89250A36DB180F58B03F17282F30250AD161D593FCB687FF7B7908CF0F10D43339",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "8D3CF58D17863393811A6FDDB082018BAD2BBE37DC7ECD0E6CFD697643E222650FFEBF1A874BE0C396AA1D0F4641CB75",
+              "entropyInput": "97A0BBAB56BCE34C577DD9F84ACA3E9F2AB51F7CF7982B69D714F4C0CB258C45F5B34082814C1B2E7BB6B3B3B4B8D88A"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "02825C21D30D5FA06D1EEF83616EEA7F2FBD286BC738CCC91237D5D7AEB01FF5E829DEAC7780FA7C975023F9EF6280D4",
+              "entropyInput": "C5E2D83808E276E02FD4A2CD89F6F19118DFE5E242AF6108F5314D3D19FC9EB5055FCE9F4137D4CE0B215CD888F0ADE5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 6,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": true,
+      "entropyInputLen": 384,
+      "nonceLen": 384,
+      "persoStringLen": 384,
+      "additionalInputLen": 384,
+      "returnedBitsLen": 128,
+      "mode": "AES-256",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 76,
+          "entropyInput": "CCE11EA8C55F0E8F0B9097E618B69B3F973B832FEB632824EC5D85E357CEC7EED5596108B243689662A9F1E2B2CC5988",
+          "nonce": "D17DD609061BB333BC75D5BFF9B8974605439725D4C8C23657EE41AA6C72AC2C1232BD8DBA8DE0FC0368832166C43633",
+          "persoString": "9E0016A652B1C575D15A47FED7F8F644604EE725F739B63657523805F573879C64DD94BB5E2F6C47F22175ABFC984DDC",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "E278530DA4EF6CF2E2DF3A3670410355050A14747AB052F1C5A5B37B4C62462B8FC7848CDB47DD36434B103D845631F1",
+              "entropyInput": "DE37ADE85470E967052E548126B03DF31DBE8CA133E28CB3F369E56317571F1A26D92C8A5663EA1C69B76F68FAD1A029"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "4CDBEF2DB30B8D2DE9D0EC2EF67138FC7349B3713EE81A8769373B789111F5D98B7B5490CA3A3888CBA0F0CDCBD2CD9D",
+              "entropyInput": "2183F4A7A5E403A06BBA68EB9358CED99DB800C30E5A7F67F0585642888642D222CFD05FEB93918B3E63EA4AA229E122"
+            }
+          ]
+        },
+        {
+          "tcId": 77,
+          "entropyInput": "D942608426B3DC18803789BCBB15D3B32E6C9D77CC342AB51A81FC45AEB81518E9029645183F63CE17624170A9F49EAE",
+          "nonce": "8273F194E39F64D0B66D7EA9239F5BE854955B48699637DE8F2C4781726411F731A0960C45F4D91CB103FDC0EDF3532D",
+          "persoString": "354FE46E45FCB8031857222BC62E13C4ECFA49A71CA1AEA478877DF6B05DA044C1689A67890F6426E658D0FC732F823B",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "4B03AC81007A58E955C1F65F10A97CD91347AEF8EC15EE9C2D5C7618C4FC8C01E4149A1C0DAC76AF8476848CBBB8C3F1",
+              "entropyInput": "11C81D14570474E61FBA2E772ADD60DA4DB218D49A8DA2305C05FD60FC0D565BD4A0F524D6DAB3FCE835AAB0DDD2B582"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "49AB79020C3D306F8879C48982F37BC1A732B159C31D5FA76EA9B4FDA4B22EDF0B7F392979BC4B9B5C5A6377E7D278CB",
+              "entropyInput": "5FE623D7D3A92D82D5F2BF57D88CCAEBF0AC5BFBBFDAA7CB0A8503F19F34992E018C896F9E1E8B677BF904208756205F"
+            }
+          ]
+        },
+        {
+          "tcId": 78,
+          "entropyInput": "D566F4C016D77443B1B5F59387EF338DAE0E91DEF1AC0E6715C45DBAE37969598C09F36E366914F0BF9B8D6DA23CFE7D",
+          "nonce": "98D056BA6C4DD0C097711833B21FD7A77354AD8645A0C8B464F881033BA9BB055EE1AAE05E3B263A1F72F53DF55E2BD2",
+          "persoString": "9442FCD73980CE057C294F9C0CB207F75DA98C34337A124AED2A2E8A09B7C7D28C992C547441FA3250D12B4A05117993",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "6F4C9EA3DC2EFD9FA1DB8FB588C894A668EE6ABB6A98F1669C893086E7E24F5C02FBD711A83D495E64A1377AC0D52556",
+              "entropyInput": "FEF2DB511DAAFC465D47E0258D6241D8564F8BAE1E9398443F876667DF4FAD7CAFBDE829BBA6AC8EA9F6A4418288E6CA"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "2DD9B65FB8B7DBC8D52A2A2AC734DE3E2298CF856D6066656E4995CD75E49240EE24EFC2B88CF25B8E60CF9CCE823A54",
+              "entropyInput": "680251357CEDA11C9B6FECAA136929A5C7F9AC0189474174CD4C720E7C01D45AF4A8369E8959399B26780AF901C0A801"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 9,
+      "testType": "AFT",
+      "derFunc": false,
+      "reSeed": true,
+      "predResistance": true,
+      "entropyInputLen": 256,
+      "nonceLen": 0,
+      "persoStringLen": 256,
+      "additionalInputLen": 256,
+      "returnedBitsLen": 128,
+      "mode": "AES-128",
+      "counterFieldLen": 64,
+      "tests": [
+        {
+          "tcId": 121,
+          "entropyInput": "32C302464FA9B270A04A7D9949F12A420418EA3BE04002FD77C9FB3D65CCAC10",
+          "nonce": "",
+          "persoString": "FA3179518AF52C6292EC2D4105F56F7F58FFE6CB915906EFB8B4780AB572E047",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "66B08A8FB0699B1D7B50ED6803383C40940AFA9CCC9E5D6964C86B41399C2C67",
+              "entropyInput": "D6A5D8E036CD3CAB84F83BD6F54965E51885F57D7A86833F91C15CED152015B6"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "85773230387498423BC70C94567EB8B4F1DED7618366BF64F33BBAE7ECEE37AC",
+              "entropyInput": "DED41702A51C21DC7A6DA29FA4F63832B0E72B9C798BE59D79D74C595013B0DD"
+            }
+          ]
+        },
+        {
+          "tcId": 122,
+          "entropyInput": "D2EFFD185E720D518F775EDF1D542360F0ADB58B15538EC6FEA2C9E27C3ABF25",
+          "nonce": "",
+          "persoString": "C9E54456D52BAB47C659AAC18CD2C60A59E66A18CA3F2EDB7A29C5FB0C93AD77",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "D3A887FDFA388F6F8F6C5C422DA2968006AB48FF65A4A4596107D4289E3292D5",
+              "entropyInput": "B1A0F6D3AFFD79024BC7F1DAEAEB4D37D67F086F062F85CA7B36FA733ADB3681"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "39C715B033B6B80E727F6C59052D7E430C4236CBB8E73FE89F30CF17817FD0FB",
+              "entropyInput": "D1640C9B982FA226796E72543C2EF7CDB94B624D36908A4663AEE0D5DC317DE5"
+            }
+          ]
+        },
+        {
+          "tcId": 123,
+          "entropyInput": "A9CA716FF33CE1B95AEE57DCA65C72B8734448F7BC6E6E6FC975455D0D012F6F",
+          "nonce": "",
+          "persoString": "FE5A82087B53A640189484FA7948FCF033899A53823D456C4F7190EE0C73E28F",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "CE30158FB87F928EBB0D4957B06D47E3C8B2DD602EDF4CF493A30784CF1071C9",
+              "entropyInput": "83FBE3B608A95B7A5DEEFD69020800BBCBFD66447E2BC7B1E71D3914FAF07DB8"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "712A56EC006F347B8057C1F0AD0FE195CE9DF03BE353B900B671DF28B862111C",
+              "entropyInput": "DE04EB88F14155637F2B4B766E24E1A99DFDC01E1D0E745CB3472D56D3B4A7CC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 10,
+      "testType": "AFT",
+      "derFunc": false,
+      "reSeed": true,
+      "predResistance": true,
+      "entropyInputLen": 320,
+      "nonceLen": 0,
+      "persoStringLen": 320,
+      "additionalInputLen": 320,
+      "returnedBitsLen": 128,
+      "mode": "AES-192",
+      "counterFieldLen": 64,
+      "tests": [
+        {
+          "tcId": 136,
+          "entropyInput": "144952BB5D7C53B5A58BAC208C9A29766EEBC663ECAE903D2500FBDDE3EB6D21B8D2F2E219122D2A",
+          "nonce": "",
+          "persoString": "DD45597024799946EB6AA37F892D46E274974557B8A3A3416332CD9447B692FD826E982991563F73",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "3B8514398BC06BBB77E3D2C742205630B1A3ACB1C8FD167145E3CB00D4E0D5BDBFD6BC02BAD1B87B",
+              "entropyInput": "9998369E125869436379EFB1189DCEF788CF0A433B0454AE82E520AB63BAA9A054C44F96F49E404F"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "96B942D7F3B8FE7E4C7B15FF77F745072C6BCD8BA6EA6FE7629FD98A1976F183EB3E5B31B5BCA8F3",
+              "entropyInput": "8CA1C752D2D0C1915C0B580B951968F1EAF7949BAC8A2014CEE7D03988A112857763A40FDB5ADEF7"
+            }
+          ]
+        },
+        {
+          "tcId": 137,
+          "entropyInput": "00A4ECFD628B675A6C8554B3EE38841828FF007EDAF3D58EB18CA76012C6E6789BBA0FF82C378F07",
+          "nonce": "",
+          "persoString": "83191E423170F231A2B42A1CF9B8596023E7CCD673140E90069D4C50DC1B621D8BEF940FE0BE4D6A",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "50C0C1D808FB4AAAE4B1788EDAAB50C50CEB3C6C79C6221553D5E67FFF23349FD4FEFD4AED782078",
+              "entropyInput": "B85E746D8EDE3EEBE946F53C47CB5A4D0AAF5028730208581E076C19973A0C01288438D4142DC4A3"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "1C2643B2AA13AA324FA7D5C636E8250F9C1834F1928381B037FEC7986BD4BFFEC53766FF0271A7E6",
+              "entropyInput": "7E3AE494761D7662537BCCEB35553E8326462451F9286C343B4BE4AD4A788B69046A47D107A8F65B"
+            }
+          ]
+        },
+        {
+          "tcId": 138,
+          "entropyInput": "185993857093257CB578A77EE0A4494603025DD60B16EEC144906F474F025ACBE285650CEE4F67F7",
+          "nonce": "",
+          "persoString": "D36238B62226FD952EBE1FDC21D34DE12363A5C1C2A74B6599EBBE996396933ED86C73A1CAA7B4E5",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "9B46E72EE262B3700E3C1665C6BDE3D04C471C1097667E1D81ED5AAAFFD66B57A96D59D4088E2B74",
+              "entropyInput": "1CE0A44DBD525ED475672983DE52E0F41AF0BD0DD7CF51B389D4B82492593876CAFA63775B980E3F"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "C2C9AF5257D7CF48B4C2A32472966A7E6681D4D88AE74664CAFF56AFECFE09A727D06D7694554318",
+              "entropyInput": "69F92F956724CB3835520AF8F78EC82F4044A79BF03842E4580B493ECEA0D1717ACB67521786A972"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 11,
+      "testType": "AFT",
+      "derFunc": false,
+      "reSeed": true,
+      "predResistance": true,
+      "entropyInputLen": 384,
+      "nonceLen": 0,
+      "persoStringLen": 384,
+      "additionalInputLen": 384,
+      "returnedBitsLen": 128,
+      "mode": "AES-256",
+      "counterFieldLen": 64,
+      "tests": [
+        {
+          "tcId": 151,
+          "entropyInput": "5FF5D5B8D3A64616012A56745C46EB983CBE1B3579B2AB3F3CE0254C5E836B90CE935AD1C89ADA11354CFABB3D365459",
+          "nonce": "",
+          "persoString": "44BA1A577AE912B3226D513B972653B56A840D7F064781403A5A3613E62F5D1BF500D24710FEF973343775CE6DE09D52",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "CFFE388832C05B3687A8C9D190676767B38E67CE0283070B045115AE45EABB7742243D246A124E89538DA482BA0FFF47",
+              "entropyInput": "C916CC204A2CFC0D23A39B804AAFC42B2B84E190AF317D7FAEB1FAFF912BAE9FD2605D0916E6FC23B4EC56E892FC3B4E"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "84D451D8716BE6B9C79D52ADB77B62FCE593AAB19F706D8E978DA05F6C72DC8F8EDCC8C17F51247844FA413528719ED6",
+              "entropyInput": "AC662D1AC6E2354C96D12995E42AB408D27B1F55520E6213AE7093D5BC035FC022858A207BAF0BAE311BD0E264D2E9D8"
+            }
+          ]
+        },
+        {
+          "tcId": 152,
+          "entropyInput": "C87A73FECA6560F63A20426FC7CFEC7DAA47F5B858E0638D688AF7220136D388229D3C6D67E5B6E59B4AED47F374B3D8",
+          "nonce": "",
+          "persoString": "042C3CDC639EEE4B9E6E849FEE7D17E9196ABF91C20BFCB346B3D56C81E93B6EF0E3F10DE4660B28E0A0DE3CC355CADA",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "A7AF45F0472BD57AA1E664F3E1623CBF2B0CF09AE091B5E5D65E3011D59DE3F6971B25CE4019BE6230406008ED098177",
+              "entropyInput": "6C73F71D49416CCD7E860A058E06BB02EF52FD62DAA833232939DC4D5E336BE163BE18919FD248957EFF77733CE79C0D"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "C3E07296DEEC7805E8DAE3814BFB40286836E37AA8AF5D1CDED3A4D0E54C684C0B421E425E3CBF0517E41DC50295B93F",
+              "entropyInput": "1AD3945CC0BE1AE222D1D39EF18FE9069FE617043B5BFBFC92A439C29280EEB1729560CE52083222475A9D5A3952A951"
+            }
+          ]
+        },
+        {
+          "tcId": 153,
+          "entropyInput": "C74DACD2BC37176F1F630FD06790130C9FD6AA8DC00E2003F783C77381885A19FB08E737A62ACE9CFA39E9FC351E1B2D",
+          "nonce": "",
+          "persoString": "F64387DDA8CF2BF9915145268E9846D25625C6905B1269F70A2BA15624998BF7F16C79DBDB312797651A7B4D9184FF27",
+          "otherInput": [
+            {
+              "intendedUse": "generate",
+              "additionalInput": "2D8CE07FFC28EED6B7A7E6A4541C2A25AA652BD0F281EAE31D19E082A967AAB7A600A4DD5589D06F3C9E92EF3CAE4533",
+              "entropyInput": "9AA7A968E69237D1693609CC972B75499723539950C4CC53CD11622A52541926E677AD1FB041DAFA9AF4A122DD9D809F"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "8DFCD6EC9DFA30AE8553FC8AD311A8096044EE82BEA10976C34888F0BCA656F40E9B842A92BB5EEA8BA5D9AFA091E482",
+              "entropyInput": "2AA6A28C1329C9112768A7FBE4BB545E029D1CB793D3AF02D101AC87B330DE6A436CAC100459912B5318FD41BD2FEB37"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 13,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": false,
+      "entropyInputLen": 256,
+      "nonceLen": 256,
+      "persoStringLen": 256,
+      "additionalInputLen": 256,
+      "returnedBitsLen": 256,
+      "mode": "AES-128",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 181,
+          "entropyInput": "9522B9AA8210281A2E6F29A2C90A180AA9A56727E0C49AEEAD8837E3EEBE0262",
+          "nonce": "35030527BBD48F9238979A7FFAC4BC5670180EC66B8B28F6DA6D920DC8DA62E0",
+          "persoString": "F0B3B2BE7E36A1CB451528F5ED2C9F100B67049D79D22FAA779BDD8CC4002F77",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "126ED4F19487309C794441424EEFC4B1E3ECEB636B1B294A950DCF4D0505BAB1",
+              "entropyInput": "E61113A7805BAAF382B613A1C19BBF7BF28160961E62142516554C3F7AB3538D"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "75A378481C698C7570A3C323E3CF77BE071E4BF8787706B1ABA57B5BDB6C7B03",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "39638912CE66FCD73FEE8B057AD67F125081CCCA3C9C431E3588107FE76809BA",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 182,
+          "entropyInput": "F5654187974D9F0BF2DAB09139AA47A688053C393AC10B69555916B8B41B0726",
+          "nonce": "28CEC1C819A8292D75256C0CADCABBD3F30AACA32739E6353DAD1B8ED61843EA",
+          "persoString": "7475947264A9A31E7DE9B877CCC45A955F4EB277AA036D9A8BFA2E24F550CBA5",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "B3D499BF5D59E801761CF4B9800162FC99402D2A5BA52CA7132C22E6AFEC4FD8",
+              "entropyInput": "35B5CDD162B561F7BFF74C9FBD8DB1929B51D3C595E12C81A6FC74BF50A7F8C2"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "0D54CEC9FEAD7632E37C34CC6F661C20C9949BA673157A856FB5A2E675BCAC77",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "B7A6B7F47043D83043E66533A33C8F5365CFA9DE3FFA91AD5AB2CA707EE3F257",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 183,
+          "entropyInput": "F3EEF8E372907DF3A112CA9E7596127DDE2F3BB843834DD2AC38F75D45D84B3C",
+          "nonce": "D9C9C667DF513638717242B0EEE178C0EF8FBB23F6AD0CDC79AC87DF8CCCC8AE",
+          "persoString": "1612CC36A8535A566B4300176AB1A1EE377E1C1D92981C66F5FEA36FEF95905E",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "A8657FA99FB0252C05DA789042A8870C0027592B9F9BAED5F4F63B2C484F717F",
+              "entropyInput": "D5D45145482A0EF4DEC2D3D0767B5E7E7B65F75E7644AEFAABC8D3ADA503EED8"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "554A578A071C4A96064492A9BD3C2AE69BB3223822A18768424E1CA8EDF76FD9",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "11B746005E56F02A47FFA7437FB8157109CCB8D709D96539EF573A62BBC5F349",
+              "entropyInput": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 14,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": false,
+      "entropyInputLen": 256,
+      "nonceLen": 256,
+      "persoStringLen": 256,
+      "additionalInputLen": 256,
+      "returnedBitsLen": 128,
+      "mode": "AES-128",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 196,
+          "entropyInput": "3F1B4E41D677FC4E86F042C6975AA98C11A99B6CFC44D4BCC9F330A746A7A747",
+          "nonce": "6E881CB9AAF821B604025D1F54FB381DB3238C9BE2BCF9DB32CB746EC00FB78E",
+          "persoString": "BE78207C4D090AB53120C65308B9C3D9C2EA0E86CDBC27DD18A2E98CB46D04B8",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "09DEA50B18605AA8D824B659D3E1F035A5FD760809E1444EC6A2C717C41F4CC7",
+              "entropyInput": "4CC162EE24385307FF3EFF529DC9F5234DE0EEBEA08E3E6CCCCA436B6859E6D7"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "A8BB8966BD1C472711F2ED81FEEE925591F7341D0E4F02525C361BCE72D8417D",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "C9F579FE874AC74F8F88E0B778C2CE6273BA1667568084B91AD68B9DC68CD766",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 197,
+          "entropyInput": "D2D6DB04DC6DEC85D26319A0D2DD6DC718765A77BCF27BCC507BDA22BB1026D9",
+          "nonce": "F04B9E6D36363EC2C05F9B6413D167D13D066D2D74132BDC5BAA237BCB58B413",
+          "persoString": "3DEE74ED3D089854776EC2099D0B2FE517A4EF0575F581C2A39CAB01C2A920A4",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "6827C2204FF917594B8F6A05D1196A14B4A8D52C13181915196C242B93F234D2",
+              "entropyInput": "93FD5871E6F57D770D9F841C8EEB89BD8150325883B9A6C099A915CD7024F8CF"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "52F81C2A143AA7A4688D2B3E07D240D4A1E08B6B0279D21C9856BC4024B026A9",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "006D4181997F48987D2A20EFDF7B5836CDDF8CF132B48114577484250669AFF2",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 198,
+          "entropyInput": "18915B7E6B1D478E0BAF50912A3BB17ADAEEDA98C7D33167A363F3807D46078D",
+          "nonce": "0C25F8D539EE3A583C90D8D7700D40968A367400E2A874C43CFF4BA9588909FC",
+          "persoString": "CC67C65C6E004C782441204E3DD59310190BCDA81C66FEB12F3096508FCABB9F",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "02D2F85B547DA51610172C06F556A806AD7EC5D9A9CDB2BCBCFDD0104753E27B",
+              "entropyInput": "F8B91DA6EBF8BA1A4E3F15D987ABC8278D9A1EC7504F4C2079E3530E97F45625"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "C361A9536B3143CA4FF1C3C6FEE44B3B5475964726CBEFCA567D53CAE5D45692",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "21031221871A8564CF3BD4131018282F7FC8F060172AFF2AB3E398F08216CADF",
+              "entropyInput": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 15,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": false,
+      "entropyInputLen": 320,
+      "nonceLen": 320,
+      "persoStringLen": 320,
+      "additionalInputLen": 320,
+      "returnedBitsLen": 128,
+      "mode": "AES-192",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 211,
+          "entropyInput": "33E5F891CC58752E04959327558695060A497961CC2B721C4302DD0A9DA41452FF51181A721344A0",
+          "nonce": "DFB769303BF5F88C24B23685956EA07FBED8FC91856B08FB2780975FF20958A963DF2753DF4826D6",
+          "persoString": "DD3409506FCF8C5091F644A16765E4A672DE49B8B35F894DDAA25F8C88D030F497A4A28ACEAC22B5",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "6545C0E0CABF2E40BA706EA30B2FA1A685231AC8DE710813C064FC43C26FDAC6A7E1DC25669D6F0E",
+              "entropyInput": "F3E117F08EECFDA4FE541D9CB13BB1416B277D39CD2221D161FD9008D49FFBA2BFCB0390B3733A3E"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "13D6612F340E0BC252E0993D1581B56A5703D6AC83BF184BF42B02A6E87A2B99A8BA92AEC1EA93D0",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "E2638B64259BAB41E9C4F7F49A26274BFF6AA410F9579290F9B9C201C77ECB023D1488F4777187E7",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 212,
+          "entropyInput": "476A4C62C88360DE5FA4AC64C6B432C5339B742882DA4ADE74DC192CAD3B89BA2707F551937FD221",
+          "nonce": "BD9D2822099C93E091121495CCCFDBE50DC240401ECE4C37AD18E48C180442754DC0079672511FE6",
+          "persoString": "5964A0EEDAAC10AF0F8B0E48F938723060B7F337BA8D445CA6064B7E1690D548F9D38BA822516672",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "2F2AE33FDB22D824D5FA7D6335ABBD7D051E104804796E034F4D305C8E77AB55E19F4CCC472AD9B8",
+              "entropyInput": "1C92CEFA119B7B1EC393BFFC7227127CF72A69B4DBF5B7A4F48EFEB0C98110C41A826F17F5662EB9"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "78BECDF302914944200F710D8469A2B0D77E6AA00ECA24BAA8D48D558B0D4C2EED660547511D4573",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "40676763E2B75266EDB5D1FB0C47ED3CBCDFE29BA5A045C7088F1C191A207A0497806F701607BE57",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 213,
+          "entropyInput": "75ECFBC7DD5E2D7E272BC9D9720F79E993F3F29281C02E831D6F4C0F5E347ACDE2614B4475395E14",
+          "nonce": "CFC99F4F74544A42875591EDE2E00C4F0408EF3CCB8BA56A211D01ECE3E4DB870ABB19CA54A31D2C",
+          "persoString": "071F0A03370DBBDCCAD2A8ACA1A15D86F51CD939BD049F143D39206F22733D0F7C3A47E4FDEB05BD",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "8DEB0B7BFC399A4AD44769F5193CEB07AC0CF10C688BA0D72D8510666B4D89FA248A9803A9C2C4C8",
+              "entropyInput": "13EFFB5531A03F5833C73AA88D283A25EFB53EC102AD3AD09C9A9558941FCFE6B57E34A2B08F8C6B"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "ABBFEC5F08B8FEB5CBB188D7CC207942912F715B18A216B8D7078770B55973B948CD5CEC1F9203AF",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "B082AD1267F9F656CB78FECE71FF8EC13070013B73DD00D43D31D36965446192C264920F825FF41E",
+              "entropyInput": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 16,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": false,
+      "entropyInputLen": 320,
+      "nonceLen": 320,
+      "persoStringLen": 320,
+      "additionalInputLen": 320,
+      "returnedBitsLen": 256,
+      "mode": "AES-192",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 226,
+          "entropyInput": "96BE4D34630D24808CC90E10AF3E6E9D0518E7C63F4932CD3341C4699F90F1402CFCF831DC6D833C",
+          "nonce": "5ED28AC64E7DB27380FEDDB7441E0327321B4DB9C23F686B55FDFD94E58A00246C633F328E2077C1",
+          "persoString": "43AD0BC3E8B7E195E18EAF80E1710A0246B51E202E66EE5B74DCFC0ECCF8B72683F7E484108AD10B",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "B54EA3AF5BBA84EC4F7FCECF807CAC2BDC6A571CEF5CBFB517C814B908D3AD0986BBCBB6BA1C8995",
+              "entropyInput": "D94363D4860E2698900BA2C403A7D781045ECBE54F5D2FB35354DDA6153D377E2E5AC3C7DDC413E3"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "280E525EFAD3A67111676D59351C842E3BB63A4F098E3F1F3DBD530715D0F65D84D703CE17F9211C",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "C43DDE1757336631CDDFC28060A3BE8EF02AA2E749E9BE6AE16644156F3B7DC798476AFDD822F7D5",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 227,
+          "entropyInput": "B86FA3131E0D2AE5CFF38CCFEDE0D0DF08EF8C36B14C369BD87083EB562EE534CCB33EB0C174AF52",
+          "nonce": "21E08175833293C6F7C45275C0705FF2A8FDC65DE0E26CBFC64021A3D42F13CDB013BE276E16B37F",
+          "persoString": "D44B41A72D23C18C3E51BDEF0F0D374E7B3A534DC87B6EB5B85A8FC1A65E47EAC42B1E5DBC1F30BC",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "2207A82B5B16A27CAFBDF78EF51BBC006D5D7FE143AE8F887EDBCB7571D9EBAFC355E7097D84E9A2",
+              "entropyInput": "267B86969AC87AE6D13363BB1FB6B40A1126B045B8C8F8355392576F028E34D1199E98F7B8A0AE2E"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "3EE38D0EEEE48B87DF527FB5D3F42A2DB73460CB4C7C178C234438D707124A9F1A5BC28AD070F35E",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "77D2F00ACAEB3E33FE1456544B7F33F71F6588CE60A2B8BFFE57BA2B14CFF35E44D7B6E444550161",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 228,
+          "entropyInput": "1156D792AB393191D8DEDFA9CF789E608C807C0DD6B3B128EC076670E1F9C05CBCB15A7A7ACB8B43",
+          "nonce": "1B3474B5E5F3A25B50595B2D3E4F20E17C13E2E1DC1A3E0BC6648A2C53E731CB5C0345580BC727E2",
+          "persoString": "55849ADEC542FF0A97117E9689F896D86F2EC4F5372A4A14002F79BD549F72CD07AC8BF878031C9A",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "7B2EB3E29C81E3BB105A5221E0CF514D421D926B0FC7B3077929828D92F3BE1D21675AB95EE8A68D",
+              "entropyInput": "707F381BEE7B87D795A153C6DCDAD3D5E712CB420E543A4876409D68A6E7EE95E36E46E39D9A1944"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "3EE214D4B2A44C8453968D01A9D7E363CBFF878B6711A689FA046F7068E7025E54070E5F08BEB86B",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "7260E005101DD2C3742652CB23E4946BD0525D377CA4F2B9E4EFC7A23C1286DE4BA0F16A1F827B49",
+              "entropyInput": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 17,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": false,
+      "entropyInputLen": 384,
+      "nonceLen": 384,
+      "persoStringLen": 384,
+      "additionalInputLen": 384,
+      "returnedBitsLen": 256,
+      "mode": "AES-256",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 241,
+          "entropyInput": "65A049FC99569BE8F2610BD077FDA378A42B8F78539944A9106A2F1594B9919815DB8CAE1768B117ABC1EFDA2168BF31",
+          "nonce": "7A9DCB937822FA53D59034035FCA33A46013D1D879ABC7308D45648F0B9FC38687336E5595775754024FA214F68C1888",
+          "persoString": "7CDD446E048CA75D0FB5DABE0810312A64F9CC4294B7C9335284D4A321F11744832AD6F74CC5FED323D695AA3812CF68",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "B981EBB86C6B76A7B6096194DBA7B8D862CB0AE234688814F91CA610CB13B3BAAA87A582FD3FD2A90662A22348B0827D",
+              "entropyInput": "072D0D29DA0F455E04E9F83E157C09592DA9455D25C0066FF4E4F179C68DFDF15ABB8DD46DE064F0E5CA4303AFC68EF7"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "797B6E2DDD75CFC1756954EA7D76AE062841B03A9A235DA95916ABFECA25DC079F242D3A9B33B666D7F662F9761F64BE",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "6536CE87252E64F24F61654B6E47AAE13B2C38362E08AF73B2B4A6B78C940B75B59D5C3E9BCCC54E12BBB7C6DB64CC52",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 242,
+          "entropyInput": "4776253BA5584F39787407BF207CFF311214C6B76BBE7458A3DBA40B98E79B9F94D1DE948F842BECD61DEEC2023541DE",
+          "nonce": "8848265D2DBA4399AB684B90651776FD3367354CBC5F6F2698D4B061945E7116251FB1304EA99166396585AAC9355153",
+          "persoString": "F0842DA8F3E874901B6C9DA7198CD726003AA6F61EFBB309CB94B999B950762A30ECA9263BA29D7CA3E5E1C6CA8E322F",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "5B153EAC56A27E9613D0B3E5107D6A0366814186DBB925D394CD6F179B4C48CD74609F7C62EA325B92C4FAB476E0F025",
+              "entropyInput": "E091D2928F8BE3FA92A09789FE115B0E8429C600A24B943913D012BEB3B7732B566D28F75ACCF73A6042C7F724452CA4"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "AED1411099EDC7A10EDF377E6E585E0F95E876CC98053878198E4F22115E84B11A0BE8418EA34C22B5C9F5864AC21783",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "701E9165D5E524250BB5C0D0442557663609F5625A704FA47A9C9C90E37F0E63ACE930EF4ED1A989333804DF28A58873",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 243,
+          "entropyInput": "E54182245FAB3CDF9A73B2F113FA7B8188BDE8F135B4AA8DE08C715D1324AB01F16EDAFA102ED5FF628E8AADFA9493D7",
+          "nonce": "87C470453E0C94047A77DEAE698ECE680BBC2DC6203489374E005BE07E8EA618167058D5036DB30666770711DE3988A7",
+          "persoString": "ADA7F037C3E041C9A5173EE73255ACC4C608C24E4C7A142E3A6807C9069A62F6D89F56D387A7EB884C05C3F37E4694CB",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "746FE52BBC2E2954E302793D6ADD3A65EFDA60B53FE2F7246B0EFA959C09B8428B67A45D9E2D796D11B9C56583E023E4",
+              "entropyInput": "FE65783BB94F7918CD8358359B3A0DA968FD1D8DC138CB68161A05B9FAC4A8C44496CFA9B2203FA8F4659669958F8716"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "DA00941AC855F4D19C7F57E9F02C6E873F4052CC6C4825B5C84DFCC623383E9E0C5B79E36E5F7414E968C96F8377C412",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "D51A358A3A7916C03C925335AA9E6D2521AD85A7D2519CBE47226B4C75E61F34C21CFC814ACDAE7616AD4BACED1D22CD",
+              "entropyInput": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 18,
+      "testType": "AFT",
+      "derFunc": true,
+      "reSeed": true,
+      "predResistance": false,
+      "entropyInputLen": 384,
+      "nonceLen": 384,
+      "persoStringLen": 384,
+      "additionalInputLen": 384,
+      "returnedBitsLen": 128,
+      "mode": "AES-256",
+      "counterFieldLen": 128,
+      "tests": [
+        {
+          "tcId": 256,
+          "entropyInput": "BAE93EEE046F76B5CC73A8F74FB122CD2BE820D89A0A74C683D7B90E1808749DFA7C3538B7AB36640F55A5F215AE1C51",
+          "nonce": "FB31F559CC091922D05CC31EB131508A8794D24998633C00F5022D8315E9804D4437BA9B7D4F2A4597FFFDCE24022669",
+          "persoString": "BA36CB9F118DF519B632261B1E59670A0A9B36236AF21923892686894BF2C795724E679A91240C233C36D4546EB62B3E",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "1C3CB801ABE0C425C2A91E333168C63FDF3AE5D65044C7494A9DDB5407D598ADA6CA4C995D332EA1919F67E897B0A063",
+              "entropyInput": "780C625F97BA4C68D51635D98256C52A92B5E4D2CC3E4C429A7C909CAD9C607F775DABCCFF2A628A9D18D7AA76C81E22"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "D6A088D1CC2DE0A23A5272FBC2CE288A9148F1FA8FE112EE8E7399E3D31D54F4BBBB4F22214D66038823058DC7EA1381",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "0E16D6989F21E6EF21F69A3AD4860B7265BDA66B0330E30281C0F980FA96BC1E118E94247BD95BA0E838699BADB72509",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 257,
+          "entropyInput": "872F43F9841FC69272A3CDF453015E63D9DDA22210244F3BC7BDB314CF194606DD80A767AFE03A0923CC3566DEEF41A3",
+          "nonce": "D6618C2ACCCF11C2580D1EF269039C1FF8CD38944D3DA7A238E92CA6094B075C6601BB1117A22883F09C0ACCBEB0B80D",
+          "persoString": "748BE7027A9A23BAF8FFDB10DB886745160E1D5D9446F2FA3E7497B874F7AA5A4B5B4ECD251C77CFE0E126F8F228B8C5",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "6E3635075725EDAC56441CAF17E676019A01D28F0CE945168333B2B476869DD4256A0A354A013B94A04DB73C25A08C1A",
+              "entropyInput": "7A6E79473E5DD3786C800992BA8DF90D81414FA400F170134810ECDF62B2968CC66C4170941E16750F0A27BA1584A58D"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "6A884E0C91BE7EB009A7566858A37A0FE07BDC8CC7C93058B8755323BF48673AC21041CDF60F1D5968C6F8F2AA693768",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "B0DAE605B6968D2F97F2DABF28EA5EA80AABE495A40F3EBFE359B89E53E72EA27CDBFF2EC151B1C1154B77EDA01D63DC",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 258,
+          "entropyInput": "2139C4DA44EF5418CB950528CAF9F56BA45F9A420EB6A2A188BDD999247911BFDD568BDF3A6E80C070C7C744E0BC3747",
+          "nonce": "5FBAF3C7F44F8CDA29802EB10C449568DDAE78EA440BAE7BB9B58C91E9CFC921252DB910A23E347A6D1B412430E936C9",
+          "persoString": "04F40A79818B060519E99D551F1DABF387F2C13C050FA548F27320747B3960850183D63575B52F803D8F4FF41023CA26",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "DE45449EF296F39D095B2B57240EFB4474F35C0B8D58E64D97DA4A7E74C63493CAE120B77D61C3EE37353643F8614488",
+              "entropyInput": "674F91FAA1FFF6FFFDC100B5852BD23F9E24B96996639305EDFD0A8358E40F988FCFA94606D3B8834AB71B1067B0EC42"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "F62BFF818DBAD01269AA2E4ED67879A109F9E7B38BD6BDD96772BC12BC39EDCF922CA7DD5CAACA6A3DE9DACAC50D3514",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "B4659E42A81320AD18FE48C5AFC4E092DAE6E50241A9D042A143562E63BAA0D082895D040CEBA5C258CC890AB12203C6",
+              "entropyInput": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 21,
+      "testType": "AFT",
+      "derFunc": false,
+      "reSeed": true,
+      "predResistance": false,
+      "entropyInputLen": 256,
+      "nonceLen": 0,
+      "persoStringLen": 256,
+      "additionalInputLen": 256,
+      "returnedBitsLen": 128,
+      "mode": "AES-128",
+      "counterFieldLen": 64,
+      "tests": [
+        {
+          "tcId": 301,
+          "entropyInput": "3B7B0059E052149CA07DE2DF2E8D530345C905D370206A0FE1EF7EE262683E23",
+          "nonce": "",
+          "persoString": "0F870E2BCEC5C7C040901ACA3CCA1225905DB17AE2A9A6EDB9FC9D32C7005A00",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "DB4EC3971B9B9D06203E0FE3A19BAFCD9FEB8EA6139A898E3483A66238241FDF",
+              "entropyInput": "0C3E5463437E7E4C0C3BBB2C98F35AF97EFAF5589DCA0D2FB106159AE8A941DB"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "CB9C670BC43203E0CF289DB9B376DE93BE652720A309BFD7531CC1D138BEBECE",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "6F48578FCE58EF9530229A4DB988DC37DEFF9B0623CA48930BCEB2CFE745BE3B",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 302,
+          "entropyInput": "B597AD9BE87AE1D2ADCEC76A6B973742A1F5F402E00B7D6DB80D988963E2E32B",
+          "nonce": "",
+          "persoString": "BF1D241DA7903414646199C2C5AA92B7E10260C159EDBBD3DAD7539AD74E8662",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "87E9E963FC825BCF2CDA43C8FCB675298122F1943E9A648F85DBCD666725F8F3",
+              "entropyInput": "3751FD903C8AAA937CAE10C219D3851CCBFD0B4B507CAA847926EDA715D87D3C"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "A622DE4B0A98F81EB06E54461B120888A1E86F765D894EAA4F6595E6525C4458",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "CB045AFDED34ACD50440CDD75A74E07260B67CBA7A52660F949BCF9450E5127B",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 303,
+          "entropyInput": "7D9C835777A4C6C78E597F5FEF63A08E0196140BEC7C5BC3BD214C470627DF49",
+          "nonce": "",
+          "persoString": "3F65AAA7813E9985CA8D4685D5132F4C7BF186E7E12633C1DEBCA7A2029F47BD",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "5346A9D33660AC10EFE3579B70FCDE2B0484B7C4008E383F3C86333AB52CAFCF",
+              "entropyInput": "99B0DCC198EECA35450CD051B5EEC23BB2CF0BAB2B27ED300841C10095F21CBF"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "96694FD28EA43CCB78FD3FE0E36CE9457D810B411975B23C08771ADEFC5C8E3C",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "EC35E975A230E390FD73633CE9F0E32A04AECAE1E834F3661125885B35C33AF1",
+              "entropyInput": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 22,
+      "testType": "AFT",
+      "derFunc": false,
+      "reSeed": true,
+      "predResistance": false,
+      "entropyInputLen": 320,
+      "nonceLen": 0,
+      "persoStringLen": 320,
+      "additionalInputLen": 320,
+      "returnedBitsLen": 128,
+      "mode": "AES-192",
+      "counterFieldLen": 64,
+      "tests": [
+        {
+          "tcId": 316,
+          "entropyInput": "48223688A1537AFCC080FDA502A48729E87F4CA4FAB364EBAD400AB00AFF44EEC05CA722D81D6D60",
+          "nonce": "",
+          "persoString": "256111DD3D236B42B5259FB7360E3FC3F01A5A039AAE35ED14EA30836BF78607B2A204866E6F66D7",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "BE62E4DEE77AE97AD58D0C9BE91984FE7C1EB6C65F8DFC8CE7E48B751ADFE8677462F60C97F92AF8",
+              "entropyInput": "41A7B9BD69E025AAA6C89C4CEA442DB56E7CD712732B218E4B757C0EC42AC7196AA00A8C426A08BF"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "50BEBA33F695CE9AA809FC108B9F095A5BD979DD87987C0C427B472CC1DCF8401F30AEBD6483CFCA",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "8E2B36D0E33448BD520F85B25D2734EF440EA50FB30928F651E0DA4B61DA386D32A9CB2FA2A8FA53",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 317,
+          "entropyInput": "FB7DDCC4B11959E37380E957AEE680B7E969E86C6A6D462C9BBA539AA5CA9E4D205AE4E7BC43D68C",
+          "nonce": "",
+          "persoString": "1C90DFCEEA2D71C950D7093941C2561E64C8ACFE6605596DA3603E449D61FE41477D9A598A1A813D",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "CD30E815706A1FBF7EC0A0938F13FB347CBF6B14F89342EC7BEF1E70295B9A4D931F683A721197DE",
+              "entropyInput": "2726C0F58AC1D46BC81BDE9A86B714356A5A26084847E63FB52A55637FC44F5B5AF2CC0DC8AC47A1"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "42F9C032EF03C51104657FB45069DCD9ACFF8F543E3E94D772132D2DB39D46E44D58F183FF3924F5",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "CCA9B1E48E9AFB9A1740232967A198E064990788A6258C256578F1A98198F70C92500D034DABC6A3",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 318,
+          "entropyInput": "CD211FD0246715B8760E4431DBA1DA3953A25E87432BDE22F8DD1121D9D56156C765CE5FEB00E316",
+          "nonce": "",
+          "persoString": "8E32DF20F0FB5DBC0328B8AA0B205F521296892D84B1AC41B8884A958631FCD7F2F6AB21C23D9747",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "1AE32B3650614FC0773492D731E1E4981765E2CC0D0AD120AAA20A9A6B812C0F5FF563A133A9C485",
+              "entropyInput": "D0068E1EC3B974BEB51E0A4AD21E2D7E855EE015E61FC605535591A5A099B721AFB4EA3A89567F8B"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "E58F471F0CD5EFEDF57351A94BAA0AF77D88C482BD9A925FA304F9844DA20FD2B41BB3881EC3BF37",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "108DC06454F4B5031784F724945FAC9C800AD0087E26463773982690A4F1BD4BC6F3E7EFC75F2DC8",
+              "entropyInput": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 23,
+      "testType": "AFT",
+      "derFunc": false,
+      "reSeed": true,
+      "predResistance": false,
+      "entropyInputLen": 384,
+      "nonceLen": 0,
+      "persoStringLen": 384,
+      "additionalInputLen": 384,
+      "returnedBitsLen": 128,
+      "mode": "AES-256",
+      "counterFieldLen": 64,
+      "tests": [
+        {
+          "tcId": 331,
+          "entropyInput": "458B035A9DDEB730CD1B432C882C6AF68E58D43F5496E55D639B0F1507CC844C2155AB097D112F774349AC3EE9BB5398",
+          "nonce": "",
+          "persoString": "3BB7C1B6D4D1A21D0A78BC2FEF1A505A5A09FE315DD7FF6909F5CC7F9E8683D7A304F516598C57B7894DEC169CA44F3A",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "3318C81F20701FD21C9E8D499AF7759F1DEFDAF58A9584B00E96040F7AC9B182BB31BBB600B9670C202F7E6A76CD75FE",
+              "entropyInput": "11A4BEA2F136FAEECFC9D8887C3F029A0904170FF68644DB92CB2C84845479E71F814F7D64BA87D241B13D4594F9D74C"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "2D33B8C78ABBFE737529FE6B7AC1616BE8EF7594F0A7AD12F47197C341609B77322AA5E8E5C6BFDEF90129F4F16E7BC9",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "62F4E320F1718FF194806BCD56FB7A79592DE7DCC4CDEA7178C6B0E48779DDCF6865118146DE79093170D76783A83EF4",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 332,
+          "entropyInput": "8E81F6CC3F03BE2AA5E5C3014A698D21743B040ED485FA847EA914D81CD2D05E48269CA265C4ABC0A7DC836BE5A69E28",
+          "nonce": "",
+          "persoString": "22A77463D955555888ED8FCDB1CBF7798EB1691119F12DEA9A47DB3314444F70BC9808FD716028F413359886AB365D09",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "C125ECB7B88EAA24400A3EEA14F54CE5B09C14E76A1B8784DC06AA6D0C9EE5AE4830883395D5F24935AE2608FC10E89F",
+              "entropyInput": "6D19F9E326985B4958818DABD8DFD266123BFAFD95B9FFAA7F3A80C565DF0569B1834CDF05F7EA432D1DEC94807184B5"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "E03589C6B632004BD9569E9C973F596298244D1CC2E85EDB6F5E1B92E6AF2456354D430B807834E2F4000C5AFD774F2B",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "0DB5597C94A62F2B235B91EBC365072951A9A8E9929BD6CEB798B504B11EE00F94D83D24FC2207F10F2E3E3C9362585C",
+              "entropyInput": ""
+            }
+          ]
+        },
+        {
+          "tcId": 333,
+          "entropyInput": "955DCA05DADA04E82134FA12509CD73EAFEAEDF2AD42F25DFCA89DC8868E7EEDFE7A78AFA70073521439ABF32090BC19",
+          "nonce": "",
+          "persoString": "5CB833377E3C1FC0958D7AE846DAAD9592F6CEC2C39E6D4AF3EB2ADCD868508865218B6800C294137C16A9226F05ACD2",
+          "otherInput": [
+            {
+              "intendedUse": "reSeed",
+              "additionalInput": "C7DD5DCDB80F9D03876549FD410E6DD42E560E261C0250E634517069594F81543501A7E51B9AC3EB12EC8FC23F9EE09A",
+              "entropyInput": "16567242670E496EC278677CFBB0EF1628889C22A9842AA09876356571125F9BCD6B194866A9DDD1245069463A5C6147"
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "33FBF3F093B2E3C0D70B94FB4DD43B7289679860CB55C71B0A37BF9977466B6DDCEBCF8C72596A8F2AADFD22C113D947",
+              "entropyInput": ""
+            },
+            {
+              "intendedUse": "generate",
+              "additionalInput": "DF30B0EEF3AB4D0D0C72064D2C1921CC271AA30DB5B66E60D8E09DFA50FFD002F6CAE1A75AA608A2872E6616614B33B2",
+              "entropyInput": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
