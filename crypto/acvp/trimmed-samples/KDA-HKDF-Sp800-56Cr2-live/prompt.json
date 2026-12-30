@@ -1,0 +1,1990 @@
+{
+  "vsId": 0,
+  "algorithm": "KDA",
+  "mode": "HKDF",
+  "revision": "Sp800-56Cr2",
+  "isSample": true,
+  "testGroups": [
+    {
+      "tgId": 9,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 512,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-224"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 512,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 43,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "B867A3E31CF8EFF82F30F50AF0794C1FF780A67F783A1AC8CA3F56C3",
+            "t": "4B0A827F03C1F06F71CD1F813DDA2D2863399271C08010F5B607B3809F1281B325E7235DD3E9EC0A3670F5EB4721A541CAC695F59D834A6F685668EFCC26DF66",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "77C5AF74DA526A9E8D4A268374EA5E62"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "06723704F29030A0B493A4A94930AB85"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 14,
+      "testType": "AFT",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 528,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 512,
+        "saltMethod": "random",
+        "hmacAlg": "SHA2-224"
+      },
+      "tests": [
+        {
+          "tcId": 66,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "AAFECE8C00AFC9661DDDFBD06E6326869C7B9E1C637CFFBE6DBDE148",
+            "t": "321F7BED5361CAF8D557A6080C3CAACFAEA7452A47D9CE364354ED6F7A9CDF3ED101EFE1BD327E3762082CE67DA2F191E130002120F39622013820D2992C00013D24",
+            "hmacAlg": "SHA2-224",
+            "salt": "E06EF5011A37ADE62AF30FB016E60AAB4E08EA8E72DC3F646441BD4961C810732D15A577682F50880E5804F54F6A5AD5C60D684FF69DAB85E65E316ABFBB3F2E",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "76661B12010652CBAE5F4AC9E631E72F"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "AC7C04A1F7FAD24986614921E6A8693A"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "E95F1B70BCD1B8B657E12B1E6225C296"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 25,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 512,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-256"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 124,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "CA75CA9BA7896BBA947E9FF06E812CDA220EACF873462C32249C6B94",
+            "t": "5D91F4978EC0A07CADEE5AF85C97",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "F5E228215DE967E356896759AD65E0FE"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "038A0761ADE0AF2D34B4B49BDB7BB668"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 36,
+      "testType": "AFT",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 512,
+        "saltMethod": "random",
+        "hmacAlg": "SHA2-256"
+      },
+      "tests": [
+        {
+          "tcId": 178,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "12D274B59A9115A4B17C3897FA8623576D7E4837CBBC902BF3B7B2B3",
+            "t": "57F6C3285123778F2468FCF1BE55",
+            "hmacAlg": "SHA2-256",
+            "salt": "5444DB2A4218B169A95AD64F36B84969319FC663D08CDBD5B066701FE8F191A10BC7E43C21E452BAAD3D447655EDCAB4B2B7921CC3BE1B3880FC0E95D25EA7ED",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "FB437D8FDF62CD49C8513842A90F43CF"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "D02C3D016CFB21C4BC8922EBC55CD2BF"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 45,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-384"
+      },
+      "zLength": 888,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 225,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "7A45D597418DF7A5DBD1CD0437100819F295C1449B743985E7060DF72779BBCF369CBD56205EBF18603AC42260054EB26419A0BA766717379BF5F500A557DFA0F42D0985C36C33924F37ACB3ACD47ADC07B34F0719AFFD402280C253F10E500CEE71F7DBE25565B320B96973A73AB8",
+            "t": "9E4FE9DA1D47A56CF127FEA6317B",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "C57FFF829DE9023165AC4D066B29561B"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "8BE8F2E6EF6B9B28CA971B1320FAF3AF"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 56,
+      "testType": "AFT",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 488,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "hmacAlg": "SHA2-384"
+      },
+      "tests": [
+        {
+          "tcId": 278,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "DFEDEE8A17E0B367A503D60C9DA85EC3A205CBAFB27215DFD36E6ECA",
+            "t": "56FBEB6FE6F6A00A63BD29A0D6204C983B69024595BF6F5A36572C9327F048578D16AC37BF25718F3EE38BCDED40DC46596B9AA29A63C80332AA955785",
+            "hmacAlg": "SHA2-384",
+            "salt": "797609D293180E6E91D5B2C62E3DFA0AEC3F6071845082A67BF1DBB1735D846439441CCD795A0A744D474C00D2623229206769105D05C49643822C9D8C5CB5DDD5842961671A725550BD7648E6C529A78E670D293A5AE963A583E8EBB05A32C39032C6FC0AC1912D91A36B46686A192B6EDDF7BE2046109B813322F84803F9BC",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "7C30EEA91636A34332B7948F48B85B01"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "04DFB300F1978486262D704AF66A97C8"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 61,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512"
+      },
+      "zLength": 464,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 464,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 301,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "F2A8411D3F33C5B4912AE4F094830D5F0EF620A4490CB1ACC01D3D4C723BCDAFD95EA943E86D3F2F10C4CE5AAA042BB1D3FCC0F729B61F9BEB29",
+            "t": "AFF4F6CC71B8BEF5255839CE82E7AC860F85D589CCA6C6881A096BA3DE0986BEAAA2CBE8CA2536885F490E6C7BC2A8FD440D73878A84297ADDC0",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "B3D57D68A6F3A89F91A02F6A00CCDA86"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "D2914D97B3E5E9E42E84DB20E43C4415",
+            "ephemeralData": "C1AFDF2C19DF95D6AEFC71277B3EB43D8E30ED702BAA263770D3615B07DEBB4685D247FF66CAB8B2B7C104E877BDB24626E2550B57A58509AF45"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 74,
+      "testType": "AFT",
+      "zLength": 1000,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 120,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "hmacAlg": "SHA2-512"
+      },
+      "tests": [
+        {
+          "tcId": 367,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "E80ED97141FACC8EA010EDD4AF64F33082B4CA5FB13C06B23B2BB080299D2C4AC76284125B00EECF8018923FC2B92DE5A6EA6ABEE69AED6C2134722FCA4DA6334FB08DDD49991BED73B1FA9EA927E7AD5B7BCDD0D07CFA5540CEAC76EE61807AB63C66AA66886173BB3B3BE1F02D3ACDAB60914BC75D6FB65AF466AB0D",
+            "t": "216756380F7E013425C1CD929CD38A",
+            "hmacAlg": "SHA2-512",
+            "salt": "544AA679B94D1710136481205B3C74742708E87C6D363AD3B386F977A15E2CDE90119669DAD315BFA51BC9249E977B8B858D25C20CD044EBB3804CCF0DBC2BDC8920B8D7C8FA024DCAF54CB122ED5400560734CD3BB6FF48E95F63DD20E0B5F2CDEB11F397D292BA5A61780C182D4B175E6DAFC2AEF8C89A144FA95BB45DAE42",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "BA183ACF23B657AB5816A604D75C9D21"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "0165DE6D04B26D05C9E3C60350149893"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 89,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512/224"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 441,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "280230938272891E0003D4EFA96278B0DAB3BD8689277758E788CA56",
+            "t": "0C224847F3725C28E0D9D9D27899",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "0557CC3656A415C5657F931F20D97FE1"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "DEBA8CFB37064FD001D9EB0EF0FF7427"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 94,
+      "testType": "AFT",
+      "zLength": 320,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 496,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "hmacAlg": "SHA2-512/224"
+      },
+      "tests": [
+        {
+          "tcId": 467,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "8C3B017C30A74974F2A6C5FEF2D5E8C9D8F7A57583169A96992F09BFD663393DF3B9F669EB704E0D",
+            "t": "802EB1036EF9126BBADFE4D93F2823A314E22E3620F239B560BE87AA8A5E941DFE627562719378F4C621802298576721504E91E2D0BBB4F6902296E6EDD9",
+            "hmacAlg": "SHA2-512/224",
+            "salt": "A4EDEC7FB4E04957D23E68DD939E315EC7C95615993E8386AEBEA01FBA0B7B5B9689081DCE15D6EDEAFE6AFCF0987C568741DB9F3C290CAC0ABB948BCE33563C3B587610F4B89FA269933EA5EB8E42434A6E531147B6B40D99FCD56EB8408028A4558B32DCC7C5DA522356F036A5A9E0294DCB4F5CFB92C68B52D7B993F2C5C0",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "B668607E00049DEFE9FA9E6CDD83895F"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "83754B946E6B9016BEAF0CD97D3F5F70"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 107,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512/256"
+      },
+      "zLength": 592,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 531,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "83BB8BAA1C9E42EFCE8F1F630432BA6571326F3616E9135A377AA657344C425684672A6193ACFB1FDB94428E57EBFE9921D98249506502AD1D1E5617BD1D83101E764E02CCDB3EF47CBF",
+            "t": "7D587AFCB383F3CAA43606F9E19A",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "5E0814457DB3372063F7A72E3BC8B0A4"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "751422AF803FEFC13A2B75557B6658CF"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 114,
+      "testType": "AFT",
+      "zLength": 664,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "hmacAlg": "SHA2-512/256"
+      },
+      "tests": [
+        {
+          "tcId": 567,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "1430A6D0AD6A23EA4B833ADEF68155C56A55281CDD05B62700A6C9EC80DB7509615B2C541959FE9D4904B639FC2EA08BD7B7ACD22D93194184BF2AAC076CEF02BD370D960C2C7C162755AFF7463AE72B52D059",
+            "t": "26B183D52DFAC2EB36D05D2431BE",
+            "hmacAlg": "SHA2-512/256",
+            "salt": "E45AF35B30268A056E020B7A05559AD2FA64EAFF311C6789685DA3A02DC3B102C0403DC525CBBD5ADD645CD67BA1DE391053B6AAFEBDB5211F1827EE806769CAD9871BE48FAB26B10FE8BCE63D87A18F4C2308978E8B89DB25CC704B7CCD43994B9A5D1D312B5C19EA45358799DAEE9063A4BCC301B46537A44C0FEBC410F645",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "B8355C7212B3EF0BC775226533442236"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "7055C02C17053408E7094BF4C22E2834"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 121,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1152,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-224"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 602,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "A0DCF3A8903EF2C7D33226FFF6F0618EB709E51E5F8E3C7D4FE0478F",
+            "t": "47978E66943ADC4DCBE2B16994FC",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "4F099CE70AD40A5B118666687BBFD9D2"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "3CA4BF6ABC1314C3D4587C8A63ED5F8A"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 138,
+      "testType": "AFT",
+      "zLength": 360,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 1688,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1152,
+        "saltMethod": "random",
+        "hmacAlg": "SHA3-224"
+      },
+      "tests": [
+        {
+          "tcId": 686,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "297580526CEF3FA21C745F966C4FDE29E3F30418028901F195011E7C8BD1EFEA5983427D0BCBD42A12CD8922E5",
+            "t": "2B93044050378DDCDECA5B384B0D2B4B59C3621F1590F7A4E06CCA2FB54D49A4E7A5AFA84C74155D34F2C2F555408523DA83E0CC9FC906DB3C50B46694C2CFA1C0B078D03106CF3A8F02E91C6B33F595D25FF184EE09555F76E1AE1CAFA45F1D0E2D294BD55882CC08CFD5F4297CBCEA6C640BF4DFDECEE9FB4E29B4D3D70965F71298271E62F9DD53D162BCF350AD9F9681F3B90A5630A75548ADCE36D69E6A8BC945D71C526C601D154B0F852331A81D5F8B7142952F3CE9B57A8AC217F39EE1E8E025F9CAFF21F3364F3993195DCFD26FE5",
+            "hmacAlg": "SHA3-224",
+            "salt": "5270A5974461BDA7EECF12B2C1E26CF5F47CB34137CEFC77862EBB41EA6BDADE86EBF43A7F17627E928FDDA1A646EB84AB565F65FCC70446AB24AEA6E05037CB71B9F8AC67184C53E2AF093C15A79B35D59B9121374B977F985C52CB6A442E9BCCF248427BC0203D7897B094469DA2FDEF19EB0EEC04BEB9FB746D8755C4EA93444FD9B8A48B4EC0AA7E25F60593F406",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "8DB6273BA386A5806FC381D8AA69A7C9"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "E3A79055D872EBA6AAEDCDCA81CABB9D"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 143,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1088,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-256"
+      },
+      "zLength": 1008,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 715,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "386636169A891CCFF148B67D7F086509B8C4899F7C2A173755E0F8CD8867AC6B894C982BB39A1C54315D765D250C2D7156ED33A31196A2D092E9B1B7DD4E2D67A5DB89AD79BBF7EC689B361FFAA9200697D61BB5CF514613F912E7AA8784EF677D71074513C54771A302F558AA9CE27994383BCCB5AAD9AD209C72C12D9B",
+            "t": "E14C46EDB64D788865CCF7A50D56",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "456FB0B97664B50CCC8FC6A9E158CA92"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "A401C8C63290DCA4ECCCE39226F1B000"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 158,
+      "testType": "AFT",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1088,
+        "saltMethod": "random",
+        "hmacAlg": "SHA3-256"
+      },
+      "tests": [
+        {
+          "tcId": 789,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "A1AD350FA93B054F790CD17151B1E5B717651040D6EEC47DE0A05D38",
+            "t": "E27386293135ECD7E4128EB9022C",
+            "hmacAlg": "SHA3-256",
+            "salt": "A712D5490F064EC59903216726BBBA40457A07DC57788426FBF5BD662BA943F756EA389BE1A2B329188E58851BC06D4311C2B3B9AFB835DFAEB6ECC3306753F2893D2893FECB03F833B7948C5832DCE7B8EECD7F9BCC357E7E3766E49BE6E1AD1BB0B7F8A82631DF414F85E437B417159A87A911156FA24036D0BA30AA4447B99CCC406F47776F61",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "1FFE6F178831C22F8D935086EC7F26C3"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "00E3EE3E0D6B4F38681128E29F7D795C"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 161,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 832,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-384"
+      },
+      "zLength": 464,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 801,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "E88CFD62FF62A446F3619C0E50241B4152446C49D6EE9F029E6A9D357437645C55826AC163990F92E1B8FE0FF8819C9F10D499222220A7524D61",
+            "t": "E10F6FF6E23101DA5F62BDC6CA25",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "6B3B912E4302C0463245A52247CB2697"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "E3F2A62C1E2240E1F086A57FB1061304"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 178,
+      "testType": "AFT",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 832,
+        "saltMethod": "random",
+        "hmacAlg": "SHA3-384"
+      },
+      "tests": [
+        {
+          "tcId": 889,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "B91F13BFF3BD87A881F64015ABDAF0ED10A6073E732441D3878ED20D",
+            "t": "F185A8DC905C6FC3ED190E5CDF3F",
+            "hmacAlg": "SHA3-384",
+            "salt": "AF17EB42D02C2B8AA4E906DA19577ADCE25A0D2BE0F02D971CC01A3C30AB287AFF5B2A016BB5684C3D5C37385F3DBA5EF719D0FBE0A945DA1956F7397969E6DB216618D3B571F6B356EDD526CA47ED14F993A617874AE1172FE0736169BE3A1383027F4C52B4F19D",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "B26A88A70E270C9CAF969B84D4A575F1"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "305845C1C175BA8DB760F8B37D69DEA0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 187,
+      "testType": "AFT",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 576,
+        "saltMethod": "default",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-512"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 656,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 931,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "z": "9B1DC5EE14E22F0AFF3D6101DE80464310A371AC6A1823C068530873",
+            "t": "66BEF5F8F5D272E96663F25CB941F0DD7E6F9E5E157BB3ED87D9CB2C47FA7FBC7CB0FE925AE81800FBEC630B6509C5CA7C05FB7A3F264465514FE00DD36ED6CA6F58657E0B6DE279E9DD845AE0053D68E79F",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "629DD6E8577781EBFE4FBE00FB82A993"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "F4F88FE4F9BA5E931BC91FF6BDA17D6A"
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 194,
+      "testType": "AFT",
+      "zLength": 448,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 576,
+        "saltMethod": "random",
+        "hmacAlg": "SHA3-512"
+      },
+      "tests": [
+        {
+          "tcId": 966,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "FAD4AA412DA07126A253EADD9E04C13CCE5A647791CD821231C76A41785C70342BCAD6F9169C5B87CE01FE7554CA2672BFB10E15039CC8D1",
+            "t": "7031F241985F087E38B2A5CF71FD",
+            "hmacAlg": "SHA3-512",
+            "salt": "706814599E50D30F509381A1FD3973D2904D7A0379CBF0E25B9CC628D9770640520B4E766F581F48C557551822843D8F66813D7DC23FE7BEDF84B1BD999967A5ABA3253AC8DA54CD",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "451750C426EA8508B8DFE8899196EF28"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "CB3C43608ACF660C5960C1411CB1E477"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tgId": 211,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 512,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-224"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1051,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "06D0DCA87133B5BFD766C23481D94542FE2C2C36934248CA30AE533AF0417CA0D3F069A898518496F7EE5C3DA33C4E21A57C790C7DCB09707975F9F5C9ACAE34",
+            "z": "112594439599C99A131A7583504055548C23D508E11CF2E5E7C95DAE",
+            "t": "05B2D2238069C5A81E4CCCB0F9D1",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "FE58AA766E865519C9F463BD71E828E0",
+            "ephemeralData": "6732235791CDABA4F5768E84889F8CBB1A81E2DE7EEB8364ACE65ACF"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "81DEF3FCA57C5EF45CF62251E6CFC408"
+          },
+          "dkm": "1F32D752394CB70BD0091196F3AC929DC6D5D27662627E4F9D378E866E379179EBEF384C760ADD3D8DD6511FDE4CB3D3A28862166B3A96487D11C9CAE2277B28399E3AB316186C12EE48F1A96A3547AC384D6F04DCACFA0564AA3BF434738FC5C820E8E4F8BEC7755DA7FDDF397836140A22932B247A9071E92D463BE962297FB1CABBBF1337878433DA9647AB1E09607063CB17021C3029D192EF6BBFA6139C6EE5D869CC750D468A4125943BA854B2D2A995E18CFEB3433DF2B65ACA16BAB5DFEFE5745EAC67D64BF7BFB87A1CAA9ED8883BA1B97A26AF8F34067465260FECD8DE295E758EF2F6E1E267D00965E708A3C6F79082D80F5894A1A82D514431"
+        },
+        {
+          "tcId": 1054,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "D042871413EBB3ECF65ADB03712AC5FC9235DC5577E3F502B06A83271AE96ADE7A63D73BB4D5A37274DF39143077E07A0460E6913204F1A77D3BEAB75E27CB30",
+            "z": "732EF2100277F2AC75B7426E961E67561F2DC776F6DC46FD2654898E",
+            "t": "34E9B6950E88CCE913B37B9B5797",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "51129B23CCCFD2A4559584A03BAD3BFA"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "8C01AD600E527E436BB22C1F5E69170A"
+          },
+          "dkm": "5E1253351EDB89F0F1BBC1008CDA4D66C8D4B4BDED70A69CF654243923460830B7C38B6D033FDB0B08370493C6B913A34E28FF482498AE93B3F3EF5CA2C72217932998EC0BCE746F5CBE1C4F70B3303C43665396C0BE6C3A8732B9C6805A80BE6E390C01578934B851E80CC6317193B63FEADC2FF638BAEB917467F8DF07B268E00AB661D16613BFC54F94ED356D2E22DCC39BAB206037931E59658CAA5F6F8B147019C04E421775D3A98C70A605F2B316930F075D73A619723462787E6815D8C59629DD21D4AC15A5E3F67204C3656A0E8F361E112237882F6DC2D6F372BFCE931AC8E2CF33FCCFE32F3BE4DA0C36B24274E42DAB59002AE4420C6DDC683C"
+        }
+      ]
+    },
+    {
+      "tgId": 204,
+      "testType": "VAL",
+      "zLength": 304,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 296,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 512,
+        "saltMethod": "default",
+        "hmacAlg": "SHA2-224"
+      },
+      "tests": [
+        {
+          "tcId": 1016,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "CB3ED94A2B6A2A84D66DF21CFFE1F124862EB388BF7106A43C4A649229C7002DF2E34F9B55AD",
+            "t": "B2B949A6C7CBF21FFA67A5F0923AD6E46EA9312746CD2257AD460DBD5D131E054FE200CE75",
+            "hmacAlg": "SHA2-224",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "549D11E249188CE0D434EC5068C4BCBA"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "581AD92FF7A1EBD59AF5BAA516A759A2"
+              }
+            ]
+          },
+          "dkms": [
+            "03C16DE9743178AD732F13DA123CBBDA1357C6E412FC37D728280500FFD2EBF182366E8FD17EA1C74BCCF3448FE41C0721AA8AFD22467CF2E47A357569652D9A10D269EB0DBEBE13429519EBAD80B0F8328153083DD251B7EF70D135CC225766144E62816405F1D3A2CC962ECA528945E79F45B0275347E939D952349C8B2F624A617B50C79DA9C407FDED211FEE9F2957D3FDC630F7E964AF506AA516058F1A509938268971CDAEFAA1B1E30D8282F7A0387C7FAF99D692369892EDC3899BC258E4B6571CB20D1E47C55BCFBA395B2DA0CEDB7D2D29CFB2F0ED063F7468FF7A530B0B01F6D647A381EEC85C924F285CDA40945DE927DA3A92DA9A5561E4CB",
+            "6DE0AD92CE4DEC5CD27EDDF529E4007FC9D715DB25FCF7C3C2B510094C158EC513BB4B1232C1EE947572759C36795E28DD6FD5F63C588DF6CB598207CDD3685D70ACD493AB291C046507BF90EFD26389542248AA57E4BEE0971C799A6AD3E0CA8367DD708611DEC26C9B44C28370282DDFE14FC4362C8B01B2144706B5AD0C6520B9616C63778807EA635C4775292ABE891C459D572BFDAF9899B6A75EC138E31AEAAF60F71A984D4C590FF7068995D25F6B11A57D0C86A1CB60C8AFB189149ED929976987C10CC08623F6D73E5D15FE26143DA76B6F496A12BFD7FD9F8D251D0E963293A5FB7483205FE9660A9D7C79800846767B58C74736E8067CB4AA34"
+          ]
+        },
+        {
+          "tcId": 1017,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "B2C81D805972488CFC398FFE017F05D2977714485A780ED4E723FB5925A87F39354C17AF44FA",
+            "t": "99D012C545B767C9891198AB45AA374A97A972621F311801B4903155E2CB30F57C157B7748",
+            "hmacAlg": "SHA2-224",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "45286B624613DA9E342367597065DC11"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "5B476C9F5C6824D7660835C6F58C6C61"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "13D8693FCA94AA7A00436A58A34D781F"
+              }
+            ]
+          },
+          "dkms": [
+            "28BE4169075242431BD9C0FBDC005E52E603DEB782B50B832B9F371FD627D67F8C58A94B8AB6AE88171856B4764E1E8C5A28C527B3F9EDF0E49391258812D3DFE03C8D349B64F7E0D1FF1D48C4D76FAEB0CB44B2B2B4F7F550042D422BFA1DA02293A09022AF41AEB2E5D75401BC54B3CE2346E234EBCE2644E4AEFB3EEC04123AE5FA406C4A944B8ECDD65E03088F3756B6250E175A259EDA3EEBA9A3018612C32AF24CBDF13EE6E608444453A5985E37D99F5019958712C598138F041290666C3D22913693ADEF6E7910D7FED56981BE0AAAFC0E3F9DD379442FE196485A60423A9D7F1C4AEE84DC66B8531580E52A0233E641A708A1BF326CB446B61910",
+            "02326EC36DD3800C1F441CDE4498B58B4DC991429CF14C6744DCB94963FE974635EDFE197E34DEDFC823BE33048CD09B12B947F033F8FE5A3BC0BA0A08D1C64F9E58A96EB977B4D64A6A0E3C9A434B8FE4501A3C3C0934378227A83A736F91E9724E83AB6E1D35A9627FA8F6F389D4BFBAF4B4DEE5B96B0F5EA662D708510309B96FAC1A764827A9A8B7F2B86282A0A941AFA6B27D5EAE5614F79723C58F3DB256A97B995BBA63BAF8E6BF14DF928550A85555C2FEB9D7D129088E0553A21E9CCA10F5DE72D63C9B7F0FE85D72BB588FB2185594197D609BD8E1ACBBAF314B2AC7919445FD20B5144AF8AFF8FD72B2A4F64DD863E8F2BEDF3BABFA23DECF33",
+            "AD2161E3FB73061681FC2EC6985ACA952069E9BFEC625C2118FB664BF167285F4539A6545AFE76F74B8065F1035A5209D93E5EFA8910779AFE9BB9E2C432BC5D845AC871907AFFAD013B6E46EB9C70A6DB6E56F9650CCE618C2B8319B303E72948DA2F2EBC7C57B91B3F8C1D37DB50B2AA04EFE1266D286831CEC7F789EE4A2899F80CC70D9CAA43A807565EA3124D3A25006DA46E738FC8BFDEE43C41DAC281ED24D108123E8C2C88E56FDA7CEE43AC33F7D4C4B5DD97DAF566DBBA61175A38A64BBFAD396B6C7F27089DB27A34A7C66702DD8E248509D10A3AE7B7FA134493F0DB88C192F974A10436C4D5041F10CBB3EA51B629E528135CE2FF30189C0C"
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 233,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 512,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-256"
+      },
+      "zLength": 384,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 736,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1162,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "DC02CE3921018E472C0CF6E09D2826A737EFA510BB5CFE5E0D37FBA9165CF48C2B3BFCAA1730B9C9C58B79CC7F79751B486A1BEC4BFF6DD9ADE56ADACB54D3A6",
+            "z": "770F3DD5756008875277F7E53B897FFB90D316FA1ACE2FE8954A9DD48370F9CA24B4D01DCE206B3D209F54BFF7BFD431",
+            "t": "3980DF26AE3F79F803E9F95299EA83C75126575C05680744306F646AB5563C8340BE849D6030716A46DC39E202CBE8E7BBB1F5777B3293BE1D405620AABFD53DCBFB1D81D23F78479ED28F98272584868F0F2A8A93087F5D4057DCD9",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "13E9D7D1DBBE9B788250FB9E3AF8F2D4"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "87640AC025F1BC53538AEE25991999DE"
+          },
+          "dkm": "CC894D3FFF438AF272FEA535EB46272599089849C2084E535BC9F8D2498FB0C4F6FF1374227569356808DDFB0F276708FC05E26370ABA6F9D4DDE8A5933E0393ABDF7771ED8EDD13D3A0C31D2B084F2AB044089B1C56610DD22751D1543E4DD93FBBE4F9ECE0039AEDBBA8F363486BA220FB7A9D80EAC8F5C5402988A99C657BEB60C048B0FFE7D4037D698A1AFCA5499CB09FDE4AD8F9E56D48E8A0756DCFAB1F5B4EAED8B331772135AA5831DB2CF5380B8D72903A54B98776C3A79B6B7E13BB1CDB8C5FDC571BF03ADDCCB9274E31448ECA8161F14F2BA8CD93E8EDF95934FB2B2774E17BB1452D0C97E0BF23793B80A092310E0FE7460424C125E3F033"
+        },
+        {
+          "tcId": 1163,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "D575DC7F14AAA1F1082174E0465F28E35173A98118B0FFEC732629FB7968513F4992F4DDC473B37F1A01FED9B909F174E472C557E0103BCA52A0F3C729BCF307",
+            "z": "B2EF3387F2B7725A91F4B3CFC8058FE2E9989AB4069815531D6DC0709B5AAD271306826C7BC59C732410DAFB25275843",
+            "t": "79E4A7B11385E98B2AFBF078AA927E60FA296223988845D25AC0B2756F79DF696874D6459034129AABEFDE0250500EE1C5DE82B237B86B502A38E6261F957A09FE41C8B873443E7DDC99DC03D86F0A41E6D10AEA82DDAA302D4A8ACE",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "73409D43246F899CA7821F8BDE82116A",
+            "ephemeralData": "889FAA0E58135B018A77763476C5EB7DFCDACE1657F39D95175FD9F801969F427F1B00FCFD73C777828086F3C46DAD2A"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "A86B2893562E564D507871A9FD00A554",
+            "ephemeralData": "4E468BDA719DD5355BAF4D8F2A976B6BEFD8F72148DE2874730C52DCCE70036BFDEB0807C59DFF0B28CB4AA43A107F77"
+          },
+          "dkm": "9AAE29DD5A426A1CA4B1214EDCD225001D87346CD76B201B6EAA86323764E390C1205AC85E0947F3FCC847CBD0A2740F542AB33923182AC493CAD95DA67D6F3B6764BB261DE86462E661F6C3BABACE98E35F37110FACE7E6ED99FC812580D9AE804A29D7D7D2BAEDC97FD61FDB39D8F7AD461D8C8A2CD1C12FC9BE6AD2C6FA4CAB5C1A86D4BE2F43D438060E903FCA511FEA3B28ABF1F94D29A02D90A6F6BC24348138C539912A9D2905A60A1CA63351582A43CCEBA242890FD252C7710870231CF2FFD8E36896F7440F73251DDF77AF8A37051118089F2C8877E8FDB76F758EC689643035195F23292A7C67B6262BE3F7E260B40FB0B26F123A5CE0CB640F"
+        }
+      ]
+    },
+    {
+      "tgId": 230,
+      "testType": "VAL",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 512,
+        "saltMethod": "default",
+        "hmacAlg": "SHA2-256"
+      },
+      "tests": [
+        {
+          "tcId": 1146,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "70F564099CA556BC0AEE4762BE593F2AA0D202995021F9F569DE1BAE",
+            "t": "A2174FC977BE798448A270C8F7EA",
+            "hmacAlg": "SHA2-256",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "975704FC92925E8F41A4302C62D43883"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "E75500E01062383EEEC2D3BCD6813D9E"
+              }
+            ]
+          },
+          "dkms": [
+            "BF0630873FF39D5D17BFB32CAEA729FF5AEE13DA89E1003321955EE82E4658E20FC8662F6260188205EBC9A00A8D8B64CFAD51C2F1044CA9B769954A2C2DA6AD9E8B3C9DBA0D1848ABDFFF4EACFDB09786F04F6EDB2EF22F41DFFBA562626AE1EEDF16166676BC3214946D005BAC359EB63AAE6FB8728E200EE1E54E9F1D1EE712A5AE389FBC65BDD7242E520BB9E1F3E47D1A93FBF37AD289808434911E25EE2E77D6AD72AEFFB855C15BD261D7CCEA2EF0AB1C43986D80A46696B5D9487210F2B8644EF39DC88445E6BFA7F88AB586977EF66DCD294DDFD360A654E6FBC56549804914A19D762EF0F6CA01F192B80398C57DD1FB7F8FBA6F087D87DB7639",
+            "260B121C94F6186952F1F4BC51837B8BB6B8815E8C0652FC9330ACBC9947C895779617FFC748E5D7678011684940A76BE597CAC48A098B9F37FA18FD58ADDD3775A416677D32010C2B789A68304225EA3FBD3D2941A699BEDDDE9674D58A8CF2F54CD3D590ABA22B0B1159975B091B4BB2669308D5141E383F0E506B03838CAEA30D0172A31F52DCC2135612F83482A009B8DB6D17E7B2501677B383ABEF9318A3048B8C22448FF2A019A8263096E560E2A3F20D40F6F3B9CF06D956FCE183DCB685CB063D675CB25510F95DB5DA0D7400EDE6DBADFA0CD056ACEC986419891C4665D8FEDF540BAB9187659192EFCEA01E4C5E5C2A3772D6DB822E404B1071"
+          ]
+        },
+        {
+          "tcId": 1149,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "AD23A0465869BFA6A91A41101ACE35C70761F380703C628999BCB532",
+            "t": "C334F9FF99B6BE37BE8277D678FC",
+            "hmacAlg": "SHA2-256",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "BBD4AEC1A45C664236AD2D803414EE71"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "A734DA1A75CA448D439FEDA6112C3413"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "893372746A269EB038B4A37F722428E8"
+              }
+            ]
+          },
+          "dkms": [
+            "0C7E743F46DC716845BF1B5FF6CE0E57B3E317FA13C5C39CA3CA254648830035B1B8F2B6102B2955987A069BDC277E0CECA1AFA2A55F673D33B5636F63E31323CAA8FCA1382ACF320A6E03BA96E09BCE202AB630211F7604AF012AD83860B4D1A2B53E1E10E37980888AFF93DAC5AE47A3EA8CA80927E0BD54F612735F91B2C258ABC4E68886F9FA9F9062CAA071EFBA7B947DDFCCC05B879B85736A6EF9EF6C7F0D99F1795654E825AEF20F5DAA310B77FF2070214AF4A84595A51578BB81562FA3E80891BEBD9A0D35B5AF71EB3A35332395BB390E06F040DCA9C4923ACF32719937B3B7A933BB5EF9FBE1A3743F10B21B981317EC32C6C41D1271B6AB2D",
+            "4641B2E01C89CE7E65B0F1D9923D95717E1A2F6C97620DC83D371A198B68F81405E1EB7B2761CB36863EDE537ACDDBE59A663732A9ABB6F25FA50721A61F5097A2C02CFDD13A9B966A7C4129B5673DF05006ECD481344C91FB0B127B46A5354EC84A1F6BB16812E9B7187E0BCFE223AA17418EC91FD029ECE55B73E557C4708CF2C7A5A723899765B89D87E3E9277DF47C7EDD0CC235CBC90AA5A7524B60A0801947870031AB9BF6CAEAF14D2F06B0FCEDD90EF57160DDE022A10E72D387EF84DA1A149125E643BA842052BC75B16ED4F8B26D01856657DA339AD2C140882FCCF11C029E90D0101C7A9FDED7E230E008FF6D37159C2A610C947501AC6D105B",
+            "5D2881534EB151265B9A6400B3235B13136C7676BD540D129F81B9DE9A5BEC85A50F93F4A3285FB17F2671437418BEB9B614399498D41E7CABA2BF9F1FEAC7F59D5611E24B9C9A12AD08264830565C065A32C38D66B7D96E1D74A5A7B8D7EBCC6C99433C229F12DB34656D648ACF084F2A44DEE3666863E2F80E8931CBA7E889E63FD87A1D25A1AB837B6A4D207BE81C8A6793A7812E19B2E704FC837EFF986B304A13229DB8CDC3A9248D0ABE6916250088FDA969EFEFE89BFBB73AC182E9A7CAD98F944E3F1F63E1BFBB6DD94BC5DE43F17836B246F8B1F14FA632C9A23135B042DC184F86062BB105CCB3938F4187281C8A99483B2288CC534043026DC2"
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 253,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-384"
+      },
+      "zLength": 488,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1262,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "889525E75843B3027F1ED8798DF7308E93768178E37A3C63F09BDE58F83FED3684D2774C0EAF87C06817A868141F0F77AD9B984A61CAC400E13496DF031B192787EC999D6EDD292BC1E342A77B1E97867AE274116774221D6FE62A37DA48A3ABBE2387ABA68A5922ACFFBE84E833E60B6B7127A7C6D84B0E973F27C700D62A7F",
+            "z": "AC988ECC3BAC087AA5CA4704C3CE50F2274A195EDBEB3A195631F2F1A63D08439BA5F6C0CE5E0A44801B801C103EF0332E2CB02F749854A2585D2B46F1",
+            "t": "3F95E2F7E8BE413C85722630FDAF",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "F645E92C983DFB96E2276FDC36C02B22",
+            "ephemeralData": "B3F95FBA77D8F37AC304F28854AB7ADD9A5A70829D42C21356406D5EC8FC5258DAE93566CD8429B1957B81E53A0FE84F1C048D146CB423E8602C3EA18A"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "4113DE3F2326B9A8E2BE3C90C114DA3A"
+          },
+          "dkm": "C7FCBC19DAF0A3767D42660D6627CE8D32FD648282815EC6C127E3681501877AAA7FA6FA489C38A89F88E6E61C7D7DB4D5F265C24BBE5400E960B82E03EFD1A8D1702E9162971438BCEE9A2B5AAD2EEB42EF72FB06AE9E8CDBD731B04460E03EE8935F08F9484A96A87BC1C4BD50D352A4E073D313444B7061200DDCC00645FD3B83702CEB6AC0AFC8D171B9DEC2F672A94E8C27C8B0D6DCB30C98C03F27EE48A0FC9A07FF6DFFC7593A9E495CA31D416C0DBBBE08E4A0028A5BF5BA59672E99A47CBDD8B480D69752138AA5681F38362FDBA026CEDEE72F03ED63AD0402A69C7327472E82579EE18497DE88CDE88BFB8A201C8445DECB38EE524175DAE9E5"
+        },
+        {
+          "tcId": 1264,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "36B2AAA90597BDD742FCC944280F01A9D529C3C1F72A428233CAE9507FC052C36618E250596DC47321BF988A067E7C3D80554777C085D518020316C90ADE97DA87D0C3A54D82FE1CA08347CD4244864A94F42F169AD99429BD2FD3588964F6698DDACF8DC81032B06CE15054AE9347D55BA02D014724B4565D8BB57F336BFEF0",
+            "z": "2CB5F59DC1CA2E51EADE6DAA28BAAD15294057CA29C450ECF1008ED97E3FECB259A5DDE616900EB5E0364B04F74077291A5BB04709A546099C0B2ECF7F",
+            "t": "0D86B40B4F779B40DC705B564BA0",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "A56C902CDE775A693698AAA1B4287818",
+            "ephemeralData": "F71FCF0EE80675D0174445C2AE876A961650A619F1EF5F47380262251721EA8BCC4A929865965E2D4ED4544BE71CC9D3FEA08159FB9A3789B835A44634"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "8735E365EB9FE4C771D988606F6FCEEC"
+          },
+          "dkm": "74B2D7739A8351C2629C3F9221CCAB14A78F46D53118DA318BBCE9683155C540DD824310EAF86EF30A6AD43241E8DFA78C7A2D93A4414F9BE56CA8F568AD0E6C75DADE29500CA039F8B5D0FAB46593A6932ABB73EBF9FB954147DEEDD587C04E3BA80F55E9A5217672BE1C14B6EE96CFCA3EE6CD24511C33B464E239211886EDC9C470378FAC11A53919E2C4B3D00780F4C2CE183CEAA32F9B2DA61CCA2B3944D9746ADAAFE4054CAE5A253922817F9E551D0F64F48C99E45E4EB03F17DB37C8B4E0EEB965664DE1E6E8A89B2F995BC56214890006320915D279FE7C35E4EDE32E23DEFCEB952C86ADF954B1F142CFCE564D869DCDB2004C3E090FB7DC00B3"
+        }
+      ]
+    },
+    {
+      "tgId": 246,
+      "testType": "VAL",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 480,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "hmacAlg": "SHA2-384"
+      },
+      "tests": [
+        {
+          "tcId": 1227,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "7605CEE6EF15B542E4F2F3C80C15C7ED4D40F630E9C207753F5BAABB",
+            "t": "C49A9D82031AB20F21F1FDF739316911F3216E8CE7893422C3054B02A6596B950587FF7235EAE05C52BEC4FE17BE08B388E2D5EBA73A05C30CD36DE4",
+            "hmacAlg": "SHA2-384",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "36768ADC72449102AF15CB79683AC235"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "7723E4D8DD1F87245B0911B4B2A29BAE"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "FE6341798ED61F857D1399AC9D7D7970"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "1ED637ABF243DFB82309BE6561ECF3DE"
+              }
+            ]
+          },
+          "dkms": [
+            "AB0440109888CA47277C009C8A5214CFCBAD293C703E2C503F0E1A2457D35EC8ED9F12738223554F335E54125199F60E695D457C6892372E068E7C136D9F78B3F5A36D9B78CD732F3431740CA08A6539CFADF35408D32FD28E2E78429A0F90787AF1A7233D66BB49E13D768FC1E368460ED56776AD1C677ABE83DEB7B69C1EC22A7A3A71F16B6C275117471E53D855D9617D7F96EBC39D002E27AD314A1611DC64DC7872C61A8EAAF16C902EEBF30039F05A6EC0D6528E8F3222F447A77E72744ABEDC1107AE143EBB3CF798993706928B512795DB88139F93778AEE450C668515B2F5FEBA6EB067DDDA44492CA09ADE8921B8CDEFE6FF53F98981460CFECC",
+            "A50A503F856F0727C44376EBDEAAB5DCE711C866D1432193DA7504095C22170BE9111E2C1C15E1C9FB99961ECEB37B983B802AC0931789A5641AC2AAEAB0EF66A516A0B524CBBA3789CC565E5E963E2114A2A29089EFC96DAD9C430FDAE9ACE6CE403D0706502F216CCA3917747BF6AB30C197417A7CF750D7664ACFB488219BFE37095E799D3F91538B2DC8924A0BA43C53D9E5AF507A9803A5349556E625CAAFA92332B02423D6B0D72BFD1489C4A5E465BB5AD89B9F20AD8C0A30966C0622FCE855E074A5BBEE0045B062B9A55CCF8FD2DC9307FD2DA1D54E7C80A940284E72A4144C2B74DF1902F65415E956512989FA7D87202657A63266D6E324804D",
+            "E4F10E4DD783E4E8A955A260D74E79319B531B313B3DABB905CCAE0CB44CC368307C99EBECF5DE73B78F1E42A569FD5172C7FA1A0028515867C38617D14F9821B12F1EF9C7AA7C645FB6B1F27AC18ADF7C6CEB767CE82E4827DC1F4C6A20EC931E1473A1B32AEBD4A4108F59CCE2CCA18643C00B5D7BD8FADCCE76C584703E3990BE090A0A860D628F724B5F4C4CF23E9583CACA872D41BB653FF9D27B1C11AAF490E63CFE118CF3926092BA7617FF7EADC45327D1ABBC33A1BB75277D9B1CF4279CD7783917E9B71F63D1406D49719C46AF2ED4FB0A64510784136187B1F9BA2998B512312B3F1FC910957970D0E0F4D87D1BF221A0881CEAB34E4F4770CB",
+            "DD558B00C91DF4398B0CBE558A994A2B5DB93EC3823FE9C822F2B66D4AFCAE17E14EE4196E93434C99E6EC08007FC6F6D8CEA44EFBCB77EE9F78CD608A5AE538544356A679C4A8FFEFD56104ADDD2FA40493ABA05B994746F8848AA440E99691C261D4F025691C2D9E875BFF89EF3BEBA28DE3FF3608DFBAFD2B788A0295F5F5927D0EE681775E5E580AA386AD4F5F813650A4DA30D3F69FAD894C5222059343670BE6134D3BBD19F85C0B9609DF25C6F6CD4CB74A4A80F3EA565E3E5F4918163E84C7E22953D866BA806787DA28C0D04A6D947BD7E9FFAB299E35805DA2DA4E131A429CC837A7538251CA39AA885F32D6DAF3FEDB44D6D522117455338094"
+          ]
+        },
+        {
+          "tcId": 1228,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "866957188F256841D9BDF77645BD16C3F844D2B7F9AFD2AFEB05F16C",
+            "t": "F7C571BD5DADD57C0BE1DDA4EB72288E2C073A66338749289847296957D275CC04907935386153D893DB0DAD47C3556694684A3E83B08F70FBA91FB1",
+            "hmacAlg": "SHA2-384",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "3FE390EF250FAC89333325BC33ACAF43"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "183543751C61C3EED9F74A1C13F61E81"
+              }
+            ]
+          },
+          "dkms": [
+            "D4C3EEFBC6F12D8E780846C7B543A6F1E40DBD222B7ACAD4BE883552E85AA0B32E38ECFD6655E16DDAF5F2D477EF90D4D2394A0F4198495D29F56D8EF7AE922A41FAB6C481F2FEBA69CE8BB5D91D1F253F783089027B98029C2EF404C03776FC82EFE4A42D5B15DB947CF4E8CA6CA9807819EFAC76C9EE9F419C34EF8357023DA516CDE8BEF0758A3149F233C7B01A5392E8271E7DA8D7B2A0EB83225A4FB60376858130A933FFD22C4453B02DC2F384DCDE7644A3A38FB7BEFFCF3A0E5950AD70403B9DF525A2B9749FD6391EA543D72DBC864BA24401972CBF31C1F5A23FDBAF25954044E7629D85AE7EEDF29D214E9AD617E346EC91ECD2639AC152A7F3",
+            "D1B84B917B909D59F7A87B1B5EC96C7B3BEAF77A727EC15F341A49BCEBA0B437A7F359FC30A7D79143046110FBB66816917B4423BCCCEEBD558D32003E008B108397B30184318002F6BCC834480590D8B8125CA67EE1999D8ECD8A6759605AB2AC85D7D4CEC77E6780AAB0E3E1F1FBD87D073FBCEF4A5882554579AD65A548E854C79AC64024DCB51C2CF305A255AEFA222A09A9D66725390126974BEF7D7B36D0F5679EC754A893C150A66F6097C12839A0DFAE023D9EBF05AABA8BE6DBECCBE3D8D5D1E4C3E16A3CA787AA3BD955DD831488EDC02E984931AF6E274C090C8ADBB2E01DF63FD700C3011B0E0A880B7F8B26ECC822B6BF8F1CF32C0AEC8C22"
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 273,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1364,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "BF649D1515DEA212CA7390CB90444476506CDC6E5B9CD512FBCA3B631D75741849EF88152681B97EFD20299DE7884C95D785B556FF74CD4879C396CE5C9F33F3107754DCDA1CFC05C2DCE329E54FD591999802506885909DCC633123867C5AE04A0EECBD1AE52EDAD61EDB90129AABABE71D4AB7807D02FD356EC208F6D3249E",
+            "z": "C10AAB01887D5E44D0AF304CA18FC48DC7D58D815A746840E1E72BDE",
+            "t": "EAD00E108AF5427DDC7174E6B55C",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "5EAE7F7B93EDE4C83D134D3DACBA3D0F"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "00A120C1AC4C47B05560A6CBFDB35D94"
+          },
+          "dkm": "0FC59EAE726A52E4514D408C07115D83A47033378FA5096610175563933C06C4190243A0817FFC2CB875E8C7486DCE4CB162DE37AA985604513373211611B3D4A18D4083FE24D214C10BF0C719052132DF41DCB032DE9912FBE50763C720BB34AAC36A37E654380F04C19013E76B77DC09948CE5F0AAF1E4C0EFC5465964C1F0E3C971B9CD9CEA0C624CDB5691D04B696D2D339DBE33177C75A24A0F424C89B2AF841BCF09CE0E95C59F4D74DAD3E12945579DE046D577F9207C2B796821376322C9BF77F640E4AABF692678B2FDBDEBA014B6EC1E603B26BBEF3A6C003874657F6E99F57E41E584783A3498CDBB2C893C468A132487D6A935B318131253A3"
+        },
+        {
+          "tcId": 1365,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "1BB9BAAA5C05598697197F55BBDE7461B44679E9492D27E730A7091D524C46FE944C7C3F330541F445D49656EC866F156D82DAB7A9BAF798F8EDB09DFA9F5A2D6F6CDB2AF4E1E48EFD23A440C620D5E04503BCAC7AB66B7077702118943E17E9155C76C166B4192A2F546D142B6E091A0545DC1189708AE62D42DF0D0C14E36A",
+            "z": "D8A5A615EC0F8BDF38CE38F98F7D330BE13AFCFDAB9862C2AD15610E",
+            "t": "E9F765D0A5EDC59950AE347350AA",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "2BE7197EEDE859618BFDFA2EEB7A00F2",
+            "ephemeralData": "442CE878C5D18641043E9ECBA7A02B24AB99EC56BFD7D07E098D64D9"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "0ED82BA22F74C896CC4C92A4DB859380",
+            "ephemeralData": "2A0311D4DE9207BD67C23F93A49590C793530226A87AB246482E3DDF"
+          },
+          "dkm": "0CA10322F7D9C09A6FE55D4D44C5076DAE38693B25305F7126B0FD56D440383435906C77DF5A942D6BFF9EAC26996AB04B7C365CBAE304DC169CC5FAADC821BB526E76B59FAF9DB1F62357DD735C9255920058DE17B8BAD955ED2F80DC1D35C393B2F9EDBECE93B99A65AAA475E2CF793684C4107440ACAC30504F537400C52972D8F069C1136FB2D7C01966949D5F5C14B6A95248B2A1EC3F5C8066F8A647DC36BC5C336573EEB418A9CC6E4D867212CBC2E270A0A54E4061907BED08FE8161DD247142419DC90B41FACC0B56D783A28B3466643BE40663DB857530FD9351FD3A7DD5BFA639E1C495253D420587DA0A71D9011E1C110AC4B8701D9C8C1134"
+        }
+      ]
+    },
+    {
+      "tgId": 270,
+      "testType": "VAL",
+      "zLength": 920,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "hmacAlg": "SHA2-512"
+      },
+      "tests": [
+        {
+          "tcId": 1348,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "588A46ECBF1F0F6739D67AC7FDA7E8A17FCA502E69199140CC0065FFACD602CA2C9085F720B8DA5106232CE82555EBD2189FC803E51AD6DE8266A59971158A66BFA01DE87A004148CD35493FF713A7719AD615373DC16B4978FFF76101A8874F6224FBCCC786A92DD605C550644FDE7AC8A641",
+            "t": "B91356E589EA6C18F2F2011AEE45",
+            "hmacAlg": "SHA2-512",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "503B0DFDF1FA893CDF6278A8FBCE4129"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "D58D6F18DCCF7B24C87CD82DE7232579"
+              }
+            ]
+          },
+          "dkms": [
+            "5BFE7EB9CCAB2CB753F7FB4A9D4495C2B38AD4ACEEA5A724A12ED6AB05654887BB9782C535B7186169FC6127709597C330B16F4568CD0CF707C3A6474BB33DC6B826A83C47E9C74E2D3E55A11BFE78EA2D9EFB1D656A5963EC2786516A01A6DA97F0C684B5410D186EB03AA4C781855987C2102A62E9273B209A8D3564C3093775F726AD2CCE51C7C7406087FC68C90111DA9C61207CFF781329729B399D89ABE8328C99FE9628D74F05E5D783F4653E160D7E29B57561D1B8C3B55611C8717494FCB6042D13F9B28D965C0C835E073DC05A6B4A625B54184FC4E4887B9A9E1DEEB422F8593518408EA31599D6A04454CD96B9CDF4BF8DE1CCAB21E2FD6ABC",
+            "6888E9A8CAF8D3A96CA8F559A87453E56EB4A220E644C47069BE8CDCCB983674848073744F844E65DC09C2C4168C4EB19EDBEB4114382C0949352D8B41467FB3CF74667FA1D0697BB453084E5B74226C3494560877EA85F8043AB50129922D71A4D24450433E3016F2A2A0D0763DDFD50DA247067DBD85BA8EBA28C7D132C0895BE391C0D290D0A3E6E4C01592F94F52223DF315CDBA7D32000843E8D35EAB749312122EE8E29B4B1CA75408BB7BCFFD90E6EB321FA3F1C83034365571E7D26A8114947574EEDD7F16D6C30D667152B19FCD0AF502F0A93F8DAB7ED2CF2FBF3B854E46E03A8FF4206C441876E1AF01969D17647BD07DCCC797FDB9F759D3EB"
+          ]
+        },
+        {
+          "tcId": 1350,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "47F491083FF7C112402784D43DB92F973AFAAFCE5679F29142976881C164B17C831C6F807433C6DD932FD9C95CFC30F094D068C7C5307AB774053C05D555411AF0E0D06EAAC468A3C274FFD03066977E9D3ED6027EA15D538B1944DCD6895193FF0930F47BCE2E6BD2E769228405D0B8E2138E",
+            "t": "D860D6CABA9987120F041648AD5D",
+            "hmacAlg": "SHA2-512",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "582249DED75369CFDEC8C464852C81DD"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "0C90DA1B704479B3EDE377D1D1AE1EA4"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "85E9B4E1BC092E5E695B2F9F69846EF1"
+              }
+            ]
+          },
+          "dkms": [
+            "308E9BB36E7AD618B9BF3043EFC54482AD58F6FE2EFE0743487D319DDA504BF84FEFB5A6D71E036B27328F72CBC2B4CE21C2CB6B2D4F7F98AD96DFB588C0392A24AA16C0C4E0519127BF8F19EF24DC877431D2B8B070166F74EFCF46AE84C01305C8EA7BC992818901868D1239E8EF63D454289AB7CEDBDA39C664DC0ACDC95DF395F4A3373E6346BCD6023CB6473D93B4AA6FF34D00DF8E6C31766A441205FE4EA4CD6D1B0565F37EC66D45ADBD04D3CE9522D8215EEB20E3879F8797FE1FF3A27E66C3B375D16F506763D25954BC48070B8662A8DB677CF91FDAF98762890EE0C892B104FC9498A33AC6917FABB785363DEDA72D08741BE5859E03860125",
+            "855C78D221A27F4AF07C291D7D01CAB3612516B39ED8BEBCC8BAF33BF71DF7F79434AD5DC707B8936600273424A3630E419A2F4F6F5CAC1929BAF1BA965453E0ACF3D22E9CB256C8D33012FEFC0F11F446C56552C3DEAC6F2F8AF421AB7A54B2126EF782CE9410A300E98FD9F6678F4588F1AAC3DB5E0A34AE4A7E00A2963355A41EC87B349C451121BCDECDF8DE56A9CC8A75A27D6D6BF5C58CED0C72F26624EE226184784084A044A1F4E72D3AD96FB73577533488B20ABBDD6B692F0AF06BAEDAAEBCC0EA01E647410E122C49394EB5E969E4629E0913D5211440E59DFB853F74A9E01CDD88AED97914BEC04D47350344B13864E02809E868ACC41A228D",
+            "6BDB8595778B0CABB67A3E24430D5718C5E8BFA2766E63DD96E6F2F57939E02EB8E82F1215E6D2EA437F7D8926FD36EC616FE4C1E8F028FD839AA7723F1CAE32AAA246C882408BE22DBD2054E45A0C07217FF1150D2E3BC42ACA49531BE523AAD48929D70E6E8714B7BF4EF80B866DA732727E04E6A467B4125101470641630749382FD61148D13BDC582EA9EA3BDA39B9BF6CD230E9E41555F62A679616056C8B34C49C18C6D73584133359027990163B62D9488D7DBB0D74D7673CB5558F130D3B45E10DAEAAD8DC311958FA9F551EF7BFC966495D3DD1D714D0649AA6C4A9E1C7FEC08E902218B5D07E6DFCED3D951ACBE71C9299C0C7534069FF38FC8F"
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 299,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512/224"
+      },
+      "zLength": 504,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 344,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1493,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "274BAB3CDD1C81E1EBDD18C02E9451EDDCACDE1169F40FBFE8A969E2051D3A4E105224DD26F49634A5B2327C5BC2820F0B1E7FAFDD6A7A4B29D130745126931D597482B1A35C0B5C5CBB7CE3403991191EBA09993B94C29203C73A3150F3F0219672B6ECDBA0C914B7BA44A0FD7E13630381684147299010605E526D70C316A0",
+            "z": "7C8185BFB2B5D826F14AC91BC6ED903CE117C9383BE0EC36029FD3FF6DB13E0A709AA941E2B2FD6A341AFD2E513A96647C890AFABAFE0A25C36872B0200C41",
+            "t": "CF5C131F885B18AACC646BB043EC1D2646BFF44055D4BCB1A6D1E5A1FBDE1D411A37F7917D1C58BCB08E6F",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "A5E4A736D45267A92BA0A136F45A0D88"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "C464FC4827C1B0860E028450940E30CB",
+            "ephemeralData": "EF781A555C510CC6EB1284374606AF9F754FF30CAEA1B725C5F7FB4EA89E0FEE6B6003DEF0B0E5588838ABB2DFC40221111111BF0E78A2F3570B0542A995FE"
+          },
+          "dkm": "D582F51D52BDFF0F086DCDB8E656C49DF1EF5808331D25900499EA4B1C57D2DA35223FDC9E478C938674302CA5711CB4A45CB548510B020698D390F899B4D2B209DBF851EE391C0CEB05FD0AF807282FCF3E2AD00C729CAF346555420A8E8413A94C7BDB420A737DD89A33EF6CAB2B3467953DE8676C1AA15655300ED11BBCBBE7FF00829EAAECF80C6012B7FB3DF7FFA714B6D98D9D2E87F2F7AC2DFF40C35500B8B7D430A7B03C6455B335515E99CAA244AC7C8EA3C6520D17A2291E545043EFCC15400332FC9B7783F11AE492A23BFCFDD8D5607A7074B324B4A0FDFDF6371009143F6EB5DB62F3FABE55044EA565D0BEF5AF0D36426DE657A4837090F8"
+        },
+        {
+          "tcId": 1494,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "89BA6A2C9EE7B140DB451430AF53AA29A65816C41FEFC0A28DA45BF199A43747ECE53CBF744851A268C273C51E816E269F09B7037EBF01C579DF74F0891A024E0B32B11D7949325D5B958421B53A810194E50B9BF3437A9D03B608A7A5AC37ECE328FF9F82030BAAA4AA47F95D057B81861A9CC006E5770BD2342185F4D708A2",
+            "z": "556D174AD90417E5A0A51F8AA55B0D9D5740993BE489FCB8928CDFF1026606376005744058C9F132BC36E8144BA2F98BA4A383057BF4CACAAD7013CB37D31C",
+            "t": "39AE5AFD3A4255A81F338FA148B3DADA1DC66117D65F1933BB71B19980515F18920F6CACB2A01DFE4393C4",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "9D2BBC653C3A5CD8286A9694418D8D7A"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "6AD8BE376F44D7322B88F0C6B9D1D883"
+          },
+          "dkm": "021B06B7469449281313DDC855AF0E4E9E50B0ECC649E72FDFBE579FF98567B58760D0D169389FAF0BB3A3B968F9AA49AB7863B841E7AC6B95F56CD40D3F653928EA68B62C8B7D8B9D259449B4C818D2854B74C724C2F348C8F3E31D04B9F6644C9A0A8FC12F0648FB66EC6A6C7C521B91F21A2101338F6EA37FF1705845290B7ABE225658745E7022897AFA92B630A2DBA9E336F8B6E3D7DDD1A1BD33218E43BED2870997C02A257184F123344A3B3C1B1EBE789121947431FDEF1959F9011AC53D375865872AA1FE43C041850DDDC69CFA4B2B521CEA180108AAE5F80B2C6DE00539BF352C580167CA69FCBE068FA52F9923CBE8485B83FDE5182C2DCC5E"
+        }
+      ]
+    },
+    {
+      "tgId": 284,
+      "testType": "VAL",
+      "zLength": 1968,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 416,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "hmacAlg": "SHA2-512/224"
+      },
+      "tests": [
+        {
+          "tcId": 1416,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "BA737C4189C44800C09652C0A2018245DCA7288305E51A94B045FB5BEF5A7F6261A1E8F9758B24EC70AE3F695804ECB3049027D47481BAA36DF1CDADB1B9AE00FFAAC48FB587D6047C9D04C08987867DF2AD149E5B7F0C26309E804B90A08A756EC8F1DE82DE61192E825481A7EB42ED3D5D4E3B2E1DC8F188476E16A00486D11EACABCB75C3DB40E942BB2471956E9EB520501672A821199466A25E1F4A5BEAA6C517158AF70E8E74C0E450365D582BA68D61FCEF2D9736C235C383525001CE93F281C9C1142C171C3F4409DFE34F57EAF4AF2019EFDC278FD82AB60E2BCEB8C9C33486B4422055AD7BEBCB55260EECEBD1AE2009CB",
+            "t": "930C005B5766478E6BFB49D8A410521664EC2AA7186EBC3712EF9AE910A1FEE77630AE7CC4EDA85A4EC354A7B8A9A1CC55121F18",
+            "hmacAlg": "SHA2-512/224",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "91060B4DA14DDF373236FE0996876E35"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "6BED6158AA82B3A2B8F8E5F5F81CFD7E"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "D6C919B840AA62D5EE58C836FFF06BCB"
+              }
+            ]
+          },
+          "dkms": [
+            "B9FBC7373D0F90F12D24CD286748F0DF02BC9100B2AB4282111DD60F1E1583AAC258C23779A752380C8618E500EEE1213EEAEA8BFD1C26A78D05D5E4B013A91842FA2E098D0D47D396ADBC9D4ABF7972393AD430BE09EBE77DED118071B0F712CE24D4771CFB8A8A996E5C2CEC0442CD2D69B3966524CB7DC89D1E8918AD933AA18567A0B736127311EE1AC4F128A632AEB10DFCC1C588A6593009003C3FA3A257D6CE000408B5638A90E71009A82F55FBD6D02A0080AC750B6E5EC58ABE4B87C844F24E240A5FDF00913C580DB596E51011832AAFE5777B4A5C20EFEFE3BE3238FCB2E4BF6C8ECCC031D02EC945BF2B81FAB10D71EA4F1220E996C3A3B553",
+            "E090D3045B64B679BB3C657C9F8C0CA27D5885417F0962E63AA2E61CDD47E4D0CF6C42D1079ECE69BAB264D84A130038A221F54CD0A3447A84632DDA53C6D8E40E8C20E03B23E0806D28FD5B8AD29791BF5BDC3B000B6C180B693A90D4D1997E82316211B23E118C9BF22A69CE734B4128F1DB35AA6EBBA7FDA5EA751FC2CE5C152DDD0263829F04595484A634B4C16AC50F32832F8E7C9A3EA8CDEA9ABD733A62BAAE016870AD96D56815BC9FFF0D12A03369B1222E13C9AA1866FDE39DFF4801AE16844F835E51FBC0ED0EB96E3EFBAFCF87B4E819EDC8C0AFFE58A7E13D541D84E1BAAA3B685A369929CA018244834D423EA7941E713A51D2D88BB07EB1",
+            "B59C883B45BB3D8D2B39137209C1F053173F898B2D5D56B4F600E3E3742D0EA66743B0439516CD83A0A75F0FB1DCC8FC72DCB9DFE994610375C8F16BFB1719E2B1383F939AF2DA1621B30ED5F5B42928FFA3CE88E8AB39CDE6BB172049D196B1BE786611AA07C2B931538CCA07BF348F9A0571DE36123DCE695906A487BCFBF94E7D9218A6C11D09440EA4CE77EACD61697B3133D0BBAA0FFF8EE4425D7864EDD624E33B658CAE674FA717EF77BF734DEE34446D8C5055E6DEE3008C2F6DC6E64206E904EA673A1BFCC820908B17DBD4E119B9FAB86762DD745728EB70BC1330BA1C31ADB7E4CF337D9BFDC7359E3EEB6236790012CCE944143071D0D6532C"
+          ]
+        },
+        {
+          "tcId": 1417,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "A781531AED03738DD0F8F06F3231366DFB348B8ED35975A7C2435407EE605F0298231402165B5ED27FF8C4E3893C095212732E596D4505BB846A754BD5F28594DB79AB3C8448E0298EF9D4D915FA11378E2AFA74F53A7C435F984BF785ECCB53D1DADD9A74987D0CE72394EA896554D061FA37A146576FB91420D40155C84D22E45E3E6ACA7232C5CB40CC64F49164339AA1BFD20EAFB21044A80DA75E494DB388887BED98EF7220CD4651F867B36121C7324AA37CD6AB5F4CD6593C93000C1C39341856B22B65E4453BA8BA0FFEE69DE4A0A76A6586E8A0DF2E19FDD3B75C760060F74E5146C26F9CB02964768A8D65D42DF4EF760C",
+            "t": "B9C3BD836765890EF46C332BE92D3A20E1F0B2F453A85651946190671229F0E3CCA8602946F0256A6EE17AC5FD0A84CDFA6BADE2",
+            "hmacAlg": "SHA2-512/224",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "9545FD5B091C1F528D1394E0CF810631"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "CAD8901E76E3B66B0A7BA4B3FF6926FC"
+              }
+            ]
+          },
+          "dkms": [
+            "75DD9D1EE4A7D0C9B42DAE65FB51FF30D60BEEAF7C569377370D7BEF28EF586D0E32FA40D686A3AF64A7B478504246A81C9C218958E97EB74848CFC5EE5847F176A2AA15358BCB3BDF0B596C7C9E0C3BE82233165245A06F0E32D7A2C54218401AA73FFD633762F48CE02E36C1FB0B69BF02DBBA0DA93A8724F3734105ADC4FD3B1982EC3B0C555BEAA10C98ED25C0A48EC8BB4CB0D7E3A0EC6392BED88CE6B5FD0D61FFAFB0C55C7E4D8CCFE31D59201CD40FCEC35E05C50424DC3462A0F509F2C91D48D362905AA2BCD4FBFA70B2293B11BF781F13C93F258F58CC6C39E2716A4C535369411B4D793899DC240343FE6EA6A837A441878D14CFB824FED5CD",
+            "D39E951F7E10C4EE4DC9F23677A8B63831D97B2D01F8FD67EBE28ECE4DE4D4297D112C1930EEC3D53F647B5AB6CCF4ACC398433D36BBFD2ACC65A4EC2A5515E40AEA365B5FAECEB62BCA39AC54082B3075A4541D02FB38AEAFCA61455D1DF487C01034E8E3033BAF6C2A8E674D180F3F940BCACF88E36BDE7EC3CE495EB564E2DA3474201F0E6948C3BAED92FE6B3BA9991BE427B53D18931143DA915EC0AB9862A9D57576A25C17E37A5BB7F8971B6738072D9A4AA2100EABED0A6B2F30D7A23C1D5ABC93397AD113F2FC7F24AB38BC4D0BCE820D7FF3EE1442A5A07F9B249EDBF912E6C0BD13051080942681F81EE4B120EA083FF7BAE6F14943E846A152"
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 311,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA2-512/256"
+      },
+      "zLength": 816,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1551,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0AA23C6F4213D566024265C32B8807534A7E7A4489ECA4BA820CADA1C5C4DD57F766DBC22DE1EE35D243C5CB9BB1406C06FF0E67946F86E5656A503148A7A9C70D01746BF50D5259E50EB40FD20924D33DF6486F8CEB596BD2D0D0803BD443865297D5C0847E634F6E9B52EDDB58B635EA8C058C2EFB5FE2C2F9EA585DC1F438",
+            "z": "084A59B0B385281DBD6571D6CFCD5E791BA984835AE7FBBDF0BEBCA220884A8135B0C4E2D47EFB581C9CB939C78A7A0665E02BE364BF78CD2C2E2EAFDD44B9769F39614AD3C35A478CE842D2B528EB1F6D99E6DAFFEABB96FA98A52EC688415E6F6E61B3A9E7",
+            "t": "42D13E0A99BB4AC2C0A398E289C7",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "B8E90F801E75883CCBC90A47DF74E613",
+            "ephemeralData": "00EC0B32740F15725A0897441BFA4814A4B88903E4EBA7A12C0CB54339E249F6B48A5CFBBE8C59D6BE0FB8C7F79E7388A02D196899DD6F5DE8C9BECDE5D48212CF8FE38E83E842BE2023E15448906BEBD99B17BBF518859818DFE3004B7AF9A0630057628A4D"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "4CBB2BCD1F557266D25CF4371EA229E5"
+          },
+          "dkm": "3E066370E74628FBC92639BABD229BD57E41A1878BCF22A6C7EFC3AB09FC458370066FC7305B9095A05692F9BDDBFD584B0AE4B5C5EFD3FF92B131CFBEAFDB73365B5CC72604C13778DAD56E961F84F6BCEBCE886ED1478E9C64142FEBD6D3B791532EB03CF7577EDDF86FE02732B8754051EB5C7C426DCF0DB8EA70A718D5D9C6C4B4E7791F23EAE903F6F5C8A00744D36EC92ABFCE3260F63DB255860E3566053422BB2431D8DB463F31A75AA200CA8C271CEF18B92565E0314A6C40A635CE696D9DAF4D01D0E1390631B2109D429B68DFD9458351C7FBB28C4476F804DCE889AF8284D727AD3428A81468EBF049E963D0597D238B7A32A8F2E248D66273"
+        },
+        {
+          "tcId": 1552,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "9F03EF0D32C359583A46596CBC67A395D51DFDE0C85EA51A93CE51C68EE84FD7EEB484F1B1D2FDA5A97C233F6E9BA801F28D327314B85723F5A0E0306902D55E86C70764689622079111981F829ABA73FEBBC96346D59FF619ED88D3D98EB7419CA5DA290EA7BCBBF17849B3AE70117D74B9BF2044710361F1160C2452147FDA",
+            "z": "70B4DAE3A595B9CBEEDD01D07B3DED56754A72DD90375D791D1566D58671E7E8B28E05F72A813D22BECA9C1BBE46AA81B5D310511B90A576AB0464E2B778958BF8BF1625BFA22A859C8D6D35AD097E82F81D4D1CFCE0A8C8B3C49A5407D9AF2BFF49243DC9A2",
+            "t": "3A65BE4529941BDF4C9F6A32DE16",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "6FD01CBB820AE7E112C70AD30CF2AFE1"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "891EBBA6E6220D09D5E03FFE79C6A99E"
+          },
+          "dkm": "B0F0E7A3EB7335A13F9D4F97B5ACD4A02B8F0B4B5D5DCFACCF5F763A5F5BE690BB46182AB47351251DB1D88897D319215ED6F2F1B447925E5522981E82EAEFC4709B56EDFE8DD179E5225AE4C9E2960E316A8D920062F159DED1BC16FEA8AB4A6C601BF237112425425367E37FB359C9BA42DB13BDF524EAFBB6FCB6292256EB1E7DA4A12608479CCF5A0392DADF3089C0D187D3FDAD7DACB625B6A98690DA40560C15339F6513006EB5CFB9DCC30C0FEA041D7EA3398B83E27819B36D2F14E6495E1DDC6A67603CEA3733120048AEAC26C73F4A1DD58633C3FC915E1368887210764B2163A1DDB5A02DCC9B6FF10195C57E942BACC51EAF5665EB465CFBCB"
+        }
+      ]
+    },
+    {
+      "tgId": 302,
+      "testType": "VAL",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1024,
+        "saltMethod": "default",
+        "hmacAlg": "SHA2-512/256"
+      },
+      "tests": [
+        {
+          "tcId": 1506,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "AE068D2E53637A796EBC1DEDE305B1290CFD065259A5322C9B3EB4A8",
+            "t": "57AC0EA844F4E4F255843DFD8F2C",
+            "hmacAlg": "SHA2-512/256",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "50492BBFFCF2CC169F4CE302DFC5A813"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "D4DF33999BBAF5E2BF56B9B802DAD7F9"
+              }
+            ]
+          },
+          "dkms": [
+            "0C01CD8C2E0ABB962540F098AFCEE2780D28BBE01165BA98FB1E47CFE52F602936668B48E6D4C654DCCFB4938859C8F74BD9860FE798E2B4B4A7B429D1A4FC30455985D3C556305B7B1EAA075287FC64FCDBBEF6584F8B0DFC2FA13AFAAE2A502C0E9A6DF7AC4A04B525161C9C3D2385AC492453A36C5DD2B8C1B7D1BDB5E3F199BC59BBACDECB73B79B1E317700CA78D2E965186C97B006BFB49789768FB91D3779FA73CBF771752CE4F4BA06D98DC8A72A7FC14B65896527E3328B7C844172DECF0A7B0F5F4D01B01C72E30D0BF09D5FCC0E872EFA86D8E3CE3D1036EAB5CC723DCE47F96283FE34EC3F19E26A69628D8C332B780124349627E8AA7E272E",
+            "13B6CBF0138D6018D8CE2C8B97A22A20A98F43B536641DF8FD23AA44122C2475FEF13E9E9588BEEA57C73CAD6BFDED36652B0D7591F6997C03849CE2C195BB740D941AECFE3CB7EC8077F0456A353A5CC1FDED224217A9BDED187B804E80094116279E9E802DE182C98E22567FEB5467754F4E439DCBAFD7E84152ECDC15472C3DFBD22A115B95A45F704F3D3C25736E3476DD1952E63CA0077A4C6FAEFC738880F6D2068CF539034EDD7B7FDC4ED4BADEF33F125994EEB868F8A33120033ACCF0AE6F04C8FF3D4B6D7B1FFDD8F81B348B445AD6516E774842A7DFDED1CB8C24206680C01E1FAF7498C6882A93173FF5839BFA4FE459F782105D3F914E881C"
+          ]
+        },
+        {
+          "tcId": 1509,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "5EB1A109C1C83A40F2760F12EF720C637D59E86BD69380CBA9C42AA4",
+            "t": "BDC306C9DCAA754EC2A33D3B8384",
+            "hmacAlg": "SHA2-512/256",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "7BC2810239421D795C85CD76141C08B0"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "301E69760866B97241C967530A6C9009"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "E766A5FA0BEB176305093532C5DD6ADB"
+              }
+            ]
+          },
+          "dkms": [
+            "D19D06F4DA61A6BC936EF103CDA3E9BD4CFD65B421D00871961B63B65B950ED737F1E4600A51BB43D685ED2792DF2388306C22FAD991C86B4D474B30105AB6DC6FE277561F81A8CBA65F1B8BB62BD87E280C9AD7A26DEFB490238F5EEEFAB08C21F30F0670C472148330D292AC85874C6CDA0A4310BCC2BC65720A238ADE7591EDE733E516C2EE19BE6BFF590BD0147E04F7ECED7CB02C2284909EA78C35AC2BCFC41AA982152BA2E1DDA2308C652F8F891F6C07562C7FD098EA38906C250B013D5BC782593C7B97F523A8EA0FB68331710B229DCBCF40E2EEF870631D14AB44819F58778714B72F4A4F79508D20CC853AB58820CD68278E70D4C7827C5042",
+            "C8D685CE852CFFB94D866C002BEF251822FE137243CCEFAB05A3A884D7C3A659638C0801E891C7A1FAE5270918FF7CA242CA62C7D33202EA84C7FBB26BAF10FFF8DF1894314A6FBF191A99C716A4AED8CC76CA7DF2597EB447978702AF62A9E555B5AEAC6F37AB3CBF642DBEB38D3CD92441B63D77E4A30CBF75F3D532A1522246CD9D0EA67735BAF197362878471A10F273A1213D03769A5EF3A1BD95CF1C903C49FEA35CD639B6498B50155E79A25C7175CBCCE6FE4D1C235C1B6E711D7B11587DE85FA530C8A2DF8417BC0D9139DDA0F23FC70B6DD2CDF684A6F020969C17779143E7C9B582E27F72C3EBE4D31F6971125A26FC2B89CD3F29D6D2B7552D",
+            "4FEB57E6CED98902D0A1308245DA0F5F75AD15FD405E74058798E5DECD9339C726520267A7F640DD45233FF246BBA192AD9AE83B53039EC72E92002D899BD38283A9F742B48E80F29E33D33E3C69E643751931D0FA027EAA7D443A5D809BA753951587CCCB5A69421CF60B5953CF9E45F32396DA29B6B76D9DBFD1BBCBB1E90C4C7AE89D64FFFAA64433D827E5E9ED25DF1799B873B2A3190DDDA2D22C6A8B74B73C5CD16EEA03AD5E0CC5DFDBD848A8CCC0F9C363EBC1F8E07ECBD9AC0F2D5F1B5AB25E05D1FA3A843FAF3FB636BB66EE98688BB9F8D4F7FDEE48F43CE93662B699382AFC6456F0D194A3C14FA7EC71461D9FBC148E8C05C2DBF62C659093"
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 333,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1152,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-224"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1661,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "BE9070C5205F402577182D04682EE240C977C0864C7B73B9BB57870F00478EA7246A31F08D96066CD91EFFADAFFAB1C207FB9081129DE7EF81FE5C26CB194376C6DCFE1AF1EA3C5AF8D323346AF4B7187E522944BE5584238522DBC9F1FE40FC536AA267122F15313F4FD697C06C115CC84D250B1696E16844104A061B7BAACE6AE4A17C507F65A35E3FDB9FBEC934CF",
+            "z": "CFDBD0767A2002020E4CCC8EAC52D1833AF63E5A3BF7FA49F26B787C",
+            "t": "F2EA468085550DCFBDE249F53727",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "F0577ABB8123F991B2ED53F3DD36C50E",
+            "ephemeralData": "25FCA575E287DC98435BF40F24064B09564401C657AC482213281F78"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "512C86897DEBDFC226070965B6550161"
+          },
+          "dkm": "57F0E67801D58EA7744FD35E5EF61941FB6B9B92DAD5AFB01056C85C1CD1E7CE991C98263C606664E51950B9A757E76992BE0C69CA5899853B57A997B6CF75BE1B891A58107D4C0C5CD38DA79A1E1E372D9C5F805F76FEC2E36B22D2A6427BD3838C07741CDA9E8E865AB37CAE63E4B89FAF8222A06B2231068768532D07A8DDF0D573187444D7CA238E9C242F71D0B9F709927A98D23E14D9F9BC8CAA99A88BE5AE600570E5BF490B3ECDDAC5FB83B5BB2B19209AC0CAE2579EBB4EE87145C9B1EAFEECA4F9318E51810160AF5A4BBE95DC62DAF5EF191A3173C4B96D289BBE1D03D87AFD99BA4DA63C103DE7B43DF407A51F2FE17065457648D787D39E39"
+        },
+        {
+          "tcId": 1663,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "9E666D4870DD7C019BA55F30DA0A34D8012BB5CF29EBD01C09FAFADCC9D7F74C3D77C67BA75D1B537AB06441AC52C6628DB9853B8208B064E215A68C31F7B2FFE60B83A16CC292876737D8D950B231B0862CD37BD6DE57C018323D39E4828B528AB4F4DE034D8E60355C19DAC9C997204E8A0EBC493DB4DAEA86EFFB22C7E38011A1A3E7D2803A95E91CB88AB9424607",
+            "z": "36C89D356F1FAB91EC6EE588220AAC46A2EE58EE8FBE626B23F12EC6",
+            "t": "AAAD616E35E2FDD24906CC91BE67",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "49BE9CE21F9EED803FD2792233CFE70D",
+            "ephemeralData": "10D308DE8D4D191E1D258F19C2E608071FA7972B07E087424A512872"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "E2F62CEF5FCB5832C0E1F63644536A4A",
+            "ephemeralData": "C3C18F262611E96244C0BCCFB3396CC4DA58D32B980DC85CB7E5791F"
+          },
+          "dkm": "3D7BD657CA8A6EFF44FDA48967C4B679EABD0E38BF3946927191C0B6265043D5674E829B461264BDCA4ED7130741EBA32CAD0163C0810CF87F1AE93F2A519EBA7477EBD9BE24FADB6FB554353F94540233EE788C100DD127DDD020C2F9C3BDE82F573406D5BB2E5278B314AE7759D6EACF3AAE621915015C9180628E1E24F7A43EA87CB4F7FC6F4A38C3EF0426FE86856C07E205C1D375CA1B341A60D23FAE17421A6C5D58FEE2414C9CBFDC00DF2226A62E0200268585B4571A0B7497C782341B238991D0459E85F56553941C025F5A41EE5BA460D1E4C047183F2CFFD3C144E71E199AB9D10F03FF2E416D8C6EE08C80908D4846F1DB9A1BEC33034B0D20"
+        }
+      ]
+    },
+    {
+      "tgId": 322,
+      "testType": "VAL",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 384,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1152,
+        "saltMethod": "default",
+        "hmacAlg": "SHA3-224"
+      },
+      "tests": [
+        {
+          "tcId": 1606,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "CE919BFD721E706023CD5B8AE703F61CA97A6B32048B2DADC287A984",
+            "t": "C54F1412009E3210E854F3C71FBFBC9B12C5148B14D2262EC9EE68FC7D57E14A10589AD4B8498949D0E5345486A41344",
+            "hmacAlg": "SHA3-224",
+            "salt": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "9BFBFE83B353D7B87D608347FD35BE99"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "F74CD17A6A669E83C98C94CE050F8837"
+              }
+            ]
+          },
+          "dkms": [
+            "1566FC4BD10AE7A11054C2D357E48489894175D4862712902DDA58FE9704428E1A584C94334625F5CE9C3A0547B943DCFC7B9D908766AEA29E74CC2C2ABCAFF03524C1EA7D52152EF90DCD26C66D7E79D32C8E099AF44DAB38603968A32D6905B99B63D3CDF15301757B94EB2630FA1940B6F1FB37B1896257F84E4E9A56D3E08CB6E6D06FA30C92593DA70D8B2DE004F4F676B02EC51A32AD3A65E204E8EB1FC433F64AEF1F7CE4126545E0E2EB6E87C4B9B3386CA9A8E0970E875A71883E97A17F0E34B912B7A3BA4EAC9DF901EE93657D2AD144F3BA1678A4C2108F02A929611CFEA56EEAD6983AE6C87E284EAFFD0136672AD493EE03757D76DA27FD6D",
+            "597EC37980D0505DED249715647557331D4B45D485D1AF3F6BD17B7EDA5F360255B68D961BCF1F48BE7CE3178FA8DF273683271091966180BF43988643C23FDB6522CD878733F196006AB291E9751083A8B34FB1309458BB864CDA92884A756F86AD3F5261DF28AC53866BEFE032CDEF8F56E612251A368F8F68A8E4C7881C6A14B9AA3B01185C9734FAF562D0A02AF786334CB2429E6A2B1BA103B0F752C807CBC0B9A0592D88CABD3D343F341E4C0D7B5927D0DA9D9688D9745166F0BF58F0B98FCA9D837A8B9D1A41E471AA8F02660D2035A9FE5DF768F6714DE77E817951C377CE5A501DB64FBBE5A2B0CDA4687439F63F23D5055EAFE2C410B2AB4B77"
+          ]
+        },
+        {
+          "tcId": 1610,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "AE2B80812FDF0E22B1EFE39A4A785B77D5C4D134C7289F1FFA06EB7D",
+            "t": "BB25FB03259DC99E22C3627712C979749E78D70C6E1729E333250C0A23F18BE85ADA668BF3E074ACAFBD5412625A21FE",
+            "hmacAlg": "SHA3-224",
+            "salt": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "71DC26B3B6E51DE83C7F8A122C1FE413"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "EB5493A56A1DEF85AFBFC722085EE165"
+              }
+            ]
+          },
+          "dkms": [
+            "77DCA8FB69E9E08178BBD950F55E7E3418D4B30B28CE0803683DC513ACE027C14295E45986884F1626C618CF62B1551FD24BA4C5E6AA712D0C506AC6C26871BE16CE14E5503CBFD7C1E73D404ECE7C608BCCDF25254208A285DDF6459D0803C97327F6AED2EE679CAEE6182B942BCE0C247B899C755453470E3DA4A1F524964D8B199B4B96852CCBEEE8AF2E7C592B49918A4118EE23D823571D65DC49AFEA5F5F027B44E9357FC7ED0CBAC3AAF29BA7756FC136826CFCC54881004C0F30B26D2B8453E6D541924CE97D7F2C2CE4A6E2A2114D7D12247AAD86F28E5F5CAEF500130774E0E4B4316C52F7E54090D924EFD48A8EA59B3AEFB39CB0944F807494",
+            "140B0F8EE63BD6F58816AE2139EC9BAA0714942E12D3700532B7021A5468E2D57F7252042110B66D3E917AE2563CA5C9C43E8C642094F89FAEADC28EFEE0CCC321C85FB849AB057688D2B7A4B7F79F948CDF37CEABAAD0B77D191D28A37CCC925F6FC721222FCAEB581F65BB88321279B70B4AF78CA8ED046CD3D1DD3DF5646959BE89E76CA67A88DFB390602C05BF1968294F782AAE9CFA7517CEDE1502AD057AB98AE53F4CB9606D6C2DB697C56677061EB7A5AA202DD57F1C183F1F20F7FA2758C425B648983A3378D90465D8EC3D2D84CA826B9CBE2A8809F50C587873CAC2D808665968CA2B75DDED605660FDAF30B1099C38D7D32026AA53926C51C7"
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 355,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1088,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-256"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 1160,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1771,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "E0167E913E82E26773F04630AF4E6056632FFCF01220CC61F4E05315E03CDAC40B4375C4B4E3BE39B12089531D25E6AEA222E48B2F0E8A56DB3274FDBC9388FD44645595FD037847BB2CFE9D76A79468DE0FA9683A1E2861D873C82D2A7965AFBD00FBB18EC5BE4B8B1EAA586F63C9A35F9F77214245FE3F15E35ABB4F046665846D003F4BF30856",
+            "z": "3378C8E97DDA9327635D808F3CC00D6986BC30055B8C41A8B06B0247",
+            "t": "0E82A3465FB9A226B80DDC62469040EC40C999B3D46933A2B870A7794D03DFE90452F0C406DCE741AAA3CB15FCEA58090D2BA1CF177D71FF46AA2247FB4CCA8322D84C9F994D17E198B13146687A4CDBB7A2C5178702C150F28A121EBD7FF2DBE9349048C510ACD34229D1D9CE638A59C8DFC7EE27B3B8B32011AF46215A0A698AFFA9F3D315BA7E90EDCB40B5E262A1D0",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "A8F6CF62E25931E86194DE9DEF2E791E"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "B1FF7211EED6264BD20DA20C60841A9B"
+          },
+          "dkm": "8879E3D9731FE2485D094F3423C902FA1F14A912B5785B4CCF67E447E90991E56E6880AA4787B4329C314512685816376C5595B2E95D28F5451086246B7E9A91111A73F47869A4A80D081282207EFC08736BE0174E76685E7579407B7500CBD937D085C9A912E68586C0D1C1E4A236AF700499015F35CFDCBF0701173981563FCFFCE2983D098BAA6E22B85A4BB2DACEF66D3318B06A971A09DFFF05D6772B0F483455A50B77B0D4C3C3B922FED6604B06E6158BE11F6577CD0CA09DFCB3317588361ADCFC698772EEF51B98E6C472FA8CC44DE6ACE2C025838EE93B01294D9741A663C53BA18D09AB5639A2E463C864FD6952AFE8EC771A83181ED9021193"
+        },
+        {
+          "tcId": 1773,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "0376C263D459FD4A1CDDBDEF0834B6647C75642CB38A2C6AA03141F736DA12C4140CD862F40853847496785917E57721B788698281220ADCD9B76C28DE72E09437D4D47F566DECE5F7E54EBD6705220C592069176F4A98E98C2ED0E1ED4B69C354E05E39F1D14121A0D8CC190B960BA9985A7348353575960DC650978E8CBDC3FF5A5473AFBA66CD",
+            "z": "00734885D1E18FD0D6EA055F26AB5D5C24CBFABFC1EE75AA2A92C489",
+            "t": "751CF66623572352A2444EE979E0F7D6392EC57AEF8BB98FE3669601B873899352561A1DBBC38663EEC74E0266889BC29FBD3945DE68298F39B12AA9BA1219F046B47214A397947374A3E2191AF2410D105013D264D048C46ABDB44F37FA07D1E068F5A796AB13B3909E16262D944CEE0161A4C1E3FA593C5C08C0B74B24118BCA0FAE67E1426FB412F7CDBE0DA4CD2B74",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "6CDD0CDBD50AA9FA542B6A29B2CC7636",
+            "ephemeralData": "D60B13E46B615FF9B08623BAEA2E5EA85E36B3F44CE1793CB4237B3D"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "B73566EBFDF9A6A21F3ECB67B44545B6",
+            "ephemeralData": "2A13470E20DDF6816EAF950A6E29CFB819DEA5BC57E821EBDC4B51F6"
+          },
+          "dkm": "C4E928606E37AA25FD56E36A09855FDD982C917C3BAEA7FBAB50A85CC1CBE9780A786BA1694A17F9606F1B34B99B247C3619DA95194947CAEA9F9D46B960141F4A25765951570244AA775900F991C24ED29103C23C13CDD7F7A59B9D04B4783EF6AA99AF0BFCFC5BB0648DAEF5499EE87874BA2429BEC6291B9D25886569F2DFB9D4B41E68C84B8AF474770E799A73B436B01D6E3E0D669DDFAAE25558DFCAD2FD960858E5CC618C7D481E9114300E7D59F3751EAB1D4B9A00344C5700AD7C55C3294C0C28874EE429C180A73EEBD79F8E349E4F5302487719993E52C7EDB408A928E9983C8EE70CF3D13A1DF6D768052E68C696DAB1EBEF28F7EC6B0B4635"
+        }
+      ]
+    },
+    {
+      "tgId": 344,
+      "testType": "VAL",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 1088,
+        "saltMethod": "default",
+        "hmacAlg": "SHA3-256"
+      },
+      "tests": [
+        {
+          "tcId": 1716,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "7613ECEFBBE44E141D1240883DF885FD015135018E09E86ED2E01052",
+            "t": "F6324DD546D83E3E8DF2DE148DEF",
+            "hmacAlg": "SHA3-256",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "D651995A4883A1F54716165B4C1BDF7A"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "4318B84E90185AFBE5DDEB4432941B80"
+              }
+            ]
+          },
+          "dkms": [
+            "025192781C0B572053809D50949BE79D49FFA0A29E227A2B4A1F09CCF6193E0555D626DDF9FDE4F0AA615493D68598D63E83F3D0F8F5662B52FDC6E37EC0A90DA8AA799E934F788BA5FE2B5D2A727D6B471A0453D175BA96EB8DD21ADBF989AF99E714D6B788391A0550AE8E62A9294019692B4788D03CE1CBB126F3CF4F676E7125D3400FF113DBDBD05F80454C6DB1E732CF7EB87DADDC97A25134D0E11E2463C7B2CF1A9DAF7B6D9610BFF617378013D0131D73BA20D6F6A9E17E916B92D7ECA25C3964C389AA298AE19E1801FD46CDAD1D274FF783F286F5829CF905F7407DD878E03EE94FD23AF303DFC85596C09A376ED83E33CB3A49417AF5CEA48B",
+            "C2911772099D15C099819E107C387BF2979571CEB76C504F3BE35B006237A20D953E4FA498909D0BAFB12B8D0D7E1DCF575B97E2F5F379B66AFF66FCA25C2753778CB9B3E9F429FF2DABF713C912618001D2AD3032BB1DEE82B61BF8ECA89CE7ACDD5A1FE61EC0328A2B8EB5CF567BA09D7BAC310E954643C5D356EC665EDD0EF6F1EC0AB1A7A3B8A31995A268327D729A2EBAC6BCCB94DFCB60A8F7D20E180B4DDE8A8DB55D31D2D68814FF26F7025A89644BA4D2CEFBF7205BC72AE0FBA82D9C6FCD21EF4CCB499E3BCA941CB111DEDD45959DC67EAD28D605ADA1D8418F26B8463CD43937307612B406AF70DA4568712392E21BE31F8F05455C75A4C3CE"
+          ]
+        },
+        {
+          "tcId": 1717,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "BA4BDF0B54182ECDB815F2E02D8EF1899EE002179B4641FB92FCE117",
+            "t": "B43EE8A2DA7A7D922BBBC4E621DA",
+            "hmacAlg": "SHA3-256",
+            "salt": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "78F8DF0C0C8E9A6CF8585220B3C77CC0"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "A0FFE86779C315A811EC0F0676365878"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "362038A29E594580D61A5B3BB94FBF68"
+              }
+            ]
+          },
+          "dkms": [
+            "7EA765103775E1E7677BF4C25E6A8270B2DFA0FF3504CA20DD14DBD1FDDA54D107CF767F196CC1264CC882AC207CB18B16B922EA2F3035CC52CD115B3931B5BE4F0534B6CF81AA5CC870ED4A3DA773308F9361EE4E1E47E3308E54C65DD3C4F1EE54A9393E2A8E6B43BE173F14C3AEDDA878DC2159038C0E79EFECB9EB451E77B4D1CC113A5A39F51810571A2C3BE8FD8328D4A8A7FC6989ADAE46F4FBDA60DFE9CE048E988500542532DF6796B806D667839670D1B574F857BE41954C5816ADE66925F81B7B23F0531A7C1DC14A4C6EDED2879BF6AF7BA29D06EE76CF2A983F05689DD81718954C1C2955A16E5E6F30E0895C62623C357B3B0E3A4859EBFD",
+            "7F12AD98FD13DBEF12A7ED38BBCB7C47062020CB6B03B97C90A08342BA8A3F2BC364E7E274C058D1AAE9D6027A60FF93B2070C543552AD4D9DBB1BD346653867107D70EC747D8E0931BD266D2299B4916E81E5E1DC5A44063FF2AADCB76DF3BB8A0EA2EE4F4BC8E5D472F9E53871C7A53FCC1AC2911D11E7CEC623FFC767C2B191C9D9B0E070AAF1445FB41F06D6F4F62FF09205C7E5DF53ACC111483414BE0D740D22F0CA5F9687134B2A9EB95FBC9DE1E085A54051E2B088D7BC7E4AC6CBCC9D8E5F9439A8B4D6B18F5AD98DEB67F6CA13AA075C11F842A4FC9392869D3C41A2EB024F82DEE4B78FE5C0573180B38F790DD8B360AC98159368507A24FFEF",
+            "1976B0CA576140C8DD3A779DF42B314BB65C34431AED9EF67590AA47B8801708C51B475B61FD8085A201FE3DF30FC4524748DF4136DE7EAE6632FCAD34D2DE1D688DE4988968DE0D35A3D619DD6A3FE9A1EF39F13B3EDE06C84F53B6C6F9F2472998C0B8DB26053EAC59400D485E2AFAFCD7A50CEF177224D65D1CEACD0FD0A59DC194820AC6C8F3BD487EC0E8D581DF1A8A0A7A24C42042CC9B8517A1039D03216B5C7B9CD382ED3CBBB710860581362238B2EE81FE9E3392B055C836C7A9D094F47BD313900C975BAE3085C5D02F316BBDCEB1B6D255D3ED0BAB17B652E56489C832226E35E44A65DBF578A3C6A2461008B9124C5025B668D6793D863CDD"
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 375,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 832,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-384"
+      },
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 168,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1871,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "AEAA7335AD60E6C711F11C133C4BB3BAD19FB49E8AD58ACD7268FD944EE8FCF1FDF1DFE134E84C800128182FEFE05DF19642FE086C42938E8BA81DFAE0E8F02A210BF39A3D4AFCD0A720E01D6315758F63DE7C3F121EFCF08B1C2B31B8F4A1E2467C456470C0D012",
+            "z": "AD87D60BD5EAB4932D7A16ADCC629E43A5226DF5F402F3150B7B44A2",
+            "t": "8329CD4BF9A54757B1C6BC93385AE726DF593CBB9C",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "303957546C3F00A55AED1B7DF91FFF94"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "5D08C0DB446D3C7CB45A1A9308B71DC6"
+          },
+          "dkm": "7B8F9CF3244E274A62596099D1B5109CE4AA7F3733D21EFB0D29AC34F358866BA13BACA0521C151477B51327B5351332A9CCD36C03DE5A3B020F13939D61339F952483A89212654FB7F8C3A325BE924F976B1C5B1382BFA1BA74D933D1C5D7C08E39643C6E8E7A9B9D7B4CE0D6B6E09A99D6A4638E3A99AE95B048E3B5DBA56076890EC8F08A74AD777F426643439320E718F3526398F9899EFD6054625CFA204946F3425965D242B31C1DBDBFE0B9FB568774B7A4286C1C45DBCE8BAF55B958EA6EFF8D1C0546A0A26D16692BA0326D017F45F4A4AB37A7714E3EAD6D548136FE32C049A18E04C87916FBF76CB919C45516E91CB62CAD83290A4E7F60A37F"
+        },
+        {
+          "tcId": 1873,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "C4119B22030B2751071A5C32BAEB7067E2DDF48C55481FF389F8225387582542CD1C7063CBE2D137F36BFA21AB9D388242637DF5D66BF134746605D5421ABD023B07D0F26EB3CB60D2CBF7477D935A8ECD646E455A604A9D0EDF169742A302EAB277B5062B05E7B0",
+            "z": "78D78DFE6D888AB6BD1A3E1C0604CD4767380F7848667EFF3DC062BE",
+            "t": "07E87049B94925E7240BE9C97D08A590365706006D",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "AE4A49C3A6D4C4AD02733F1F37230FC8",
+            "ephemeralData": "E949B3EC0C45ED2043E64F6AFAFAF3427CE6F96FD741E6E278962EF4"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "45AF60E128E548A52723456F3141BFE5",
+            "ephemeralData": "692254D3D0FD0CB5B7B0F2589D2F8B8AE8073E6B63FA58ACD9D06A85"
+          },
+          "dkm": "9D4A91B9DC817967F48F50F837A11A4036577CB15690FFEE631CB31856A370841C2D70C6023BFA35D89EC33A7301E4885EC346959959ED8D13B3425EF3C6F3D5F592B01BE624B61759F0C98A9DDF6095E9A83F9C4B9ACAE656A220F4D5B18949444D297EA5D4824E8713C82D4EE5B7D260E92C21C470F265362C7FF8AC8B26EBABC6D481C167DEFDFA8506D20532386D0A932EE07F73CE6FC3D6231901180D57318FBBF606ED1BA185BA21A73A28D23746758F4B4F0F50E00A521808C369AABBBB4B98D096EACF62A871BF84C2D3497C70112CE29C77F32748429338C8454C89A656E2C14606C1BFAEF2CECF8E2C6467EECC48A86A5381BEE92A324CB514FA"
+        }
+      ]
+    },
+    {
+      "tgId": 364,
+      "testType": "VAL",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 576,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 832,
+        "saltMethod": "default",
+        "hmacAlg": "SHA3-384"
+      },
+      "tests": [
+        {
+          "tcId": 1817,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "FD34B310A56F448AC3B5BD5B1CCE378E6A8D1BCD301570F2F82FFB36",
+            "t": "7D2AB466BD79981CF995B7387D686A1487BEB5CD850068D4C2EFFFE55798AD8E03D827DCBB61173C3EE78A8BF15213FDD4FE473F7EE68BA50770C8D4B5D7048320A88A91653E12CE",
+            "hmacAlg": "SHA3-384",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "928383ADDB8757D0E915F5D3A5EB3A62"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "C9FCB31BDE676917D06C320BEA2806D8"
+              }
+            ]
+          },
+          "dkms": [
+            "0FE027EA852222DD6F12C627CF27806BA7E78BCB86FA953D3F9296D0CB33D0DC1E50110A6D81389B166FD5A8022A2653125642E89EE32CEE3205119B9DA5FCC6291226E3D255A08CD0D39D575A789D9F28385FE3C4603297872505B175274313047964654E310FCC8F3235709718591038AF716F4DE33C671F757EDF67BEBF69B1D90392301D09F5B1DF54163DE71678316C41206230C50703029B7FFD99B776796EC67CC7D65F29475674265E0E69764E0EC22C005196FFAC2A4D4505B9A07930A404FDD2EB0E2975493A77F3E9CC24E8DB9EC87888C66C5FACFD24CCDCBBEE841019E3FCFD0D9FC3AC3DDDF25A3C31D34A5175F804C90DA0DBF228C7DB6E",
+            "1076634FA5D3D9700E92735A1E0C8FF83E87C0A625EED773F71BCBE850E9CC72FD2896AAAD32030B99C799EFE80092FC720B203B01F78DDCA2C9CC5A7AC5169BB398678BF8E0010894B8BCC52EBE82483226F2B7DB84563D97CC3815BE53FDAFB579B4245CF5B6CC92114B6E6DBD8BCD2B352CA729E363E7DC54896042D65177452C1D9CABA5BC07C24BC50A16D0585D3961BEB065863B430DC6D198678BC76AD90489F8F71A816C54186948EBF66F30ABD9D15C0732D264E2061DE6A4D04FE74CCB2C4F4E5B8E4DC9DFCFFE93DEB1C2C80C390379BA42F63398CF32591E0146B7BE370DB39CE916EB1F941ECDA369D2E7363395A947276288E1156A2983A1"
+          ]
+        },
+        {
+          "tcId": 1818,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "C0D863CBE62981938C16614CA5D1E72AFC7152ECC85C98E1259A4304",
+            "t": "646F877FA8F84F49EF6DACC7FA54C9A9E4D358DD4094354E56485D93A80248B8E0F4ED84ABBD9BBF7E5AB31A82820D2F059726EC7F858B52F3323D43B8CDA3A2882F4A0784CE400A",
+            "hmacAlg": "SHA3-384",
+            "salt": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "A5EB4191D1DEE107BD7600160FFB7634"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "8CD08E459BD7660D9DB306D472924431"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "D2B4D96F93523A2BA1583F2FFFD454A3"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "7877DA29B0015EC32EC3EC336D7150FD"
+              }
+            ]
+          },
+          "dkms": [
+            "3005276334DFD31D513FC3DFA36385931FF1044FDDF135C904FA1F51426962BD815CC01F4F9E2E21EBD91104316ECDABA10B82A1DB626883C95616B68255FDE8F321E943DA9D1199A5BB6A6E15B61270F3248B4F55AF8FE6BE13CAA7D1BC32EB712EEE07F8104A05A336167BB6F6A7C087C921D7715F3AD000E8738D1414023F7235937B3A4F39C28111599513B35AD1DC131258124E465DC10AED358B800E31628560336D95ABE143AB5DC29E1BAD4189D707B02674232BA5D584F1E01F443212FC9EE455FE44F896FBA1EFEC9C436DAB18E66E4861289F60964C68CEBB415DFCB443E29A22068143427E0841EEF55810D3276EC06FB243B508107D3C149E",
+            "282884A7EFD11122F3204C9EEEE855E4F8D3CBD6B8A7AE636F668DC6257372CDBFE8E716B6B82206632A8546122C41CD5CB2E30515D9B2E6EAC3633BB226971A146768BE640B202F78F9F8E3F19E1D0044C918517F83137CE9EBA3DFE77751616D0CF3983AB369DF39F580BE5D7B96F035DF1E330D1CF2C4D484FC5E3E37CD65A3CAA78693161A45B4451593DDC1E520B25C1D9D61BA45FF05E3E7E3BE7946673990B5A3B203D599A581FD8C3229171EAF7F2DEB6802218DAD0D349F0558C49757433CC9CC66C1DE1072568691B6B79290BE6D4E0CEA2308A4E5A0A476D1D5ABEDBAC62B6409BD47ABD27814AA8CA2EBBA35F3BA69E032452509A3E416E085",
+            "EF3C019D910F1F83BECA44E5D09FE1DCFDAE73D88C34997F0F6CD855B3B26F3744D384E696BA488C5822ABB9B14D1FAD951A41EBFF29A80FA4A9B3869C6F8E475C5C155108A999E1709AA4A78FEB02C2628C2E49A5001162111A0AAF6ED4D28ACC14F4D7AE86E764AB835171F3BA635E5649BF7D4FFA8A795EC7138F94ADDB48370F8C6DA636DB6570782B1B2CBA88158DF6B9D0D77E0CBA053E770262C3273E242176D0BA7A31BD4DA9A1F773C511A3EF3389FE2B7B4DE12044D6A06B063D47C42B710C3555308B9DE41859BAF4D796F43F6ED63E00C973914B5EA89F7AA7FC4AE5A9138BD2EBEBDA3268BA6F21FAC209091CCB2E66D9FD5F979C95000EF7",
+            "39AB89BC3920AA252EBC813F59F91916016290379842FD13A0F3742073E5D74EE59DA2E18E681029D031166F8726EC57C24033109499F3CC41EA1114CC50E0261326412E76542E6192A1EDAC35DF81DF8B65E5034810F5B614466B18064140A47B3BEE6EA0F575369BB4424EF8B53345CDDC8D319DB708BFC9392E3998BFA470017585DDDD05A89CED6CE5A3B41CD233516EB9BBB9A1CC59B60F4A0330D1882F39828455916F5C8D258F6504079D5AAE18FC35484EB8EBB2328D67993781CED0B2AFC751917D519AAE10B9EE1F4236A09E882A2D7ABE0D93841C2A5037DE55292D833C55C40B974B3C51D6BF5B9E3A37D9C1CCDDF983A29E6296EC82D3A643"
+          ]
+        }
+      ]
+    },
+    {
+      "tgId": 395,
+      "testType": "VAL",
+      "kdfConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 576,
+        "saltMethod": "random",
+        "fixedInfoPattern": "uPartyInfo||vPartyInfo||l",
+        "fixedInfoEncoding": "concatenation",
+        "hmacAlg": "SHA3-512"
+      },
+      "zLength": 648,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": false,
+      "tests": [
+        {
+          "tcId": 1971,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "EC5919DAF9F93742FCBAB5AEBD81FE026FD9F5DBA8C52003785CDF576E4056970F866AFB08C3B5D32288B82584E93A4C4AE7943D48EA195755219EAFCD59CAB5DF3998F7CE48E903",
+            "z": "3AE5AD24E9D6F17C38EA9945CA1A3D97D37A88D14C104BCF78CA035C13861D1CF06309B6343CDF130B891BF2440114D8C6E99E63E5202C439BE261C8E9FD0553DCDD46DFF3048071DD6DF27853E6B1DA93",
+            "t": "3D0BA775884AD56AD51745C930C9",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "E12D6A974E3383AA98EE789D69658B3A"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "2C4223BD8045D3C1BB34BFA183D66521"
+          },
+          "dkm": "0ADDD6E0EEE06E869CC254E064131E0449A47D56A3AADBFA76A7EB90924927876CACE5C97D70A99D350AABBC23A09693938E40092DD70E1F2F1211675576C30BC0FDA0F45526897F900059596ECFD442C195C5DAEEBF2904A8A193A18730210DD7DE0C317C0A4DF0B0FB9483DB511BA0DE06F0E86D0E28FFE257FDEDA2686B4894EE9422E2F813E4B56938D4E0555FABEDB943E60A843FC297E864EDD62CB4500EED7403B6D768BFADB6EB7357FE47C56A96FBF0828402148906B3FF8FA9C9F6BC5B935D8C8AA9ADBB76F4F4103BEFD28CF87493A787CA74A51AE8B26DA7FC935E0D766674A94DC2C99C464029B38B4829C3E2BDF5AFF4964C13A82E3ADA74"
+        },
+        {
+          "tcId": 1975,
+          "kdfParameter": {
+            "kdfType": "hkdf",
+            "salt": "3A572EA0F8265EDAA51E280991DB2F59102C897F11A4220F834DC8DABBF7416CA513800A4AF6EE194AF9B79D8F76D2F0D01BD41457DFC3BA627897E73FA8D45CBBB87F64CBFF75E4",
+            "z": "71520A9A71D9E6DD6EF55E5281912242B5AA68BAFF8064CE10BA932C420E51D59FED9EC9C018B90EF79E7B981EDFF4CBFD0FAD2E19198F0F1CCAB22AE8DD7CEA8D7C32755C1F5163D982D38F908099C3E5",
+            "t": "9EFA334FCF3937D1CC9FDD447AA2",
+            "l": 2040
+          },
+          "fixedInfoPartyU": {
+            "partyId": "B7A3D94707CDA70E6BEBF10A05DC2EBD"
+          },
+          "fixedInfoPartyV": {
+            "partyId": "0ABEF9DF51D162FAE9117B9391CB2E0C"
+          },
+          "dkm": "E8DB123B2EFB1033E332B96A7DD8EC44C58AA0C95B33281361692444B4DBD360C9DA3002847AFDFC85DA3E9DA79DA314329EBECC2BFF88981D390744FC35A663AB7E371C0CC951CEA685E78A389E1D9E2B98EF9C7CCCB51A016FE3F68931E29FBE69F81502662452E42E5602C55DE3C4C8B0A75E75094F48561FCBD3D463276B6AA93BF113512F38F85711801B61A308B535E757D491197D54252BC74EF7B53D0847C7E36CF0A486E18640F5571EB85C0D53513B7DB62F0829A48A36445848BED8D9CB3D51127FAEC7652F877AFF72B2C4147026F97A7F144E4B61AB0B937019A5160DF6D9671930E9C9826A891CFFD119BB52EC7401DACDFAF213B5473410"
+        }
+      ]
+    },
+    {
+      "tgId": 384,
+      "testType": "VAL",
+      "zLength": 224,
+      "usesHybridSharedSecret": true,
+      "auxSharedSecretLen": 112,
+      "multiExpansion": true,
+      "kdfMultiExpansionConfiguration": {
+        "kdfType": "hkdf",
+        "l": 2040,
+        "saltLen": 576,
+        "saltMethod": "default",
+        "hmacAlg": "SHA3-512"
+      },
+      "tests": [
+        {
+          "tcId": 1918,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "E7A030750B63F17B22135E43F970023C9C76BA8FB4710211116257BA",
+            "t": "D3F1F1E30838A4608E18F12A6509",
+            "hmacAlg": "SHA3-512",
+            "salt": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "5FEE16C1F7A697EE00607EC90537D106"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "C74AC5C6898D00956135E24B213B665B"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "20E2625286287A215D17DC1194F1F98B"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "2839D6F0C96FD59C24EC8841437368F5"
+              }
+            ]
+          },
+          "dkms": [
+            "0A62CFA2C645CF389A7E7325BDF8F916A7BBF57ABC85CFF8E2C00D137C123E5FCB1F33F573996E2CCFE2B3EFFB6AB01954EEBE9F5C7F7EBF9F09DEB6281AF373C12C9E5C7AAA374022009C6747991A79FC018309F38E4C7DD1B8F16AA1EAD2AF2FCC0304C1C715D82492F0C77BCB350FC62F9B6B2AD112DEA528743BB78F1F1343B0833EB1FD1E6A44D900C29F6E808F068CB6B66FE726E45C978B9AA6FDB1F85A329D8CDBD86C5565C49FB3C30DFE34AB71DB268EE857204CA46F9A18E6C0E34D778847A8BCE2AEA225BC3D009712C6A253A189093C51812884C9950A616E2C2C752FA3C638B4635B1150212B50A7E56EC2E0760B98E41AB1463EA1F455A1",
+            "4B82CCE94DD24C141EC77560367F0753C8E1A73C3654C3841EFBE4A077A79649C38AF8DCF1179DC5837C768464CD87FA554E64632E117FB9C40F0418741A6900D884FC643F30343DA3547EB02A5AEA3B0E27C5D90F24BBDE53AC4C571B5D40E0B18E164E897ED1A85646A2FB3FF5085A076101E442237C151E2DA42D6305965B0B04156ECB60FA2CD7122F934D49441F321426AF858F3E49B2541A15314BB34BFBBE36D1E9653660429F0AC52ED9049F528D01388A8ED1E3E41BE66F8607345F735F1ADE1C931EAE02EE90F595032E8BD2D42C1A584BA4B903358C3AC041FD2DB9EAA2095FD7691B5B1823D67A11244AB9D4E992F7CC0ADB17EBBC8075AD11",
+            "5798E6DB924F61FAECF08204430099DB01FACD0313066ABC1B085C7418B95312BA665AEB4340E122B7CD5B452CE81236554AF2B0D6E4ADE3324B307040BBB9342DA543C7823D1A2D0E255169FE5427481832B4E2D2215B6D2CF55E90D27C5ED839E19CF46A4C99A53AD68F7194524BAB4A3B6BD43793FCCE7F2A5F7395CB00404A0D58AE9EE07BEAEA22854872E08D1562447769FD8580E31BDB202127B7A5590705053BD7F802BA544E5A9FA1F4D14571FCC9D0105E1BE7FC58B2938FE6A28C50B899E63075A200A200AFDFE336EC85DE5AA197F275412CC5A9300FD54D229BCC3C2F61FF117578B4D89E7D88A721ED0DB9BE2F33EE09B03B5B1719893FF2",
+            "414C79B64FEBBDA55D37E8F0CA2826A68F43885E2175DBE7E201106E7C30B201730A4771086212F86896F47BAE3E897B1737B8A836378BC905689F780132D32680A96EAD394B94CC8AA82FA9CF51A11E914031A71DC8419BD108AC47FCE4166503964EFE0409612750F9B9822140D699885972CAFBEDAFBA3E6EA2E04E1E7D9DB700531E7482EB536A037B1ACBFBF1AA80D75D27BAA0DA4E8FA0C46ED15A93B2A4A607678536BB248F433C46DA7C2FDEDEFA1CACE73DD5E69F4E72820ABEFAAEF8EF273D544ECB2E6E58B69E3F656058948527A2C7CB92B0BA55566B382164B7EDB36C56F82C3A0D9D02520D3D4649A6A38D01A8F3B05F72184E1E428AE0E9"
+          ]
+        },
+        {
+          "tcId": 1920,
+          "kdfMultiExpansionParameter": {
+            "kdfType": "hkdf",
+            "z": "025B02174DB4BC18674A8EA0515B9528BFE7BEF8CD2724DC8E4E5B43",
+            "t": "C7D6410202C141222CC00FE1B140",
+            "hmacAlg": "SHA3-512",
+            "salt": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "iterationParameters": [
+              {
+                "l": 2040,
+                "fixedInfo": "CF6AAD65B06C3161F9FBCCBEE5A58F2B"
+              },
+              {
+                "l": 2040,
+                "fixedInfo": "DE900F9D66A3FEFDE7965DBEAD1A8A7D"
+              }
+            ]
+          },
+          "dkms": [
+            "149AAAA9CFFEBEDA90AA7FD387892F53D54188DDD89F50D4B631279CC11E5EB2616AD8FE4045256E9BFA17BAEFE5025F9A8FC57894322AA963D82D95BB9F9806F90F48D464D0CC55C26BFAB858F3DD91A237948BFE790008EAD2FB6292D33BB97AD3477FA8E4ADEB3A7D85F314089797F5E3E25C9280AA5E06F221C914113B943E7047C6232A47997207C02B21E2FDF961014BA7A658FE46297254243F640E81B29378F69A0386F70DA38A8A9476D8B59A26ECF01A617982A3DF93555ED528EDF9BFAF6CA7A707439657A2983F2272DD0279E51B2D94DC0B2E4C1CD979313E4FDE96347299A730E919C47B0997406D3B0CC8154699F9A2E27C1E0078208B0B",
+            "7DA02E359CB53DF626AACF47A18144AE44FFBC44B0119DD0D51EC42080D5CF94684BA15218678459A5F65299D0EE2E32EF6C471BA7896DF2F90DDC827BAA6FC4A69934E148EF3F5D32DC3FEB5350D118D6B6099FA5F72D386CA296BB780ED16287D79C80988A531A6D69ED5BCC32B62850DF98D3827F2C2E7F5BA381781822A5035F0139DC14A20572F315BC57264EA85200C215B80CC8D9E69E6B7E594CE7D81A7955D19B50486418E7AC47EFEDD256B60F9DCB1D047E8172D6D993E55D58502B322A97262DE37D1002BBB496AA67BD0911A581899A3A3A05157E1EF0AB5018058AF534719764F92E13C13E563AFE12019CD43F1C4146F3A699DA070AB80F"
+          ]
+        }
+      ]
+    }
+  ]
+}
