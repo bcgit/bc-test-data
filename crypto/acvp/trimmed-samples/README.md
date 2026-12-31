@@ -20,6 +20,11 @@ They are not Bouncy Castle work.
 * **Trimmed.** Most test groups keep only a few test cases, so the whole set runs in seconds under
   `cargo test`. Large data tests (LDT), which hash 1 to 8 GiB per case, are skipped by
   the tests; run them with `bc-acvp samples` on the untrimmed upstream files.
+* **The two `LMS-sigVer-*` sets are whole**, byte for byte the upstream files at commit
+  `3adf0837732eab0f801b387692b2db2166687208`. Each has a group of LMS_SHA256_M24_H5 with
+  LMOTS_SHA256_N24_W1 and one of LMS_SHA256_M24_H10 with LMOTS_SHA256_N24_W2. Upstream's
+  `LMS-sigGen-*` sets are in `pqc/crypto/lms/acvp/`: `bc-acvp` has to answer every set here, and
+  bc-rust verifies LMS signatures and does not make them.
 * **Directory names** are the upstream ones (`<algorithm>-<revision>`, e.g. `SHA2-256-1.0`). A
   directory with an extra suffix holds groups the upstream sample for that algorithm lacks:
 
