@@ -1,9 +1,11 @@
 // The bc-java side of bc-rust's pkix/tests/cmc_bc_java.rs: the structures of CMC (RFC 10002), in both
-// directions. bc-java's classes for them are of RFC 5272.
+// directions.
 //
 //   java -cp bcprov.jar:bcutil.jar:bcpkix.jar CmcInterop.java make
 //       prints a line "<structure> <case> <hex>" for each of a fixed set of encodings. Those
 //       under "Refused <structure>-<case>" and "RefusedControl <case>" RFC 10002 does not allow.
+//       Those under "EarlierControl <case>" are the "Control" of the same case as RFC 5272 or RFC
+//       6402 had it.
 //   java -cp ... CmcInterop.java reencode <structure> <hex> [<structure> <hex> ...]
 //       decodes each encoding with the structure's class and prints the hex of what the class
 //       then writes. "Control" is a TaggedAttribute whose value goes through its own class.
@@ -11,8 +13,10 @@
 //       writes what "make" prints to <directory>/<structure>.txt, a line "<case> <hex>" each:
 //       bc-test-data's pkix/cmc.
 //
-// bc-java has no class for AddExtensions and ChangeSubjectName, and writes extendedFailInfo without
-// its [1]: those are put together here from the module of RFC 10002 Appendix A.1.
+// What is made is the same under every bc-java: what some version's classes do not write is put
+// together here from the module of RFC 10002 Appendix A.1. bc-java up to 1.87 has no class for
+// ChangeSubjectName and leaves the tag [1] out of extendedFailInfo; none has one for AddExtensions. Such
+// a value is read as what bc-java has a class for, an ASN1Sequence if nothing else.
 
 import java.io.ByteArrayOutputStream;
 import java.io.File;
@@ -31,6 +35,8 @@ import org.bouncycastle.asn1.ASN1Integer;
 import org.bouncycastle.asn1.ASN1ObjectIdentifier;
 import org.bouncycastle.asn1.ASN1OctetString;
 import org.bouncycastle.asn1.ASN1Sequence;
+import org.bouncycastle.asn1.ASN1Set;
+import org.bouncycastle.asn1.ASN1TaggedObject;
 import org.bouncycastle.asn1.ASN1UTF8String;
 import org.bouncycastle.asn1.DERGeneralizedTime;
 import org.bouncycastle.asn1.DERNull;
@@ -73,9 +79,15 @@ import org.bouncycastle.asn1.cmc.TaggedAttribute;
 import org.bouncycastle.asn1.cmc.TaggedCertificationRequest;
 import org.bouncycastle.asn1.cmc.TaggedContentInfo;
 import org.bouncycastle.asn1.cmc.TaggedRequest;
+import org.bouncycastle.asn1.cms.AuthEnvelopedData;
 import org.bouncycastle.asn1.cms.CMSObjectIdentifiers;
 import org.bouncycastle.asn1.cms.ContentInfo;
+import org.bouncycastle.asn1.cms.EncryptedContentInfo;
+import org.bouncycastle.asn1.cms.EnvelopedData;
 import org.bouncycastle.asn1.cms.IssuerAndSerialNumber;
+import org.bouncycastle.asn1.cms.KeyTransRecipientInfo;
+import org.bouncycastle.asn1.cms.RecipientIdentifier;
+import org.bouncycastle.asn1.cms.RecipientInfo;
 import org.bouncycastle.asn1.crmf.CertReqMsg;
 import org.bouncycastle.asn1.crmf.CertTemplateBuilder;
 import org.bouncycastle.asn1.crmf.PKIPublicationInfo;
@@ -143,6 +155,43 @@ public class CmcInterop
         }
     }
 
+    /** Whether this bc-java writes the [1] of extendedFailInfo. */
+    private static final boolean TAGS_EXTENDED_FAIL_INFO = hasExtendedFailInfo(extendedStatus());
+
+    private static ASN1Encodable extendedStatus()
+    {
+        return new CMCStatusInfoV2Builder(CMCStatus.failed, id(201))
+            .setOtherInfo(new ExtendedFailInfo(OTHER, new ASN1Integer(7))).build();
+    }
+
+    private static boolean hasExtendedFailInfo(ASN1Encodable statusInfoV2)
+    {
+        ASN1Sequence members = ASN1Sequence.getInstance(statusInfoV2.toASN1Primitive());
+        return members.getObjectAt(members.size() - 1).toASN1Primitive() instanceof ASN1TaggedObject;
+    }
+
+    /** A ChangeSubjectName through bc-java's class for it, where there is one. */
+    private static ASN1Encodable changeSubjectName(ASN1Encodable value)
+    {
+        Class<?> type;
+        try
+        {
+            type = Class.forName("org.bouncycastle.asn1.cmc.ChangeSubjectName");
+        }
+        catch (ClassNotFoundException e)
+        {
+            return ASN1Sequence.getInstance(value);
+        }
+        try
+        {
+            return (ASN1Encodable)type.getMethod("getInstance", Object.class).invoke(null, value);
+        }
+        catch (ReflectiveOperationException e)
+        {
+            throw new IllegalStateException(e);
+        }
+    }
+
     /** The value of a control through the class bc-java has for it, if it has one. */
     private static ASN1Encodable decodeValue(ASN1ObjectIdentifier type, ASN1Encodable value)
     {
@@ -165,8 +214,9 @@ public class CmcInterop
         case 5:
             return ASN1Integer.getInstance(value);
         case 8:
-        case 36:
             return ASN1Sequence.getInstance(value);
+        case 36:
+            return changeSubjectName(value);
         case 9:
             return EncryptedPOP.getInstance(value);
         case 10:
@@ -182,7 +232,8 @@ public class CmcInterop
         case 24:
             return IssuerAndSerialNumber.getInstance(value);
         case 25:
-            return CMCStatusInfoV2.getInstance(value);
+            return TAGS_EXTENDED_FAIL_INFO || !hasExtendedFailInfo(value)
+                ? CMCStatusInfoV2.getInstance(value) : ASN1Sequence.getInstance(value);
         case 26:
             return PublishTrustAnchors.getInstance(value);
         case 27:
@@ -348,11 +399,21 @@ public class CmcInterop
             sequence(id(2), sequence(id(201), id(301)), sequence(extension)));
         addControl("addExtensions-empty", CMCObjectIdentifiers.id_cmc_addExtensions, sequence(id(0), sequence(), sequence()));
 
-        ContentInfo data = new ContentInfo(CMSObjectIdentifiers.data, octets(0x30, 20));
+        // A POP Proof Value for a recipient named by its key identifier; nothing in them decrypts.
+        ASN1Set recipients = new DERSet(new RecipientInfo(new KeyTransRecipientInfo(
+            new RecipientIdentifier((ASN1OctetString)octets(0x20, 20)),
+            new AlgorithmIdentifier(PKCSObjectIdentifiers.id_RSAES_OAEP), (ASN1OctetString)octets(0x50, 32))));
+        ContentInfo enveloped = new ContentInfo(CMSObjectIdentifiers.envelopedData, new EnvelopedData(null, recipients,
+            new EncryptedContentInfo(CMSObjectIdentifiers.data, new AlgorithmIdentifier(
+                NISTObjectIdentifiers.id_aes128_CBC, octets(0, 16)), (ASN1OctetString)octets(0x30, 32)), (ASN1Set)null));
+        ContentInfo authEnveloped = new ContentInfo(CMSObjectIdentifiers.authEnvelopedData, new AuthEnvelopedData(null,
+            recipients, new EncryptedContentInfo(CMSObjectIdentifiers.data, new AlgorithmIdentifier(
+                NISTObjectIdentifiers.id_aes128_GCM, sequence(octets(0, 12), new ASN1Integer(16))),
+                (ASN1OctetString)octets(0x30, 32)), null, (ASN1OctetString)octets(0x70, 16), null));
         addControl("encryptedPOP-tcr", CMCObjectIdentifiers.id_cmc_encryptedPOP,
-            new EncryptedPOP(tcr, data, HMAC_SHA256, SHA256, hash(0x60)));
+            new EncryptedPOP(tcr, authEnveloped, HMAC_SHA256, SHA256, hash(0x60)));
         addControl("encryptedPOP-crm", CMCObjectIdentifiers.id_cmc_encryptedPOP,
-            new EncryptedPOP(crm, data, HMAC_SHA256, SHA256, hash(0x60)));
+            new EncryptedPOP(crm, enveloped, HMAC_SHA256, SHA256, hash(0x60)));
         addControl("decryptedPOP", CMCObjectIdentifiers.id_cmc_decryptedPOP, new DecryptedPOP(id(201), HMAC_SHA256, hash(0x61)));
         addControl("lraPOPWitness", CMCObjectIdentifiers.id_cmc_lraPOPWitness,
             new LraPopWitness(id(0), new DERSequence(ids(201, 301))));
@@ -385,8 +446,9 @@ public class CmcInterop
             .setOtherInfo(pendInfo).build());
         addControl("statusInfoV2-path", statusV2, CMCStatusInfoV2.getInstance(
             sequence(CMCStatus.partial, sequence(path(2, 201), id(3)), new DERUTF8String("more later"), pendInfo)));
-        addControl("statusInfoV2-extended", statusV2, sequence(CMCStatus.failed, sequence(id(201)),
-            new DERTaggedObject(false, 1, sequence(OTHER, new ASN1Integer(7)))));
+        ASN1Encodable extended = sequence(OTHER, new ASN1Integer(7));
+        addControl("statusInfoV2-extended", statusV2, TAGS_EXTENDED_FAIL_INFO ? extendedStatus()
+            : sequence(CMCStatus.failed, sequence(id(201)), new DERTaggedObject(false, 1, extended)));
 
         addControl("trustedAnchors", CMCObjectIdentifiers.id_cmc_trustedAnchors,
             new PublishTrustAnchors(BigInteger.valueOf(9), SHA256, new byte[][]{ hash(1), hash(2) }));
@@ -412,26 +474,37 @@ public class CmcInterop
         addControl("identityProofV2", CMCObjectIdentifiers.id_cmc_identityProofV2, new IdentityProofV2(SHA256, HMAC_SHA256, hash(5)));
         addControl("raIdentityWitness", RA_IDENTITY_WITNESS, path(2, 102));
         GeneralNames names = new GeneralNames(new GeneralName(GeneralName.dNSName, "new.example.org"));
-        addControl("changeSubjectName", CHANGE_SUBJECT_NAME, sequence(new X500Name("CN=new.example.org"), new DERTaggedObject(false, 1, names)));
-        addControl("changeSubjectName-subject", CHANGE_SUBJECT_NAME, sequence(new X500Name("CN=new.example.org")));
-        addControl("changeSubjectName-subjectAlt", CHANGE_SUBJECT_NAME, sequence(new DERTaggedObject(false, 1, names)));
+        addControl("changeSubjectName", CHANGE_SUBJECT_NAME,
+            changeSubjectName(sequence(new X500Name("CN=new.example.org"), new DERTaggedObject(false, 1, names))));
+        addControl("changeSubjectName-subject", CHANGE_SUBJECT_NAME,
+            changeSubjectName(sequence(new X500Name("CN=new.example.org"))));
+        addControl("changeSubjectName-subjectAlt", CHANGE_SUBJECT_NAME,
+            changeSubjectName(sequence(new DERTaggedObject(false, 1, names))));
         addControl("responseBody", RESPONSE_BODY, path(1));
 
-        refuseControl("statusInfoV2-extended-untagged", statusV2, new CMCStatusInfoV2Builder(CMCStatus.failed, id(201))
-            .setOtherInfo(new ExtendedFailInfo(OTHER, new ASN1Integer(7))).build());
-        refuseControl("statusInfoV2-no-parts", statusV2, new CMCStatusInfoV2Builder(CMCStatus.success, ids()).build());
-        refuseControl("statusInfo-no-parts", status, new CMCStatusInfoBuilder(CMCStatus.success, ids()).build());
-        refuseControl("controlProcessed-no-parts", CMCObjectIdentifiers.id_cmc_controlProcessed,
-            new ControlsProcessed(new BodyPartReference[0]));
-        refuseControl("batchRequests-no-parts", CMCObjectIdentifiers.id_cmc_batchRequests, new BodyPartList(ids()));
+        add("EarlierControl", "statusInfoV2-extended", control(100, statusV2,
+            sequence(CMCStatus.failed, sequence(id(201)), extended)));
+        add("EarlierControl", "changeSubjectName", control(100, CHANGE_SUBJECT_NAME,
+            sequence(new X500Name("CN=new.example.org"), names)));
+        add("EarlierControl", "changeSubjectName-subjectAlt", control(100, CHANGE_SUBJECT_NAME, sequence(names)));
+
+        refuseControl("statusInfo-extended", status, sequence(CMCStatus.failed, sequence(id(201)), extended));
+        refuseControl("statusInfoV2-no-parts", statusV2, sequence(CMCStatus.success, sequence()));
+        refuseControl("statusInfo-no-parts", status, sequence(CMCStatus.success, sequence()));
+        refuseControl("controlProcessed-no-parts", CMCObjectIdentifiers.id_cmc_controlProcessed, sequence(sequence()));
+        refuseControl("batchRequests-no-parts", CMCObjectIdentifiers.id_cmc_batchRequests, sequence());
         refuseControl("modCertTemplate-no-requests", CMCObjectIdentifiers.id_cmc_modCertTemplate,
-            new ModCertTemplate(path(0), new BodyPartList(ids()), true, template.build()));
+            sequence(path(0), sequence(), template.build()));
         refuseControl("modCertTemplate-no-path", CMCObjectIdentifiers.id_cmc_modCertTemplate,
-            new ModCertTemplate(path(), new BodyPartList(id(201)), true, template.build()));
+            sequence(sequence(), new BodyPartList(id(201)), template.build()));
         refuseControl("modCertTemplate-replace-encoded", CMCObjectIdentifiers.id_cmc_modCertTemplate,
             sequence(path(0), new BodyPartList(id(201)), ASN1Boolean.TRUE, template.build()));
-        refuseControl("raIdentityWitness-no-path", RA_IDENTITY_WITNESS, path());
+        refuseControl("raIdentityWitness-no-path", RA_IDENTITY_WITNESS, sequence());
         refuseControl("changeSubjectName-neither", CHANGE_SUBJECT_NAME, sequence());
+        refuseControl("changeSubjectName-empty-subjectAlt", CHANGE_SUBJECT_NAME,
+            sequence(new DERTaggedObject(false, 1, sequence())));
+        refuseControl("changeSubjectName-empty-untagged-subjectAlt", CHANGE_SUBJECT_NAME,
+            sequence(new X500Name("CN=new.example.org"), sequence()));
         refuseControl("authData-out-of-range", CMCObjectIdentifiers.id_cmc_authData, new ASN1Integer(4294967296L));
         refuseControl("senderNonce-no-values", CMCObjectIdentifiers.id_cmc_senderNonce);
         refuseControl("senderNonce-two-values", CMCObjectIdentifiers.id_cmc_senderNonce, octets(1, 2), octets(2, 2));
@@ -565,8 +638,8 @@ public class CmcInterop
         add("PKIResponse", "every-part", new PKIResponse(new TaggedAttribute[]{ status, nonce },
             new TaggedContentInfo[]{ taggedData }, new OtherMsg[]{ message }));
 
-        add("Refused", "BodyPartPath-empty", path());
-        add("Refused", "CMCUnsignedData-empty-path", new CMCUnsignedData(path(), OTHER, DERNull.INSTANCE));
+        add("Refused", "BodyPartPath-empty", sequence());
+        add("Refused", "CMCUnsignedData-empty-path", sequence(sequence(), OTHER, DERNull.INSTANCE));
         add("Refused", "PKIData-repeated-in-a-sequence", new PKIData(new TaggedAttribute[]{ nonce, nonce }, noRequests, noContentInfos, noMessages));
         add("Refused", "PKIData-repeated-across-sequences", new PKIData(new TaggedAttribute[]{ nonce }, new TaggedRequest[]{ other(103) }, noContentInfos, noMessages));
         add("Refused", "PKIData-repeated-certReqId", new PKIData(new TaggedAttribute[]{ control(201, OTHER) }, new TaggedRequest[]{ crm }, noContentInfos, noMessages));
